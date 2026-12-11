@@ -47,3 +47,8 @@ affiliated with or endorsed by them.
 
 Please open an [issue](../../issues) with your phone model, Android version,
 app version, and the log file from the `logs` folder inside your game folder.
+
+## License
+
+GPL-3.0 — see [LICENSE](LICENSE). The recompilation base by
+[eendor](https://github.com/eendor/battle-realms-recomp) remains under MIT.
