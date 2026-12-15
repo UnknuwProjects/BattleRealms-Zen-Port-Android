@@ -1,3 +1,5 @@
+[English](README.md) · [Bahasa Indonesia](README.id.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Filipino](README.fil.md) · [Tiếng Việt](README.vi.md) · [Русский](README.ru.md) · [ไทย](README.th.md)
+
 # Battle Realms: Zen Edition — Android Port
 
 An unofficial native **Android (arm64)** port of **Battle Realms: Zen

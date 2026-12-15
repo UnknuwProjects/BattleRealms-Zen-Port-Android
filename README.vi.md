@@ -1,0 +1,60 @@
+[English](README.md) · [Bahasa Indonesia](README.id.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Filipino](README.fil.md) · [Tiếng Việt](README.vi.md) · [Русский](README.ru.md) · [ไทย](README.th.md)
+
+# Battle Realms: Zen Edition — Bản port Android
+
+Bản port **Android (arm64)** gốc không chính thức của **Battle Realms:
+Zen Edition** (phiên bản `1.60.1`, DX9).
+
+Tải APK mới nhất từ trang [Releases](../../releases).
+
+> [!NOTE]
+> Kho lưu trữ này và các bản phát hành của nó **không** chứa bất kỳ tệp
+> trò chơi nào. Bạn phải tự cung cấp bản sao **Battle Realms: Zen
+> Edition** `1.60.1` (DX9) được mua hợp pháp của riêng mình.
+
+## Tính năng
+
+- **Trò chơi đầy đủ**: chiến dịch, giao tranh tối đa 8 người chơi và Online PvP
+- **Điều khiển cảm ứng dành cho RTS**: chạm để chọn, chạm một lần để đi
+  bộ, chạm hai lần để chạy, chạm đúp vào một đơn vị để chọn tất cả đơn
+  vị cùng loại trên màn hình
+- **Chế độ ngắm** cho kỹ năng và đặt công trình: ngắm trước, xác nhận
+  khi sẵn sàng
+- **Nút tắt tùy chỉnh** với nhãn chức năng và trình chỉnh sửa bố cục tự do
+- **Bảng trong trò chơi**: đồ họa, điều khiển, cheat và tùy chọn hệ
+  thống; mở bảng sẽ tạm dừng trò chơi ngoại tuyến
+- **13 ngôn ngữ**, bao gồm toàn bộ văn bản trò chơi và phụ đề cốt
+  truyện tiếng Indonesia
+- **Hiển thị toàn màn hình** theo hình dạng điện thoại hoặc máy tính
+  bảng của bạn
+- **Hỗ trợ chuột và bàn phím**, nhập mod, kiểm tra cập nhật trong ứng
+  dụng và menu báo lỗi tích hợp
+
+## Yêu cầu
+
+- **Kiến trúc**: `arm64-v8a` (ARM 64-bit)
+- **Hệ điều hành**: Android 7.0 trở lên
+- **Tệp trò chơi**: bản sao Battle Realms: Zen Edition `1.60.1` (DX9)
+  của riêng bạn
+
+## Cài đặt
+
+1. Tải và cài đặt APK mới nhất từ [Releases](../../releases).
+2. Sao chép thư mục trò chơi Battle Realms: Zen Edition `1.60.1` (DX9)
+   vào điện thoại của bạn.
+3. Mở ứng dụng, chạm **Thư mục trò chơi** và chọn thư mục đó.
+4. Chạm **Chơi**.
+
+Bản lưu và cài đặt của bạn vẫn nằm trong thư mục trò chơi, vì vậy cài
+lại APK sẽ không làm mất tiến trình.
+
+## Ghi công
+
+- Nền tảng biên dịch lại: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+
+## Tuyên bố miễn trừ
+
+Không có mã trò chơi, tài nguyên hay tệp độc quyền nào được bảo vệ bản
+quyền được phân phối tại đây. **Battle Realms** cùng tài nguyên và nhãn
+hiệu của nó thuộc về các chủ sở hữu tương ứng. Bản port của người hâm
+mộ không chính thức này không liên kết với họ và không được họ chứng thực.
