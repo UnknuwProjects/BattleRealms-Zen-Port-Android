@@ -53,6 +53,19 @@ réinstaller l'APK ne fait pas perdre votre progression.
 
 - Base de recompilation : **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Soutien
+
+Ce port est développé et maintenu sur mon temps libre, avec des
+outils de développement payants. Si vous l'appréciez et souhaitez aider
+le projet à continuer, vous pouvez le soutenir ici :
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Merci — chaque soutien aide à couvrir les outils et le temps derrière
+les prochaines mises à jour.
+
 ## Avertissement
 
 Aucun code, ressource ou fichier propriétaire du jeu protégé par le

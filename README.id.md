@@ -49,6 +49,19 @@ tidak menghilangkan progres.
 
 - Basis recompilation: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Dukungan
+
+Port ini kukembangkan dan kurawat di waktu luang, menggunakan
+perangkat pengembangan berbayar. Kalau kamu menikmatinya dan ingin
+membantu project ini terus berjalan, dukungannya bisa lewat sini:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Terima kasih — setiap dukungan membantu menutup biaya perangkat dan
+waktu di balik update berikutnya.
+
 ## Disclaimer
 
 Tidak ada kode game, aset, atau file berhak cipta yang didistribusikan di

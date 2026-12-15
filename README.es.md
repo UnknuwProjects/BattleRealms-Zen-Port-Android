@@ -53,6 +53,19 @@ que reinstalar el APK no hace que pierdas tu progreso.
 
 - Base de recompilación: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Apoyo
+
+Este port lo desarrollo y mantengo en mi tiempo libre, con
+herramientas de desarrollo de pago. Si te gusta y quieres ayudar a que
+el proyecto siga adelante, puedes apoyarlo aquí:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Gracias: cada aporte ayuda a cubrir las herramientas y el tiempo
+detrás de las próximas actualizaciones.
+
 ## Aviso legal
 
 Aquí no se distribuye código, recursos ni archivos propietarios del

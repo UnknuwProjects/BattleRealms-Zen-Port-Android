@@ -52,6 +52,19 @@ lại APK sẽ không làm mất tiến trình.
 
 - Nền tảng biên dịch lại: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Ủng hộ
+
+Bản port này được tôi phát triển và duy trì vào thời gian rảnh, bằng
+các công cụ phát triển trả phí. Nếu bạn thích và muốn giúp dự án
+tiếp tục, bạn có thể ủng hộ tại đây:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Cảm ơn bạn — mỗi sự ủng hộ đều giúp trang trải công cụ và thời
+gian cho các bản cập nhật sau.
+
 ## Tuyên bố miễn trừ
 
 Không có mã trò chơi, tài nguyên hay tệp độc quyền nào được bảo vệ bản

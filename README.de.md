@@ -53,6 +53,20 @@ Neuinstallation der APK keinen Fortschritt löscht.
 
 - Rekompilierungsbasis: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Unterstützung
+
+Dieser Port wird in meiner Freizeit entwickelt und gepflegt, mit
+kostenpflichtigen Entwicklungswerkzeugen. Wenn er dir gefällt und du
+helfen möchtest, dass es mit dem Projekt weitergeht, kannst du es
+hier unterstützen:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Vielen Dank – jede Unterstützung hilft, die Werkzeuge und die Zeit
+hinter künftigen Updates zu decken.
+
 ## Haftungsausschluss
 
 Hier werden kein urheberrechtlich geschützter Spielcode, keine Assets

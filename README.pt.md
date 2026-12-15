@@ -52,6 +52,19 @@ APK não faz você perder o progresso.
 
 - Base de recompilação: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Apoio
+
+Este port é desenvolvido e mantido no meu tempo livre, com
+ferramentas de desenvolvimento pagas. Se você gostou e quer ajudar o
+projeto a continuar, pode apoiar aqui:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Obrigado — cada apoio ajuda a cobrir as ferramentas e o tempo por
+trás das próximas atualizações.
+
 ## Aviso legal
 
 Nenhum código, recurso ou arquivo proprietário do jogo protegido por

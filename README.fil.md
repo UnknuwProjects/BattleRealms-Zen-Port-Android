@@ -54,6 +54,20 @@ mawala ang progreso kapag muling in-install ang APK.
 
 - Base ng recompilation: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Suporta
+
+Ang port na ito ay ginagawa at inaalagaan ko sa aking libreng oras,
+gamit ang mga bayad na development tool. Kung nagustuhan mo ito at
+gusto mong makatulong na magpatuloy ang proyekto, maaari kang
+sumuporta dito:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Salamat — ang bawat suporta ay nakakatulong sa mga tool at oras sa
+likod ng mga susunod na update.
+
 ## Disclaimer
 
 Walang copyrighted na code ng laro, asset, o proprietary na file na

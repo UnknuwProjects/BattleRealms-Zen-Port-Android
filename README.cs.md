@@ -48,6 +48,19 @@ APK nezpůsobí ztrátu postupu.
 
 - Základ rekompilace: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Podpora
+
+Tento port vyvíjím a udržuji ve volném čase pomocí placených
+vývojářských nástrojů. Pokud se vám líbí a chcete pomoci, aby projekt
+pokračoval, můžete ho podpořit zde:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Děkuji — každá podpora pomáhá pokrýt nástroje a čas za dalšími
+aktualizacemi.
+
 ## Upozornění
 
 Nejsou zde šířeny žádný autorsky chráněný herní kód, prostředky ani

@@ -49,6 +49,19 @@ nie usuwa postępów.
 
 - Baza rekompilacji: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Wsparcie
+
+Ten port rozwijam i utrzymuję w wolnym czasie, korzystając z
+płatnych narzędzi deweloperskich. Jeśli Ci się podoba i chcesz pomóc
+projektowi działać dalej, możesz go wesprzeć tutaj:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Dziękuję — każde wsparcie pomaga pokryć narzędzia i czas stojące za
+kolejnymi aktualizacjami.
+
 ## Zastrzeżenie
 
 Nie są tu dystrybuowane żaden chroniony prawem autorskim kod gry, zasoby

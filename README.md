@@ -48,6 +48,19 @@ does not lose progress.
 
 - Recompilation base: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
+## Support
+
+This port is developed and maintained in my spare time, using paid
+development tools. If you enjoy it and would like to help keep the
+project going, you can support it here:
+
+- [Ko-fi](https://ko-fi.com/unknuwprojects)
+- [Saweria](https://saweria.co/Unknuw)
+- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+
+Thank you — every bit of support helps cover the tools and time behind
+future updates.
+
 ## Disclaimer
 
 No copyrighted game code, assets, or proprietary files are distributed
