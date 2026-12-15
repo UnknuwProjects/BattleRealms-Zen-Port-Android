@@ -46,7 +46,7 @@ APK nezpůsobí ztrátu postupu.
 
 ## Poděkování
 
-- Základ rekompilace: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Základ rekompilace: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Podpora
 

@@ -50,7 +50,7 @@ lại APK sẽ không làm mất tiến trình.
 
 ## Ghi công
 
-- Nền tảng biên dịch lại: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Nền tảng biên dịch lại: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Ủng hộ
 

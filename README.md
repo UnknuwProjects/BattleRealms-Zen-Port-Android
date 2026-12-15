@@ -46,7 +46,7 @@ does not lose progress.
 
 ## Credits
 
-- Recompilation base: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Recompilation base: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Support
 

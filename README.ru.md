@@ -48,7 +48,7 @@
 
 ## Благодарности
 
-- База рекомпиляции: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- База рекомпиляции: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Поддержка
 

@@ -50,7 +50,7 @@ APK não faz você perder o progresso.
 
 ## Créditos
 
-- Base de recompilação: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Base de recompilação: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Apoio
 

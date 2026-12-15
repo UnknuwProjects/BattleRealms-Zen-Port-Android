@@ -52,7 +52,7 @@ mawala ang progreso kapag muling in-install ang APK.
 
 ## Mga Credit
 
-- Base ng recompilation: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Base ng recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Suporta
 

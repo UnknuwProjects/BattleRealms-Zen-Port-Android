@@ -51,7 +51,7 @@ réinstaller l'APK ne fait pas perdre votre progression.
 
 ## Crédits
 
-- Base de recompilation : **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Base de recompilation : [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Soutien
 

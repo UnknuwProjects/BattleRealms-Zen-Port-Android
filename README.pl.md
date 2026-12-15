@@ -47,7 +47,7 @@ nie usuwa postępów.
 
 ## Podziękowania
 
-- Baza rekompilacji: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Baza rekompilacji: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Wsparcie
 

@@ -51,7 +51,7 @@ Neuinstallation der APK keinen Fortschritt löscht.
 
 ## Credits
 
-- Rekompilierungsbasis: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Rekompilierungsbasis: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Unterstützung
 

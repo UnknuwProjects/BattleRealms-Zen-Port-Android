@@ -47,7 +47,7 @@ tidak menghilangkan progres.
 
 ## Kredit
 
-- Basis recompilation: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Basis recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Dukungan
 

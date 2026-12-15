@@ -51,7 +51,7 @@ que reinstalar el APK no hace que pierdas tu progreso.
 
 ## Créditos
 
-- Base de recompilación: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Base de recompilación: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Apoyo
 

@@ -50,7 +50,7 @@ reinstallare l'APK non fa perdere i progressi.
 
 ## Crediti
 
-- Base di ricompilazione: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Base di ricompilazione: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Supporto
 

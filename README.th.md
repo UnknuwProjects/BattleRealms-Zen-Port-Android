@@ -49,7 +49,7 @@ Realms: Zen Edition** (เวอร์ชัน `1.60.1`, DX9)
 
 ## เครดิต
 
-- ฐานการคอมไพล์ใหม่: **eendor** — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- ฐานการคอมไพล์ใหม่: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## การสนับสนุน
 
