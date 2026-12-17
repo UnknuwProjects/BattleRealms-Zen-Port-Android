@@ -56,9 +56,11 @@ mawala ang progreso kapag muling in-install ang APK.
 
 ## 📱 Performance
 
-| 📱 Device | ⚙️ Chipset | 🎮 GPU | 📊 Status |
-|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Nasubukan — nalalaro |
+| 📱 Device | ⚙️ Chipset | 🎮 GPU | ⚡ FPS | 📊 Status |
+|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Makinis | ✅ Nasubukan — nalalaro |
+
+Kulay ng FPS: 🟩 60+ Makinis · 🟨 30–59 Nalalaro · 🟥 <30 Mabigat
 
 Naglalaro sa ibang phone? [I-report ang device at FPS mo](../../issues) para lumaki ang table.
 

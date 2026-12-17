@@ -54,9 +54,11 @@ lại APK sẽ không làm mất tiến trình.
 
 ## 📱 Hiệu năng
 
-| 📱 Thiết bị | ⚙️ Chipset | 🎮 GPU | 📊 Trạng thái |
-|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Đã thử — chơi được |
+| 📱 Thiết bị | ⚙️ Chipset | 🎮 GPU | ⚡ FPS | 📊 Trạng thái |
+|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Mượt | ✅ Đã thử — chơi được |
+
+Màu FPS: 🟩 60+ Mượt · 🟨 30–59 Chơi được · 🟥 <30 Nặng
 
 Chơi trên điện thoại khác? [Báo thiết bị và FPS của bạn](../../issues) để bảng đầy đủ hơn.
 

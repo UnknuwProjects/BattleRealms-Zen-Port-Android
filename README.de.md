@@ -55,9 +55,11 @@ Neuinstallation der APK keinen Fortschritt löscht.
 
 ## 📱 Leistung
 
-| 📱 Gerät | ⚙️ Chipsatz | 🎮 GPU | 📊 Status |
-|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Getestet — spielbar |
+| 📱 Gerät | ⚙️ Chipsatz | 🎮 GPU | ⚡ FPS | 📊 Status |
+|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Flüssig | ✅ Getestet — spielbar |
+
+FPS-Farben: 🟩 60+ Flüssig · 🟨 30–59 Spielbar · 🟥 <30 Ruckelig
 
 Spielst du auf einem anderen Handy? [Melde dein Gerät und deine FPS](../../issues), damit die Tabelle wächst.
 

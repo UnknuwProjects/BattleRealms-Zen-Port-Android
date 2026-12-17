@@ -54,9 +54,11 @@ APK não faz você perder o progresso.
 
 ## 📱 Desempenho
 
-| 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | 📊 Status |
-|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Testado — jogável |
+| 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | ⚡ FPS | 📊 Status |
+|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Fluido | ✅ Testado — jogável |
+
+Cores de FPS: 🟩 60+ Fluido · 🟨 30–59 Jogável · 🟥 <30 Pesado
 
 Joga em outro celular? [Relate seu dispositivo e FPS](../../issues) para a tabela crescer.
 

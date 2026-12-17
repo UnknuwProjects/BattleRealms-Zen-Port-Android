@@ -50,9 +50,11 @@ does not lose progress.
 
 ## 📱 Performance
 
-| 📱 Device | ⚙️ Chipset | 🎮 GPU | 📊 Status |
-|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Tested — playable |
+| 📱 Device | ⚙️ Chipset | 🎮 GPU | ⚡ FPS | 📊 Status |
+|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Smooth | ✅ Tested — playable |
+
+FPS colours: 🟩 60+ Smooth · 🟨 30–59 Playable · 🟥 <30 Heavy
 
 Playing on another phone? [Report your device and FPS](../../issues) so the table can grow.
 
