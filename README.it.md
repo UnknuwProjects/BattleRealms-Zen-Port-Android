@@ -56,7 +56,7 @@ reinstallare l'APK non fa perdere i progressi.
 
 | 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | 🖼️ Grafica | ⚡ FPS | 📊 Stato |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · media 110 Fluido | ✅ Testato — giocabile |
+| ![Redmi Note 12 Pro 5G](https://img.shields.io/badge/Redmi_Note_12_Pro-5G-FF6900?style=flat-square&logo=xiaomi&logoColor=white) | ![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) | ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) | ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · media 110 Fluido | ![Testato — giocabile](https://img.shields.io/badge/%E2%9C%85_Testato-giocabile-brightgreen?style=flat-square) |
 
 Colori FPS: 🟩 60+ Fluido · 🟨 30–59 Giocabile · 🟥 <30 Pesante
 FPS dal log del dispositivo (236 campioni; intervallo senza picchi di caricamento).

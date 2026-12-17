@@ -55,7 +55,7 @@ Realms: Zen Edition** (เวอร์ชัน `1.60.1`, DX9)
 
 | 📱 อุปกรณ์ | ⚙️ ชิปเซ็ต | 🎮 GPU | 🖼️ กราฟิก | ⚡ FPS | 📊 สถานะ |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · เฉลี่ย 110 ลื่น | ✅ ทดสอบแล้ว — เล่นได้ |
+| ![Redmi Note 12 Pro 5G](https://img.shields.io/badge/Redmi_Note_12_Pro-5G-FF6900?style=flat-square&logo=xiaomi&logoColor=white) | ![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) | ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) | ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · เฉลี่ย 110 ลื่น | ![ทดสอบแล้ว — เล่นได้](https://img.shields.io/badge/%E2%9C%85_%E0%B8%97%E0%B8%94%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B9%84%E0%B8%94%E0%B9%89-brightgreen?style=flat-square) |
 
 สีของ FPS: 🟩 60+ ลื่น · 🟨 30–59 เล่นได้ · 🟥 <30 หนัก
 FPS จากบันทึกอุปกรณ์ (236 ตัวอย่าง; ช่วงตัดค่าพุ่งตอนโหลดออก).
