@@ -72,6 +72,15 @@ progetto ad andare avanti, puoi sostenerlo qui:
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
+<details>
+<summary>QRIS (Indonesia) — scansiona per supportare</summary>
+
+<p align="center">
+  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+</p>
+
+</details>
+
 Grazie: ogni contributo aiuta a coprire gli strumenti e il tempo
 dietro i prossimi aggiornamenti.
 
