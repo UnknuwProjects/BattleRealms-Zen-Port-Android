@@ -59,7 +59,7 @@ Kolory FPS: 🟩 60+ Płynnie · 🟨 30–59 Grywalne · 🟥 <30 Mało płynni
 
 FPS z dziennika urządzenia (236 próbek; zakres bez skoków ładowania).
 
-Grasz na innym telefonie? [Zgłoś urządzenie i FPS](../../issues), aby lista rosła.
+Grasz na innym telefonie? [Zgłoś urządzenie i FPS](../../issues/new?template=performance-report.yml), aby lista rosła.
 
 ## Podziękowania
 

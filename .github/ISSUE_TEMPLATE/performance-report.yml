@@ -1,0 +1,58 @@
+name: Laporan Performa / Performance Report
+description: Laporkan perangkat dan FPS kamu / Report your device and FPS
+title: "[Performa] "
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Isi singkat saja. Data ini membantu daftar perangkat teruji bertambah.
+        Keep it short. This helps grow the tested-device list.
+  - type: input
+    id: device
+    attributes:
+      label: Model HP / Phone model
+      placeholder: "Contoh: Redmi Note 12 Pro 5G"
+    validations:
+      required: true
+  - type: input
+    id: chipset
+    attributes:
+      label: Chipset
+      placeholder: "Contoh: Dimensity 1080"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU
+      placeholder: "Contoh: Mali-G68 MC4"
+    validations:
+      required: true
+  - type: input
+    id: graphics
+    attributes:
+      label: Setting grafis / Graphics settings
+      description: Resolusi, render scale, dan backend bila tahu / Resolution, render scale, and backend if known
+      placeholder: "Contoh: 2400x1080, 100%, Vulkan"
+    validations:
+      required: true
+  - type: input
+    id: fps
+    attributes:
+      label: FPS (min / rata-rata / maks)
+      description: Tulis angka yang kamu lihat / Write the numbers you saw
+      placeholder: "Contoh: 51 / 110 / 200"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: File log (opsional / optional)
+      description: Seret file log ke kotak ini untuk melampirkannya / Drag the log file into this box to attach it
+      placeholder: Lampirkan file log di sini bila ada / Attach the log file here if you have one
+  - type: textarea
+    id: notes
+    attributes:
+      label: Catatan (opsional / optional)
+      placeholder: Ada kendala atau info lain? / Any issues or extra info?

@@ -62,7 +62,7 @@ Colori FPS: 🟩 60+ Fluido · 🟨 30–59 Giocabile · 🟥 <30 Pesante
 
 FPS dal log del dispositivo (236 campioni; intervallo senza picchi di caricamento).
 
-Giochi su un altro telefono? [Segnala dispositivo e FPS](../../issues) per far crescere la lista.
+Giochi su un altro telefono? [Segnala dispositivo e FPS](../../issues/new?template=performance-report.yml) per far crescere la lista.
 
 ## Crediti
 

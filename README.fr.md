@@ -63,7 +63,7 @@ Couleurs FPS: 🟩 60+ Fluide · 🟨 30–59 Jouable · 🟥 <30 Lourd
 
 FPS du journal de l’appareil (236 échantillons ; plage sans pics de chargement).
 
-Vous jouez sur un autre téléphone ? [Signalez votre appareil et vos FPS](../../issues) pour étoffer la liste.
+Vous jouez sur un autre téléphone ? [Signalez votre appareil et vos FPS](../../issues/new?template=performance-report.yml) pour étoffer la liste.
 
 ## Crédits
 
