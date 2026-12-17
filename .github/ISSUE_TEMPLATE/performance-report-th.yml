@@ -1,0 +1,32 @@
+name: "อัปโหลด log อุปกรณ์"
+description: "อัปโหลดแค่ไฟล์ log ไม่ต้องกรอกแบบฟอร์ม"
+title: "[ประสิทธิภาพ] "
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## วิธีรับไฟล์ log
+
+        1. เล่นสักครู่ตามปกติ
+        2. เปิดแอป ไปที่แท็บ **ช่วยเหลือ** แตะ **รายงานบั๊ก** แล้ว **แชร์ไฟล์ log** ไฟล์รายงานที่ทำความสะอาดแล้วจะถูกสร้างอัตโนมัติ
+        3. แนบไฟล์นั้นในช่องด้านล่าง (ลากเข้ามา หรือแตะเพื่อเลือกไฟล์)
+
+        ไฟล์อยู่ที่:
+        - โฟลเดอร์เกมของคุณเอง: `logs/` ในโฟลเดอร์เกมของคุณ
+        - ดาวน์โหลดในแอป: `Download/Battle Realms Zen Edition Logs/`
+
+        ไฟล์มีชื่อแบบ `BattleRealms-recomp-<วันที่>.log` ไฟล์ `recomp.log` ในโฟลเดอร์เดียวกันก็ใช้ได้ จาก log เราอ่านรุ่นมือถือ ชิปเซ็ต GPU กราฟิก และ FPS — คุณไม่ต้องกรอกอะไรเลย
+  - type: textarea
+    id: log
+    attributes:
+      label: "ไฟล์ log"
+      description: "ลากไฟล์ log เข้าช่องนี้ หรือแตะเพื่อเลือกไฟล์"
+      placeholder: "แนบไฟล์ log ที่นี่"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "หมายเหตุ (ไม่บังคับ)"
+      placeholder: "มีปัญหาหรือข้อมูลเพิ่มเติมไหม?"

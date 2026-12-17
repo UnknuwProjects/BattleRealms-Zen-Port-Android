@@ -58,7 +58,7 @@ Barvy FPS: 🟩 60+ Plynulé · 🟨 30–59 Hratelné · 🟥 <30 Náročné
 
 FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 
-Hrajete na jiném telefonu? [Nahrajte log zařízení](../../issues/new?template=performance-report.yml), ať seznam roste.
+Hrajete na jiném telefonu? [Nahrajte log zařízení](../../issues/new?template=performance-report-cs.yml), ať seznam roste.
 
 ## Poděkování
 

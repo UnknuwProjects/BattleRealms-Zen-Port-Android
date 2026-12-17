@@ -62,7 +62,7 @@ Màu FPS: 🟩 60+ Mượt · 🟨 30–59 Chơi được · 🟥 <30 Nặng
 
 FPS từ nhật ký thiết bị (236 mẫu; khoảng đã loại bỏ đột biến tải).
 
-Chơi trên điện thoại khác? [Tải lên log thiết bị của bạn](../../issues/new?template=performance-report.yml) để danh sách đầy đủ hơn.
+Chơi trên điện thoại khác? [Tải lên log thiết bị của bạn](../../issues/new?template=performance-report-vi.yml) để danh sách đầy đủ hơn.
 
 ## Ghi công
 

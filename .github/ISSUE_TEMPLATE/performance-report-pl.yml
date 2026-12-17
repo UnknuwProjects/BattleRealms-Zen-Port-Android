@@ -1,0 +1,32 @@
+name: "Prześlij log urządzenia"
+description: "Prześlij tylko plik logu, bez formularza"
+title: "[Wydajność] "
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Jak zdobyć plik logu
+
+        1. Zagraj chwilę jak zwykle.
+        2. Otwórz aplikację, wejdź w zakładkę **Pomoc**, dotknij **Zgłoś błąd**, a potem **Udostępnij plik logu**. Oczyszczony raport tworzy się automatycznie.
+        3. Dołącz ten plik w polu poniżej (przeciągnij go lub dotknij, aby wybrać).
+
+        Plik znajduje się w:
+        - Twój własny folder gry: `logs/` w twoim folderze gry
+        - Pobrane w aplikacji: `Download/Battle Realms Zen Edition Logs/`
+
+        Plik nazywa się jak `BattleRealms-recomp-<data>.log`. Plik `recomp.log` z tego samego folderu też się nadaje. Z logu odczytamy model, chipset, GPU, grafikę i FPS — nie musisz nic wypełniać.
+  - type: textarea
+    id: log
+    attributes:
+      label: "Plik logu"
+      description: "Przeciągnij log do tego pola lub dotknij, aby wybrać plik"
+      placeholder: "Dołącz log tutaj"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Notatki (opcjonalnie)"
+      placeholder: "Jakieś problemy lub dodatkowe informacje?"
