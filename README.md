@@ -12,7 +12,7 @@ Download the latest APK from the [Releases](../../releases) page.
 > You must provide your own legally acquired copy of
 > **Battle Realms: Zen Edition** `1.60.1` (DX9).
 
-Battle Realms was created by Ed Del Castillo and Liquid Entertainment. If this port brings back good memories, support them directly: buy your own copy on Steam or chip in through their official Help Fund Battle Realms GoFundMe.
+Battle Realms is the work of Ed Del Castillo and Liquid Entertainment. The best way to thank them is owning the original on Steam, or donating to their Help Fund Battle Realms GoFundMe.
 
 [![Buy on Steam](https://img.shields.io/badge/Buy%20on%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Support on GoFundMe](https://img.shields.io/badge/Support%20on%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -66,9 +66,7 @@ Playing on another phone? [Report your device and FPS](../../issues) so the list
 
 ## Support
 
-This port is developed and maintained in my spare time, using paid
-development tools. If you enjoy it and would like to help keep the
-project going, you can support it here:
+UnknuwProjects keeps this port free for everyone — no ads, no paywall, just the game on your phone. If it put a smile on your face and you feel like giving something back, these links are here. Completely optional; playing and sharing it with friends already means a lot.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -81,8 +79,7 @@ project going, you can support it here:
 
 </details>
 
-Thank you — every bit of support helps cover the tools and time behind
-future updates.
+Thank you for being part of this community.
 
 ## Disclaimer
 

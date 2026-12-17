@@ -12,7 +12,7 @@ Baixe o APK mais recente na página de [Releases](../../releases).
 > jogo. Você deve fornecer sua própria cópia de **Battle Realms: Zen
 > Edition** `1.60.1` (DX9) adquirida legalmente.
 
-Battle Realms foi criado por Ed Del Castillo e pela Liquid Entertainment. Se este port traz boas lembranças, apoie-os diretamente: compre sua cópia na Steam ou contribua no GoFundMe oficial Help Fund Battle Realms.
+Battle Realms é obra de Ed Del Castillo e da Liquid Entertainment. A melhor forma de agradecer é ter o original na Steam ou doar para o GoFundMe Help Fund Battle Realms.
 
 [![Comprar na Steam](https://img.shields.io/badge/Comprar%20na%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Apoiar no GoFundMe](https://img.shields.io/badge/Apoiar%20no%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -70,9 +70,7 @@ Joga em outro celular? [Relate seu dispositivo e FPS](../../issues) para a lista
 
 ## Apoio
 
-Este port é desenvolvido e mantido no meu tempo livre, com
-ferramentas de desenvolvimento pagas. Se você gostou e quer ajudar o
-projeto a continuar, pode apoiar aqui:
+A UnknuwProjects mantém este port gratuito para todos — sem anúncios, sem paywall, só o jogo no seu celular. Se ele te fez sorrir e você quiser retribuir, os links estão aqui. Totalmente opcional; jogar e compartilhar com amigos já significa muito.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -85,8 +83,7 @@ projeto a continuar, pode apoiar aqui:
 
 </details>
 
-Obrigado — cada apoio ajuda a cobrir as ferramentas e o tempo por
-trás das próximas atualizações.
+Obrigado por fazer parte desta comunidade.
 
 ## Aviso legal
 

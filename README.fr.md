@@ -12,7 +12,7 @@ Téléchargez le dernier APK depuis la page [Releases](../../releases).
 > devez fournir votre propre copie de **Battle Realms: Zen Edition**
 > `1.60.1` (DX9) acquise légalement.
 
-Battle Realms a été créé par Ed Del Castillo et Liquid Entertainment. Si ce port vous rappelle de bons souvenirs, soutenez-les directement : achetez votre copie sur Steam ou participez à leur GoFundMe officiel Help Fund Battle Realms.
+Battle Realms est l'œuvre d'Ed Del Castillo et de Liquid Entertainment. La meilleure façon de les remercier : posséder l'original sur Steam ou donner à leur GoFundMe Help Fund Battle Realms.
 
 [![Acheter sur Steam](https://img.shields.io/badge/Acheter%20sur%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Soutenir sur GoFundMe](https://img.shields.io/badge/Soutenir%20sur%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -71,9 +71,7 @@ Vous jouez sur un autre téléphone ? [Signalez votre appareil et vos FPS](../..
 
 ## Soutien
 
-Ce port est développé et maintenu sur mon temps libre, avec des
-outils de développement payants. Si vous l'appréciez et souhaitez aider
-le projet à continuer, vous pouvez le soutenir ici :
+UnknuwProjects garde ce port gratuit pour tout le monde — sans pub, sans paywall, juste le jeu sur votre téléphone. S'il vous a fait sourire et que vous voulez donner en retour, les liens sont ici. Entièrement facultatif ; y jouer et le partager avec des amis compte déjà énormément.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -86,8 +84,7 @@ le projet à continuer, vous pouvez le soutenir ici :
 
 </details>
 
-Merci — chaque soutien aide à couvrir les outils et le temps derrière
-les prochaines mises à jour.
+Merci de faire partie de cette communauté.
 
 ## Avertissement
 

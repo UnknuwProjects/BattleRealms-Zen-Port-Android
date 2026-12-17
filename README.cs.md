@@ -12,7 +12,7 @@ Stáhněte si nejnovější APK ze stránky [Releases](../../releases).
 > Musíte poskytnout vlastní, legálně získanou kopii **Battle Realms: Zen
 > Edition** `1.60.1` (DX9).
 
-Battle Realms vytvořili Ed Del Castillo a Liquid Entertainment. Pokud vám tento port vrací hezké vzpomínky, podpořte je přímo: kupte si vlastní kopii na Steamu nebo přispějte do jejich oficiálního GoFundMe Help Fund Battle Realms.
+Battle Realms je dílem Eda Del Castillo a Liquid Entertainment. Nejlepší způsob, jak jim poděkovat, je vlastnit originál na Steamu nebo přispět do jejich GoFundMe Help Fund Battle Realms.
 
 [![Koupit na Steamu](https://img.shields.io/badge/Koupit%20na%20Steamu-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Podpořit na GoFundMe](https://img.shields.io/badge/Podpo%C5%99it%20na%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -66,9 +66,7 @@ Hrajete na jiném telefonu? [Nahlaste zařízení a FPS](../../issues), ať sezn
 
 ## Podpora
 
-Tento port vyvíjím a udržuji ve volném čase pomocí placených
-vývojářských nástrojů. Pokud se vám líbí a chcete pomoci, aby projekt
-pokračoval, můžete ho podpořit zde:
+UnknuwProjects drží tento port zdarma pro všechny — bez reklam, bez paywallu, prostě hra ve vašem telefonu. Pokud vám vykouzlil úsměv a chcete něco vrátit, odkazy jsou tady. Zcela dobrovolné; hrát a sdílet s přáteli už znamená hodně.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -81,8 +79,7 @@ pokračoval, můžete ho podpořit zde:
 
 </details>
 
-Děkuji — každá podpora pomáhá pokrýt nástroje a čas za dalšími
-aktualizacemi.
+Děkuji, že jste součástí této komunity.
 
 ## Upozornění
 

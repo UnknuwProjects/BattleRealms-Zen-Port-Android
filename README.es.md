@@ -12,7 +12,7 @@ Descarga el APK más reciente desde la página de [Releases](../../releases).
 > juego. Debes aportar tu propia copia de **Battle Realms: Zen Edition**
 > `1.60.1` (DX9) adquirida legalmente.
 
-Battle Realms fue creado por Ed Del Castillo y Liquid Entertainment. Si este port te trae buenos recuerdos, apóyalos directamente: compra tu copia en Steam o colabora en su GoFundMe oficial Help Fund Battle Realms.
+Battle Realms es obra de Ed Del Castillo y Liquid Entertainment. La mejor forma de agradecérselo es tener el original en Steam o donar a su GoFundMe Help Fund Battle Realms.
 
 [![Comprar en Steam](https://img.shields.io/badge/Comprar%20en%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Apoyar en GoFundMe](https://img.shields.io/badge/Apoyar%20en%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -71,9 +71,7 @@ FPS del registro del dispositivo (236 muestras; rango sin picos de carga).
 
 ## Apoyo
 
-Este port lo desarrollo y mantengo en mi tiempo libre, con
-herramientas de desarrollo de pago. Si te gusta y quieres ayudar a que
-el proyecto siga adelante, puedes apoyarlo aquí:
+UnknuwProjects mantiene este port gratis para todos: sin anuncios, sin muros de pago, solo el juego en tu teléfono. Si te sacó una sonrisa y quieres devolver algo, aquí están los enlaces. Totalmente opcional; jugar y compartirlo con amigos ya significa mucho.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -86,8 +84,7 @@ el proyecto siga adelante, puedes apoyarlo aquí:
 
 </details>
 
-Gracias: cada aporte ayuda a cubrir las herramientas y el tiempo
-detrás de las próximas actualizaciones.
+Gracias por formar parte de esta comunidad.
 
 ## Aviso legal
 

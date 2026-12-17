@@ -12,7 +12,7 @@ Scarica l'APK più recente dalla pagina [Releases](../../releases).
 > gioco. Devi fornire la tua copia di **Battle Realms: Zen Edition**
 > `1.60.1` (DX9) acquistata legalmente.
 
-Battle Realms è stato creato da Ed Del Castillo e Liquid Entertainment. Se questo port ti riporta bei ricordi, sostienili direttamente: acquista la tua copia su Steam o contribuisci al loro GoFundMe ufficiale Help Fund Battle Realms.
+Battle Realms è opera di Ed Del Castillo e Liquid Entertainment. Il modo migliore per ringraziarli è possedere l'originale su Steam o donare al loro GoFundMe Help Fund Battle Realms.
 
 [![Acquista su Steam](https://img.shields.io/badge/Acquista%20su%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Sostieni su GoFundMe](https://img.shields.io/badge/Sostieni%20su%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -70,9 +70,7 @@ Giochi su un altro telefono? [Segnala dispositivo e FPS](../../issues) per far c
 
 ## Supporto
 
-Questo port è sviluppato e mantenuto nel mio tempo libero, con
-strumenti di sviluppo a pagamento. Se ti piace e vuoi aiutare il
-progetto ad andare avanti, puoi sostenerlo qui:
+UnknuwProjects mantiene questo port gratuito per tutti — niente pubblicità, niente paywall, solo il gioco sul tuo telefono. Se ti ha fatto sorridere e vuoi ricambiare, i link sono qui. Del tutto facoltativo; giocarci e condividerlo con gli amici conta già tantissimo.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -85,8 +83,7 @@ progetto ad andare avanti, puoi sostenerlo qui:
 
 </details>
 
-Grazie: ogni contributo aiuta a coprire gli strumenti e il tempo
-dietro i prossimi aggiornamenti.
+Grazie per far parte di questa comunità.
 
 ## Avvertenza
 

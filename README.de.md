@@ -12,7 +12,7 @@ Lade die neueste APK von der [Releases](../../releases)-Seite herunter.
 > Du musst deine eigene, legal erworbene Kopie von **Battle Realms: Zen
 > Edition** `1.60.1` (DX9) bereitstellen.
 
-Battle Realms wurde von Ed Del Castillo und Liquid Entertainment geschaffen. Wenn dieser Port gute Erinnerungen weckt, unterstütze sie direkt: Kaufe deine eigene Kopie bei Steam oder hilf über ihr offizielles Help Fund Battle Realms GoFundMe.
+Battle Realms ist das Werk von Ed Del Castillo und Liquid Entertainment. Am besten dankt man ihnen, indem man das Original bei Steam besitzt oder für ihr GoFundMe Help Fund Battle Realms spendet.
 
 [![Bei Steam kaufen](https://img.shields.io/badge/Bei%20Steam%20kaufen-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Auf GoFundMe unterstützen](https://img.shields.io/badge/Auf%20GoFundMe%20unterst%C3%BCtzen-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -71,10 +71,7 @@ Spielst du auf einem anderen Handy? [Melde dein Gerät und deine FPS](../../issu
 
 ## Unterstützung
 
-Dieser Port wird in meiner Freizeit entwickelt und gepflegt, mit
-kostenpflichtigen Entwicklungswerkzeugen. Wenn er dir gefällt und du
-helfen möchtest, dass es mit dem Projekt weitergeht, kannst du es
-hier unterstützen:
+UnknuwProjects hält diesen Port für alle kostenlos — keine Werbung, keine Paywall, einfach das Spiel auf deinem Handy. Wenn er dich zum Lächeln gebracht hat und du etwas zurückgeben möchtest, sind die Links hier. Völlig freiwillig; Spielen und Teilen mit Freunden bedeutet schon viel.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -87,8 +84,7 @@ hier unterstützen:
 
 </details>
 
-Vielen Dank – jede Unterstützung hilft, die Werkzeuge und die Zeit
-hinter künftigen Updates zu decken.
+Danke, dass du Teil dieser Community bist.
 
 ## Haftungsausschluss
 

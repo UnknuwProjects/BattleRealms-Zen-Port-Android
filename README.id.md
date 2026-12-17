@@ -12,7 +12,7 @@ Unduh APK terbaru dari halaman [Releases](../../releases).
 > Kamu harus menyediakan salinan **Battle Realms: Zen Edition** `1.60.1`
 > (DX9) milikmu sendiri yang diperoleh secara legal.
 
-Battle Realms diciptakan oleh Ed Del Castillo dan Liquid Entertainment. Kalau port ini mengembalikan kenangan baik, dukung mereka langsung: beli salinanmu sendiri di Steam atau ikut membantu lewat GoFundMe resmi Help Fund Battle Realms.
+Battle Realms adalah karya Ed Del Castillo dan Liquid Entertainment. Cara terbaik berterima kasih ke mereka: miliki versi aslinya di Steam, atau ikut donasi ke GoFundMe Help Fund Battle Realms.
 
 [![Beli di Steam](https://img.shields.io/badge/Beli%20di%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Dukung di GoFundMe](https://img.shields.io/badge/Dukung%20di%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -67,9 +67,7 @@ Main di HP lain? [Laporkan perangkat dan FPS-mu](../../issues) supaya daftarnya 
 
 ## Dukungan
 
-Port ini kukembangkan dan kurawat di waktu luang, menggunakan
-perangkat pengembangan berbayar. Kalau kamu menikmatinya dan ingin
-membantu project ini terus berjalan, dukungannya bisa lewat sini:
+UnknuwProjects menjaga port ini gratis buat semua orang — tanpa iklan, tanpa bayar, langsung main di HP. Kalau port ini bikin kamu senyum dan ingin memberi kembali, link-nya ada di sini. Sepenuhnya sukarela; main dan membagikannya ke teman saja sudah berarti besar.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -82,8 +80,7 @@ membantu project ini terus berjalan, dukungannya bisa lewat sini:
 
 </details>
 
-Terima kasih — setiap dukungan membantu menutup biaya perangkat dan
-waktu di balik update berikutnya.
+Terima kasih sudah jadi bagian komunitas ini.
 
 ## Disclaimer
 

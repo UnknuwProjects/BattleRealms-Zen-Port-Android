@@ -13,7 +13,7 @@ I-download ang pinakabagong APK mula sa pahinang [Releases](../../releases).
 > legal na nakuha na kopya ng **Battle Realms: Zen Edition** `1.60.1`
 > (DX9).
 
-Ang Battle Realms ay nilikha nina Ed Del Castillo at Liquid Entertainment. Kung nagbabalik ng magagandang alaala ang port na ito, suportahan sila nang direkta: bilhin ang sarili mong kopya sa Steam o tumulong sa opisyal nilang Help Fund Battle Realms GoFundMe.
+Ang Battle Realms ay gawa nina Ed Del Castillo at Liquid Entertainment. Ang pinakamainam na pasasalamat sa kanila: magkaroon ng orihinal sa Steam, o mag-donate sa kanilang GoFundMe Help Fund Battle Realms.
 
 [![Bilhin sa Steam](https://img.shields.io/badge/Bilhin%20sa%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Suportahan sa GoFundMe](https://img.shields.io/badge/Suportahan%20sa%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -72,10 +72,7 @@ Naglalaro sa ibang phone? [I-report ang device at FPS mo](../../issues) para lum
 
 ## Suporta
 
-Ang port na ito ay ginagawa at inaalagaan ko sa aking libreng oras,
-gamit ang mga bayad na development tool. Kung nagustuhan mo ito at
-gusto mong makatulong na magpatuloy ang proyekto, maaari kang
-sumuporta dito:
+Pinapanatili ng UnknuwProjects na libre ang port na ito para sa lahat — walang ads, walang paywall, laro lang sa phone mo. Kung napangiti ka nito at gusto mong magbalik, nandito ang mga link. Lubos na boluntaryo; ang paglalaro at pagbabahagi sa mga kaibigan ay malaking bagay na.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -88,8 +85,7 @@ sumuporta dito:
 
 </details>
 
-Salamat — ang bawat suporta ay nakakatulong sa mga tool at oras sa
-likod ng mga susunod na update.
+Salamat sa pagiging bahagi ng komunidad na ito.
 
 ## Disclaimer
 

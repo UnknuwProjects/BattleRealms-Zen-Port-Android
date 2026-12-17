@@ -12,7 +12,7 @@ Realms: Zen Edition** (เวอร์ชัน `1.60.1`, DX9)
 > สำเนา **Battle Realms: Zen Edition** `1.60.1` (DX9) ของคุณเองที่ได้มา
 > อย่างถูกกฎหมาย
 
-Battle Realms สร้างโดย Ed Del Castillo และ Liquid Entertainment หากพอร์ตนี้ทำให้คุณนึกถึงความทรงจำดี ๆ โปรดสนับสนุนพวกเขาโดยตรง: ซื้อสำเนาของคุณเองบน Steam หรือร่วมช่วยเหลือผ่าน GoFundMe อย่างเป็นทางการ Help Fund Battle Realms
+Battle Realms เป็นผลงานของ Ed Del Castillo และ Liquid Entertainment วิธีขอบคุณพวกเขาที่ดีที่สุดคือมีตัวต้นฉบับบน Steam หรือบริจาคให้ GoFundMe Help Fund Battle Realms ของพวกเขา
 
 [![ซื้อบน Steam](https://img.shields.io/badge/%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9A%E0%B8%99%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![สนับสนุนบน GoFundMe](https://img.shields.io/badge/%E0%B8%AA%E0%B8%99%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%99%E0%B8%B8%E0%B8%99%E0%B8%9A%E0%B8%99%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -69,8 +69,7 @@ FPS จากบันทึกอุปกรณ์ (236 ตัวอย่า�
 
 ## การสนับสนุน
 
-พอร์ตนี้ผมพัฒนาและดูแลในเวลาว่าง โดยใช้เครื่องมือพัฒนาแบบเสียเงิน
-หากคุณชอบและอยากช่วยให้โปรเจกต์ดำเนินต่อไป สามารถสนับสนุนได้ที่นี่:
+UnknuwProjects เก็บพอร์ตนี้ให้ฟรีสำหรับทุกคน — ไม่มีโฆษณา ไม่มีเพย์วอลล์ แค่เกมบนมือถือของคุณ หากมันทำให้คุณยิ้มและอยากตอบแทน ลิงก์อยู่ที่นี่ เป็นไปโดยสมัครใจทั้งหมด เล่นและแชร์ให้เพื่อนก็มีความหมายมากแล้ว
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -83,8 +82,7 @@ FPS จากบันทึกอุปกรณ์ (236 ตัวอย่า�
 
 </details>
 
-ขอบคุณครับ — ทุกการสนับสนุนช่วยครอบคลุมค่าเครื่องมือและเวลาที่อยู่
-เบื้องหลังการอัปเดตในอนาคต
+ขอบคุณที่เป็นส่วนหนึ่งของชุมชนนี้
 
 ## ข้อสงวนสิทธิ์
 

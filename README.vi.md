@@ -12,7 +12,7 @@ Tải APK mới nhất từ trang [Releases](../../releases).
 > trò chơi nào. Bạn phải tự cung cấp bản sao **Battle Realms: Zen
 > Edition** `1.60.1` (DX9) được mua hợp pháp của riêng mình.
 
-Battle Realms do Ed Del Castillo và Liquid Entertainment tạo ra. Nếu bản port này gợi lại kỷ niệm đẹp, hãy ủng hộ họ trực tiếp: mua bản sao của riêng bạn trên Steam hoặc góp sức qua GoFundMe chính thức Help Fund Battle Realms.
+Battle Realms là tác phẩm của Ed Del Castillo và Liquid Entertainment. Cách cảm ơn họ tốt nhất là sở hữu bản gốc trên Steam, hoặc quyên góp cho GoFundMe Help Fund Battle Realms của họ.
 
 [![Mua trên Steam](https://img.shields.io/badge/Mua%20tr%C3%AAn%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Ủng hộ trên GoFundMe](https://img.shields.io/badge/%E1%BB%A6ng%20h%E1%BB%99%20tr%C3%AAn%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -70,9 +70,7 @@ Chơi trên điện thoại khác? [Báo thiết bị và FPS của bạn](../..
 
 ## Ủng hộ
 
-Bản port này được tôi phát triển và duy trì vào thời gian rảnh, bằng
-các công cụ phát triển trả phí. Nếu bạn thích và muốn giúp dự án
-tiếp tục, bạn có thể ủng hộ tại đây:
+UnknuwProjects giữ bản port này miễn phí cho mọi người — không quảng cáo, không paywall, chỉ là game trên điện thoại của bạn. Nếu nó làm bạn mỉm cười và bạn muốn đáp lại, các liên kết ở đây. Hoàn toàn tự nguyện; chơi và chia sẻ với bạn bè đã rất ý nghĩa rồi.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -85,8 +83,7 @@ tiếp tục, bạn có thể ủng hộ tại đây:
 
 </details>
 
-Cảm ơn bạn — mỗi sự ủng hộ đều giúp trang trải công cụ và thời
-gian cho các bản cập nhật sau.
+Cảm ơn bạn đã là một phần của cộng đồng này.
 
 ## Tuyên bố miễn trừ
 

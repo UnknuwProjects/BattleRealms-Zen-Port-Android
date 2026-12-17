@@ -12,7 +12,7 @@
 > предоставить собственную, легально приобретённую копию **Battle
 > Realms: Zen Edition** `1.60.1` (DX9).
 
-Battle Realms создали Ed Del Castillo и Liquid Entertainment. Если этот порт возвращает тёплые воспоминания, поддержите их напрямую: купите собственную копию в Steam или помогите через их официальный GoFundMe Help Fund Battle Realms.
+Battle Realms — работа Эда Дель Кастильо и Liquid Entertainment. Лучший способ их поблагодарить — владеть оригиналом в Steam или пожертвовать в их GoFundMe Help Fund Battle Realms.
 
 [![Купить в Steam](https://img.shields.io/badge/%D0%9A%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Поддержать на GoFundMe](https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -68,9 +68,7 @@ FPS из журнала устройства (236 замеров; диапазо
 
 ## Поддержка
 
-Этот порт я разрабатываю и поддерживаю в свободное время, используя
-платные инструменты разработки. Если он вам нравится и вы хотите
-помочь проекту развиваться дальше, поддержать его можно здесь:
+UnknuwProjects держит этот порт бесплатным для всех — без рекламы, без пейволла, просто игра на вашем телефоне. Если он вызвал у вас улыбку и вы хотите что-то вернуть, ссылки здесь. Полностью добровольно; играть и делиться с друзьями уже очень ценно.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -83,8 +81,7 @@ FPS из журнала устройства (236 замеров; диапазо
 
 </details>
 
-Спасибо — каждая поддержка помогает покрыть инструменты и время,
-стоящие за будущими обновлениями.
+Спасибо, что вы часть этого сообщества.
 
 ## Отказ от ответственности
 

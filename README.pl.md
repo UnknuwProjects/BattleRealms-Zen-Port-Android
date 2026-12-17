@@ -12,7 +12,7 @@ Pobierz najnowszy APK ze strony [Releases](../../releases).
 > Musisz dostarczyć własną, legalnie nabytą kopię **Battle Realms: Zen
 > Edition** `1.60.1` (DX9).
 
-Battle Realms stworzyli Ed Del Castillo i Liquid Entertainment. Jeśli ten port przywołuje dobre wspomnienia, wesprzyj ich bezpośrednio: kup własną kopię na Steam lub dorzuć się do ich oficjalnego GoFundMe Help Fund Battle Realms.
+Battle Realms to dzieło Eda Del Castillo i Liquid Entertainment. Najlepszy sposób, by im podziękować, to posiadać oryginał na Steamie albo wesprzeć ich GoFundMe Help Fund Battle Realms.
 
 [![Kup na Steam](https://img.shields.io/badge/Kup%20na%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Wesprzyj na GoFundMe](https://img.shields.io/badge/Wesprzyj%20na%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
@@ -67,9 +67,7 @@ Grasz na innym telefonie? [Zgłoś urządzenie i FPS](../../issues), aby lista r
 
 ## Wsparcie
 
-Ten port rozwijam i utrzymuję w wolnym czasie, korzystając z
-płatnych narzędzi deweloperskich. Jeśli Ci się podoba i chcesz pomóc
-projektowi działać dalej, możesz go wesprzeć tutaj:
+UnknuwProjects utrzymuje ten port za darmo dla wszystkich — bez reklam, bez paywalla, po prostu gra na twoim telefonie. Jeśli wywołał u ciebie uśmiech i chcesz coś oddać, linki są tutaj. Całkowicie dobrowolne; granie i dzielenie się ze znajomymi już wiele znaczy.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -82,8 +80,7 @@ projektowi działać dalej, możesz go wesprzeć tutaj:
 
 </details>
 
-Dziękuję — każde wsparcie pomaga pokryć narzędzia i czas stojące za
-kolejnymi aktualizacjami.
+Dziękuję, że jesteś częścią tej społeczności.
 
 ## Zastrzeżenie
 
