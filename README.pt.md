@@ -56,9 +56,10 @@ APK não faz você perder o progresso.
 
 | 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | 🖼️ Gráficos | ⚡ FPS | 📊 Status |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Fluido | ✅ Testado — jogável |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · média 110 Fluido | ✅ Testado — jogável |
 
 Cores de FPS: 🟩 60+ Fluido · 🟨 30–59 Jogável · 🟥 <30 Pesado
+FPS do registo do dispositivo (236 amostras; intervalo sem picos de carregamento).
 
 Joga em outro celular? [Relate seu dispositivo e FPS](../../issues) para a tabela crescer.
 

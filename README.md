@@ -52,9 +52,10 @@ does not lose progress.
 
 | 📱 Device | ⚙️ Chipset | 🎮 GPU | 🖼️ Graphics | ⚡ FPS | 📊 Status |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Smooth | ✅ Tested — playable |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · avg 110 Smooth | ✅ Tested — playable |
 
 FPS colours: 🟩 60+ Smooth · 🟨 30–59 Playable · 🟥 <30 Heavy
+FPS from device log (236 samples; range trimmed of loading spikes).
 
 Playing on another phone? [Report your device and FPS](../../issues) so the table can grow.
 

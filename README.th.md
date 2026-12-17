@@ -55,9 +55,10 @@ Realms: Zen Edition** (เวอร์ชัน `1.60.1`, DX9)
 
 | 📱 อุปกรณ์ | ⚙️ ชิปเซ็ต | 🎮 GPU | 🖼️ กราฟิก | ⚡ FPS | 📊 สถานะ |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) ลื่น | ✅ ทดสอบแล้ว — เล่นได้ |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · เฉลี่ย 110 ลื่น | ✅ ทดสอบแล้ว — เล่นได้ |
 
 สีของ FPS: 🟩 60+ ลื่น · 🟨 30–59 เล่นได้ · 🟥 <30 หนัก
+FPS จากบันทึกอุปกรณ์ (236 ตัวอย่าง; ช่วงตัดค่าพุ่งตอนโหลดออก).
 
 เล่นบนมือถือเครื่องอื่น? [รายงานอุปกรณ์และ FPS ของคุณ](../../issues) เพื่อให้ตารางสมบูรณ์ขึ้น
 

@@ -53,9 +53,10 @@ nie usuwa postępów.
 
 | 📱 Urządzenie | ⚙️ Chipset | 🎮 GPU | 🖼️ Grafika | ⚡ FPS | 📊 Status |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Płynnie | ✅ Przetestowane — grywalne |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · średnio 110 Płynnie | ✅ Przetestowane — grywalne |
 
 Kolory FPS: 🟩 60+ Płynnie · 🟨 30–59 Grywalne · 🟥 <30 Mało płynnie
+FPS z dziennika urządzenia (236 próbek; zakres bez skoków ładowania).
 
 Grasz na innym telefonie? [Zgłoś urządzenie i FPS](../../issues), aby tabela rosła.
 

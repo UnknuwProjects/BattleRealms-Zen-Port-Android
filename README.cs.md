@@ -52,9 +52,10 @@ APK nezpůsobí ztrátu postupu.
 
 | 📱 Zařízení | ⚙️ Čipset | 🎮 GPU | 🖼️ Grafika | ⚡ FPS | 📊 Stav |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Plynulé | ✅ Otestováno — hratelné |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · průměr 110 Plynulé | ✅ Otestováno — hratelné |
 
 Barvy FPS: 🟩 60+ Plynulé · 🟨 30–59 Hratelné · 🟥 <30 Náročné
+FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 
 Hrajete na jiném telefonu? [Nahlaste zařízení a FPS](../../issues), ať tabulka roste.
 

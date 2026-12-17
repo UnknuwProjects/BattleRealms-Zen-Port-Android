@@ -57,9 +57,10 @@ que reinstalar el APK no hace que pierdas tu progreso.
 
 | 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | 🖼️ Gráficos | ⚡ FPS | 📊 Estado |
 |---|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Fluido | ✅ Probado — jugable |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) · media 110 Fluido | ✅ Probado — jugable |
 
 Colores de FPS: 🟩 60+ Fluido · 🟨 30–59 Jugable · 🟥 <30 Pesado
+FPS del registro del dispositivo (236 muestras; rango sin picos de carga).
 
 ¿Juegas en otro teléfono? [Reporta tu dispositivo y FPS](../../issues) para ampliar la tabla.
 
