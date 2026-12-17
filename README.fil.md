@@ -61,6 +61,7 @@ mawala ang progreso kapag muling in-install ang APK.
 ![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![average 110](https://img.shields.io/badge/average-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Makinis](https://img.shields.io/badge/%E2%9A%A1_Makinis-brightgreen?style=flat-square) ![Nasubukan — nalalaro](https://img.shields.io/badge/%E2%9C%85_Nasubukan-nalalaro-brightgreen?style=flat-square)
 
 Kulay ng FPS: 🟩 60+ Makinis · 🟨 30–59 Nalalaro · 🟥 <30 Mabigat
+
 FPS mula sa log ng device (236 sample; saklaw na tinanggal ang loading spikes).
 
 Naglalaro sa ibang phone? [I-report ang device at FPS mo](../../issues) para lumaki ang listahan.

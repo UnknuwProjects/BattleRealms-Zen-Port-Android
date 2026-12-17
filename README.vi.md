@@ -59,6 +59,7 @@ lại APK sẽ không làm mất tiến trình.
 ![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![trung bình 110](https://img.shields.io/badge/trung_b%C3%ACnh-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Mượt](https://img.shields.io/badge/%E2%9A%A1_M%C6%B0%E1%BB%A3t-brightgreen?style=flat-square) ![Đã thử — chơi được](https://img.shields.io/badge/%E2%9C%85_%C4%90%C3%A3_th%E1%BB%AD-ch%C6%A1i_%C4%91%C6%B0%E1%BB%A3c-brightgreen?style=flat-square)
 
 Màu FPS: 🟩 60+ Mượt · 🟨 30–59 Chơi được · 🟥 <30 Nặng
+
 FPS từ nhật ký thiết bị (236 mẫu; khoảng đã loại bỏ đột biến tải).
 
 Chơi trên điện thoại khác? [Báo thiết bị và FPS của bạn](../../issues) để danh sách đầy đủ hơn.
