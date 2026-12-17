@@ -58,7 +58,7 @@ mawala ang progreso kapag muling in-install ang APK.
 
 | 📱 Device | ⚙️ Chipset | 🎮 GPU | 📊 Status |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Nasubukan — nalalaro |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Nasubukan — nalalaro |
 
 Naglalaro sa ibang phone? [I-report ang device at FPS mo](../../issues) para lumaki ang table.
 

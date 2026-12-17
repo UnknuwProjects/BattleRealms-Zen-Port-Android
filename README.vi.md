@@ -56,7 +56,7 @@ lại APK sẽ không làm mất tiến trình.
 
 | 📱 Thiết bị | ⚙️ Chipset | 🎮 GPU | 📊 Trạng thái |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Đã thử — chơi được |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Đã thử — chơi được |
 
 Chơi trên điện thoại khác? [Báo thiết bị và FPS của bạn](../../issues) để bảng đầy đủ hơn.
 

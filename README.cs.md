@@ -52,7 +52,7 @@ APK nezpůsobí ztrátu postupu.
 
 | 📱 Zařízení | ⚙️ Čipset | 🎮 GPU | 📊 Stav |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Otestováno — hratelné |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Otestováno — hratelné |
 
 Hrajete na jiném telefonu? [Nahlaste zařízení a FPS](../../issues), ať tabulka roste.
 

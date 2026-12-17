@@ -53,7 +53,7 @@ tidak menghilangkan progres.
 
 | 📱 Perangkat | ⚙️ Chipset | 🎮 GPU | 📊 Status |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Teruji — bisa dimainkan |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Teruji — bisa dimainkan |
 
 Main di HP lain? [Laporkan perangkat dan FPS-mu](../../issues) supaya tabelnya bertambah.
 

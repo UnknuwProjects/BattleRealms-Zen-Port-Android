@@ -53,7 +53,7 @@ nie usuwa postępów.
 
 | 📱 Urządzenie | ⚙️ Chipset | 🎮 GPU | 📊 Status |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Przetestowane — grywalne |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Przetestowane — grywalne |
 
 Grasz na innym telefonie? [Zgłoś urządzenie i FPS](../../issues), aby tabela rosła.
 

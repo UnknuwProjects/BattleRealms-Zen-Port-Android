@@ -52,7 +52,7 @@ does not lose progress.
 
 | 📱 Device | ⚙️ Chipset | 🎮 GPU | 📊 Status |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Tested — playable |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Tested — playable |
 
 Playing on another phone? [Report your device and FPS](../../issues) so the table can grow.
 

@@ -57,7 +57,7 @@ réinstaller l'APK ne fait pas perdre votre progression.
 
 | 📱 Appareil | ⚙️ Chipset | 🎮 GPU | 📊 Statut |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Testé — jouable |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Testé — jouable |
 
 Vous jouez sur un autre téléphone ? [Signalez votre appareil et vos FPS](../../issues) pour étoffer le tableau.
 

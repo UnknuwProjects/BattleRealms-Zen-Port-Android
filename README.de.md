@@ -57,7 +57,7 @@ Neuinstallation der APK keinen Fortschritt löscht.
 
 | 📱 Gerät | ⚙️ Chipsatz | 🎮 GPU | 📊 Status |
 |---|---|---|---|
-| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Getestet — spielbar |
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ✅ Getestet — spielbar |
 
 Spielst du auf einem anderen Handy? [Melde dein Gerät und deine FPS](../../issues), damit die Tabelle wächst.
 
