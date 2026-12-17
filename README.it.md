@@ -70,7 +70,7 @@ Giochi su un altro telefono? [Segnala dispositivo e FPS](../../issues) per far c
 
 ## Supporto
 
-UnknuwProjects mantiene questo port gratuito per tutti — niente pubblicità, niente paywall, solo il gioco sul tuo telefono. Se ti ha fatto sorridere e vuoi ricambiare, i link sono qui. Del tutto facoltativo; giocarci e condividerlo con gli amici conta già tantissimo.
+UnknuwProjects mantiene questo port gratuito per tutti — niente pubblicità, niente paywall, solo il gioco sul tuo telefono. Se ti ha fatto sorridere e vuoi ricambiare, i link sono qui. Del tutto facoltativo; giocarci e condividerlo con gli amici conta già tantissimo. Dietro le quinte, alcuni strumenti per costruire questo port sono abbonamenti a pagamento: il supporto aiuta a coprirli.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 

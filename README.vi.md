@@ -70,7 +70,7 @@ Chơi trên điện thoại khác? [Báo thiết bị và FPS của bạn](../..
 
 ## Ủng hộ
 
-UnknuwProjects giữ bản port này miễn phí cho mọi người — không quảng cáo, không paywall, chỉ là game trên điện thoại của bạn. Nếu nó làm bạn mỉm cười và bạn muốn đáp lại, các liên kết ở đây. Hoàn toàn tự nguyện; chơi và chia sẻ với bạn bè đã rất ý nghĩa rồi.
+UnknuwProjects giữ bản port này miễn phí cho mọi người — không quảng cáo, không paywall, chỉ là game trên điện thoại của bạn. Nếu nó làm bạn mỉm cười và bạn muốn đáp lại, các liên kết ở đây. Hoàn toàn tự nguyện; chơi và chia sẻ với bạn bè đã rất ý nghĩa rồi. Phía sau hậu trường, một số công cụ để xây dựng bản port này là đăng ký trả phí — sự ủng hộ giúp trang trải chúng.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
