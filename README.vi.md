@@ -54,9 +54,9 @@ lại APK sẽ không làm mất tiến trình.
 
 ## 📱 Hiệu năng
 
-| 📱 Thiết bị | ⚙️ Chipset | 🎮 GPU | ⚡ FPS | 📊 Trạng thái |
-|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Mượt | ✅ Đã thử — chơi được |
+| 📱 Thiết bị | ⚙️ Chipset | 🎮 GPU | 🖼️ Đồ họa | ⚡ FPS | 📊 Trạng thái |
+|---|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Mượt | ✅ Đã thử — chơi được |
 
 Màu FPS: 🟩 60+ Mượt · 🟨 30–59 Chơi được · 🟥 <30 Nặng
 

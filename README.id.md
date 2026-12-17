@@ -51,9 +51,9 @@ tidak menghilangkan progres.
 
 ## 📱 Performa
 
-| 📱 Perangkat | ⚙️ Chipset | 🎮 GPU | ⚡ FPS | 📊 Status |
-|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Lancar | ✅ Teruji — bisa dimainkan |
+| 📱 Perangkat | ⚙️ Chipset | 🎮 GPU | 🖼️ Grafis | ⚡ FPS | 📊 Status |
+|---|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Lancar | ✅ Teruji — bisa dimainkan |
 
 Arti warna FPS: 🟩 60+ Lancar · 🟨 30–59 Bisa dimainkan · 🟥 <30 Berat
 

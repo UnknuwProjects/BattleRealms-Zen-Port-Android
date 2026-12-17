@@ -54,9 +54,9 @@ reinstallare l'APK non fa perdere i progressi.
 
 ## 📱 Prestazioni
 
-| 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | ⚡ FPS | 📊 Stato |
-|---|---|---|---|---|
-| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Fluido | ✅ Testato — giocabile |
+| 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | 🖼️ Grafica | ⚡ FPS | 📊 Stato |
+|---|---|---|---|---|---|
+| Redmi Note 12 Pro 5G | Dimensity 1080 | Mali-G68 MC4 | 2400×1080 · 100% · Vulkan | ![60+ FPS](https://img.shields.io/badge/FPS-60%2B-brightgreen?style=flat-square) Fluido | ✅ Testato — giocabile |
 
 Colori FPS: 🟩 60+ Fluido · 🟨 30–59 Giocabile · 🟥 <30 Pesante
 
