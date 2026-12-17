@@ -68,7 +68,7 @@ FPS из журнала устройства (236 замеров; диапазо
 
 ## Поддержка
 
-UnknuwProjects держит этот порт бесплатным для всех — без рекламы, без пейволла, просто игра на вашем телефоне. Если он вызвал у вас улыбку и вы хотите что-то вернуть, ссылки здесь. Полностью добровольно; играть и делиться с друзьями уже очень ценно. За кулисами часть инструментов для этого порта — платные подписки; поддержка помогает их покрывать.
+Этот порт бесплатен для всех. Добровольная поддержка помогает покрывать платные инструменты и дальнейшую разработку — спасибо.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -80,8 +80,6 @@ UnknuwProjects держит этот порт бесплатным для все
 </p>
 
 </details>
-
-Спасибо, что вы часть этого сообщества.
 
 ## Отказ от ответственности
 

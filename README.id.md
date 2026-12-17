@@ -67,7 +67,7 @@ Main di HP lain? [Laporkan perangkat dan FPS-mu](../../issues) supaya daftarnya 
 
 ## Dukungan
 
-UnknuwProjects menjaga port ini gratis buat semua orang — tanpa iklan, tanpa bayar, langsung main di HP. Kalau port ini bikin kamu senyum dan ingin memberi kembali, link-nya ada di sini. Sepenuhnya sukarela; main dan membagikannya ke teman saja sudah berarti besar. Di balik layar, sebagian perangkat buat membangun port ini berlangganan berbayar — dukungan membantu menutup biayanya.
+Port ini gratis untuk semua. Dukungan sukarela membantu biaya perangkat berbayar dan pengembangan berikutnya — terima kasih.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -79,8 +79,6 @@ UnknuwProjects menjaga port ini gratis buat semua orang — tanpa iklan, tanpa b
 </p>
 
 </details>
-
-Terima kasih sudah jadi bagian komunitas ini.
 
 ## Disclaimer
 

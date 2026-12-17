@@ -66,7 +66,7 @@ Hrajete na jiném telefonu? [Nahlaste zařízení a FPS](../../issues), ať sezn
 
 ## Podpora
 
-UnknuwProjects drží tento port zdarma pro všechny — bez reklam, bez paywallu, prostě hra ve vašem telefonu. Pokud vám vykouzlil úsměv a chcete něco vrátit, odkazy jsou tady. Zcela dobrovolné; hrát a sdílet s přáteli už znamená hodně. V zákulisí jsou některé nástroje pro tento port placená předplatná — podpora pomáhá je pokrýt.
+Tento port je zdarma pro všechny. Dobrovolná podpora pomáhá pokrýt placené nástroje a další vývoj — děkuji.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -78,8 +78,6 @@ UnknuwProjects drží tento port zdarma pro všechny — bez reklam, bez paywall
 </p>
 
 </details>
-
-Děkuji, že jste součástí této komunity.
 
 ## Upozornění
 

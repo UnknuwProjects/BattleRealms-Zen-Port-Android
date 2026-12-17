@@ -71,7 +71,7 @@ Spielst du auf einem anderen Handy? [Melde dein Gerät und deine FPS](../../issu
 
 ## Unterstützung
 
-UnknuwProjects hält diesen Port für alle kostenlos — keine Werbung, keine Paywall, einfach das Spiel auf deinem Handy. Wenn er dich zum Lächeln gebracht hat und du etwas zurückgeben möchtest, sind die Links hier. Völlig freiwillig; Spielen und Teilen mit Freunden bedeutet schon viel. Hinter den Kulissen sind einige Werkzeuge für diesen Port kostenpflichtige Abos — Unterstützung hilft, sie zu decken.
+Dieser Port ist für alle kostenlos. Freiwillige Unterstützung hilft, kostenpflichtige Werkzeuge und die weitere Entwicklung zu decken — danke.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -83,8 +83,6 @@ UnknuwProjects hält diesen Port für alle kostenlos — keine Werbung, keine Pa
 </p>
 
 </details>
-
-Danke, dass du Teil dieser Community bist.
 
 ## Haftungsausschluss
 

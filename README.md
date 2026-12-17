@@ -66,7 +66,7 @@ Playing on another phone? [Report your device and FPS](../../issues) so the list
 
 ## Support
 
-UnknuwProjects keeps this port free for everyone — no ads, no paywall, just the game on your phone. If it put a smile on your face and you feel like giving something back, these links are here. Completely optional; playing and sharing it with friends already means a lot. Behind the scenes, some of the tools used to build this port are paid subscriptions — support helps cover those.
+This port is free for everyone. Voluntary support helps cover paid tools and future development — thank you.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -78,8 +78,6 @@ UnknuwProjects keeps this port free for everyone — no ads, no paywall, just th
 </p>
 
 </details>
-
-Thank you for being part of this community.
 
 ## Disclaimer
 

@@ -71,7 +71,7 @@ FPS del registro del dispositivo (236 muestras; rango sin picos de carga).
 
 ## Apoyo
 
-UnknuwProjects mantiene este port gratis para todos: sin anuncios, sin muros de pago, solo el juego en tu teléfono. Si te sacó una sonrisa y quieres devolver algo, aquí están los enlaces. Totalmente opcional; jugar y compartirlo con amigos ya significa mucho. Entre bastidores, algunas herramientas para construir este port son suscripciones de pago; el apoyo ayuda a cubrirlas.
+Este port es gratis para todos. El apoyo voluntario ayuda a cubrir las herramientas de pago y el desarrollo futuro. ¡Gracias!
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -83,8 +83,6 @@ UnknuwProjects mantiene este port gratis para todos: sin anuncios, sin muros de 
 </p>
 
 </details>
-
-Gracias por formar parte de esta comunidad.
 
 ## Aviso legal
 

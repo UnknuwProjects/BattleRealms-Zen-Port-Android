@@ -69,7 +69,7 @@ FPS จากบันทึกอุปกรณ์ (236 ตัวอย่า�
 
 ## การสนับสนุน
 
-UnknuwProjects เก็บพอร์ตนี้ให้ฟรีสำหรับทุกคน — ไม่มีโฆษณา ไม่มีเพย์วอลล์ แค่เกมบนมือถือของคุณ หากมันทำให้คุณยิ้มและอยากตอบแทน ลิงก์อยู่ที่นี่ เป็นไปโดยสมัครใจทั้งหมด เล่นและแชร์ให้เพื่อนก็มีความหมายมากแล้ว เบื้องหลัง เครื่องมือบางอย่างสำหรับสร้างพอร์ตนี้เป็นสมาชิกแบบเสียเงิน การสนับสนุนช่วยครอบคลุมค่าใช้จ่ายเหล่านั้น
+พอร์ตนี้ฟรีสำหรับทุกคน การสนับสนุนโดยสมัครใจช่วยครอบคลุมเครื่องมือแบบเสียเงินและการพัฒนาต่อไป — ขอบคุณ
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -81,8 +81,6 @@ UnknuwProjects เก็บพอร์ตนี้ให้ฟรีสำห�
 </p>
 
 </details>
-
-ขอบคุณที่เป็นส่วนหนึ่งของชุมชนนี้
 
 ## ข้อสงวนสิทธิ์
 

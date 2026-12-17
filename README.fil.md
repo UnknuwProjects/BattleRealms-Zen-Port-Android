@@ -72,7 +72,7 @@ Naglalaro sa ibang phone? [I-report ang device at FPS mo](../../issues) para lum
 
 ## Suporta
 
-Pinapanatili ng UnknuwProjects na libre ang port na ito para sa lahat — walang ads, walang paywall, laro lang sa phone mo. Kung napangiti ka nito at gusto mong magbalik, nandito ang mga link. Lubos na boluntaryo; ang paglalaro at pagbabahagi sa mga kaibigan ay malaking bagay na. Sa likod ng eksena, ang ilang tool para buuin ang port na ito ay bayad na subscription — nakakatulong ang suporta para mabayaran ang mga ito.
+Libre ang port na ito para sa lahat. Ang boluntaryong suporta ay nakakatulong sa bayad na mga tool at susunod na development — salamat.
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
@@ -84,8 +84,6 @@ Pinapanatili ng UnknuwProjects na libre ang port na ito para sa lahat — walang
 </p>
 
 </details>
-
-Salamat sa pagiging bahagi ng komunidad na ito.
 
 ## Disclaimer
 
