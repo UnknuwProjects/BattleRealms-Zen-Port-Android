@@ -50,14 +50,14 @@ APK nezpůsobí ztrátu postupu.
 
 ## 📱 Výkon
 
-| 📱 Zařízení | ⚙️ Čipset | 🎮 GPU | 🖼️ Grafika | ⚡ FPS | 📊 Stav |
-|---|---|---|---|---|---|
-| ![Redmi Note 12 Pro 5G](https://img.shields.io/badge/Redmi_Note_12_Pro-5G-FF6900?style=flat-square&logo=xiaomi&logoColor=white) | ![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) | ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) | ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![průměr 110](https://img.shields.io/badge/pr%C5%AFm%C4%9Br-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Plynulé](https://img.shields.io/badge/%E2%9A%A1_Plynul%C3%A9-brightgreen?style=flat-square) | ![Otestováno — hratelné](https://img.shields.io/badge/%E2%9C%85_Otestov%C3%A1no-hrateln%C3%A9-brightgreen?style=flat-square) |
+**📱 Redmi Note 12 Pro 5G**
+
+![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![průměr 110](https://img.shields.io/badge/pr%C5%AFm%C4%9Br-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Plynulé](https://img.shields.io/badge/%E2%9A%A1_Plynul%C3%A9-brightgreen?style=flat-square) ![Otestováno — hratelné](https://img.shields.io/badge/%E2%9C%85_Otestov%C3%A1no-hrateln%C3%A9-brightgreen?style=flat-square)
 
 Barvy FPS: 🟩 60+ Plynulé · 🟨 30–59 Hratelné · 🟥 <30 Náročné
 FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 
-Hrajete na jiném telefonu? [Nahlaste zařízení a FPS](../../issues), ať tabulka roste.
+Hrajete na jiném telefonu? [Nahlaste zařízení a FPS](../../issues), ať seznam roste.
 
 ## Poděkování
 

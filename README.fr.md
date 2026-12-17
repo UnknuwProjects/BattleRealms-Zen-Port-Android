@@ -55,14 +55,14 @@ réinstaller l'APK ne fait pas perdre votre progression.
 
 ## 📱 Performances
 
-| 📱 Appareil | ⚙️ Chipset | 🎮 GPU | 🖼️ Graphismes | ⚡ FPS | 📊 Statut |
-|---|---|---|---|---|---|
-| ![Redmi Note 12 Pro 5G](https://img.shields.io/badge/Redmi_Note_12_Pro-5G-FF6900?style=flat-square&logo=xiaomi&logoColor=white) | ![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) | ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) | ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![moyenne 110](https://img.shields.io/badge/moyenne-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Fluide](https://img.shields.io/badge/%E2%9A%A1_Fluide-brightgreen?style=flat-square) | ![Testé — jouable](https://img.shields.io/badge/%E2%9C%85_Test%C3%A9-jouable-brightgreen?style=flat-square) |
+**📱 Redmi Note 12 Pro 5G**
+
+![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![moyenne 110](https://img.shields.io/badge/moyenne-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Fluide](https://img.shields.io/badge/%E2%9A%A1_Fluide-brightgreen?style=flat-square) ![Testé — jouable](https://img.shields.io/badge/%E2%9C%85_Test%C3%A9-jouable-brightgreen?style=flat-square)
 
 Couleurs FPS: 🟩 60+ Fluide · 🟨 30–59 Jouable · 🟥 <30 Lourd
 FPS du journal de l’appareil (236 échantillons ; plage sans pics de chargement).
 
-Vous jouez sur un autre téléphone ? [Signalez votre appareil et vos FPS](../../issues) pour étoffer le tableau.
+Vous jouez sur un autre téléphone ? [Signalez votre appareil et vos FPS](../../issues) pour étoffer la liste.
 
 ## Crédits
 

@@ -51,14 +51,14 @@ nie usuwa postępów.
 
 ## 📱 Wydajność
 
-| 📱 Urządzenie | ⚙️ Chipset | 🎮 GPU | 🖼️ Grafika | ⚡ FPS | 📊 Status |
-|---|---|---|---|---|---|
-| ![Redmi Note 12 Pro 5G](https://img.shields.io/badge/Redmi_Note_12_Pro-5G-FF6900?style=flat-square&logo=xiaomi&logoColor=white) | ![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) | ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) | ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) | ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![średnio 110](https://img.shields.io/badge/%C5%9Brednio-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Płynnie](https://img.shields.io/badge/%E2%9A%A1_P%C5%82ynnie-brightgreen?style=flat-square) | ![Przetestowane — grywalne](https://img.shields.io/badge/%E2%9C%85_Przetestowane-grywalne-brightgreen?style=flat-square) |
+**📱 Redmi Note 12 Pro 5G**
+
+![MediaTek Dimensity 1080](https://img.shields.io/badge/Dimensity-1080-ED1C24?style=flat-square&logo=mediatek&logoColor=white) ![Mali-G68 MC4](https://img.shields.io/badge/Mali--G68-MC4-0091BD?style=flat-square&logo=arm&logoColor=white) ![2400×1080 · 100% · Vulkan](https://img.shields.io/badge/2400%C3%971080-100%25_Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white) ![51–200 FPS](https://img.shields.io/badge/FPS-51%E2%80%93200-brightgreen?style=flat-square) ![średnio 110](https://img.shields.io/badge/%C5%9Brednio-110-brightgreen?style=flat-square&logo=speedtest&logoColor=white) ![Płynnie](https://img.shields.io/badge/%E2%9A%A1_P%C5%82ynnie-brightgreen?style=flat-square) ![Przetestowane — grywalne](https://img.shields.io/badge/%E2%9C%85_Przetestowane-grywalne-brightgreen?style=flat-square)
 
 Kolory FPS: 🟩 60+ Płynnie · 🟨 30–59 Grywalne · 🟥 <30 Mało płynnie
 FPS z dziennika urządzenia (236 próbek; zakres bez skoków ładowania).
 
-Grasz na innym telefonie? [Zgłoś urządzenie i FPS](../../issues), aby tabela rosła.
+Grasz na innym telefonie? [Zgłoś urządzenie i FPS](../../issues), aby lista rosła.
 
 ## Podziękowania
 
