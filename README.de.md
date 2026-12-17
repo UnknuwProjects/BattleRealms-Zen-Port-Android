@@ -63,7 +63,7 @@ FPS-Farben: 🟩 60+ Flüssig · 🟨 30–59 Spielbar · 🟥 <30 Ruckelig
 
 FPS aus dem Geräteprotokoll (236 Messwerte; Bereich ohne Lade-Spitzen).
 
-Spielst du auf einem anderen Handy? [Melde dein Gerät und deine FPS](../../issues/new?template=performance-report.yml), damit die Liste wächst.
+Spielst du auf einem anderen Handy? [Lade dein Geräte-Log hoch](../../issues/new?template=performance-report.yml), damit die Liste wächst.
 
 ## Credits
 

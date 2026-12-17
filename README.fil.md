@@ -64,7 +64,7 @@ Kulay ng FPS: 🟩 60+ Makinis · 🟨 30–59 Nalalaro · 🟥 <30 Mabigat
 
 FPS mula sa log ng device (236 sample; saklaw na tinanggal ang loading spikes).
 
-Naglalaro sa ibang phone? [I-report ang device at FPS mo](../../issues/new?template=performance-report.yml) para lumaki ang listahan.
+Naglalaro sa ibang phone? [I-upload ang log ng device mo](../../issues/new?template=performance-report.yml) para lumaki ang listahan.
 
 ## Mga Credit
 
