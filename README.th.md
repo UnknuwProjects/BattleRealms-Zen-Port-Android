@@ -12,9 +12,9 @@ Realms: Zen Edition** (เวอร์ชัน `1.60.1`, DX9)
 > สำเนา **Battle Realms: Zen Edition** `1.60.1` (DX9) ของคุณเองที่ได้มา
 > อย่างถูกกฎหมาย
 
-สนับสนุนผู้พัฒนาเดิม — เป็นเจ้าของสำเนาเกมของคุณเองบน Steam:
+Battle Realms สร้างโดย Ed Del Castillo และ Liquid Entertainment หากพอร์ตนี้ทำให้คุณนึกถึงความทรงจำดี ๆ โปรดสนับสนุนพวกเขาโดยตรง: ซื้อสำเนาของคุณเองบน Steam หรือร่วมช่วยเหลือผ่าน GoFundMe อย่างเป็นทางการ Help Fund Battle Realms
 
-[![ซื้อบน Steam](https://img.shields.io/badge/%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9A%E0%B8%99%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
+[![ซื้อบน Steam](https://img.shields.io/badge/%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9A%E0%B8%99%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![สนับสนุนบน GoFundMe](https://img.shields.io/badge/%E0%B8%AA%E0%B8%99%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%99%E0%B8%B8%E0%B8%99%E0%B8%9A%E0%B8%99%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
 ## คุณสมบัติ
 

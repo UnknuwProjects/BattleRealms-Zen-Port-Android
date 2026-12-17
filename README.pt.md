@@ -12,9 +12,9 @@ Baixe o APK mais recente na página de [Releases](../../releases).
 > jogo. Você deve fornecer sua própria cópia de **Battle Realms: Zen
 > Edition** `1.60.1` (DX9) adquirida legalmente.
 
-Apoie os desenvolvedores originais — adquira sua própria cópia do jogo na Steam:
+Battle Realms foi criado por Ed Del Castillo e pela Liquid Entertainment. Se este port traz boas lembranças, apoie-os diretamente: compre sua cópia na Steam ou contribua no GoFundMe oficial Help Fund Battle Realms.
 
-[![Comprar na Steam](https://img.shields.io/badge/Comprar%20na%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
+[![Comprar na Steam](https://img.shields.io/badge/Comprar%20na%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Apoiar no GoFundMe](https://img.shields.io/badge/Apoiar%20no%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
 ## Recursos
 

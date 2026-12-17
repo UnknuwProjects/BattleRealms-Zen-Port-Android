@@ -12,9 +12,9 @@
 > предоставить собственную, легально приобретённую копию **Battle
 > Realms: Zen Edition** `1.60.1` (DX9).
 
-Поддержите оригинальных разработчиков — приобретите собственную копию игры в Steam:
+Battle Realms создали Ed Del Castillo и Liquid Entertainment. Если этот порт возвращает тёплые воспоминания, поддержите их напрямую: купите собственную копию в Steam или помогите через их официальный GoFundMe Help Fund Battle Realms.
 
-[![Купить в Steam](https://img.shields.io/badge/%D0%9A%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
+[![Купить в Steam](https://img.shields.io/badge/%D0%9A%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Поддержать на GoFundMe](https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
 ## Возможности
 

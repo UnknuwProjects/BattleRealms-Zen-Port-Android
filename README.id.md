@@ -12,9 +12,9 @@ Unduh APK terbaru dari halaman [Releases](../../releases).
 > Kamu harus menyediakan salinan **Battle Realms: Zen Edition** `1.60.1`
 > (DX9) milikmu sendiri yang diperoleh secara legal.
 
-Dukung pengembang aslinya — dapatkan salinan game milikmu sendiri di Steam:
+Battle Realms diciptakan oleh Ed Del Castillo dan Liquid Entertainment. Kalau port ini mengembalikan kenangan baik, dukung mereka langsung: beli salinanmu sendiri di Steam atau ikut membantu lewat GoFundMe resmi Help Fund Battle Realms.
 
-[![Beli di Steam](https://img.shields.io/badge/Beli%20di%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
+[![Beli di Steam](https://img.shields.io/badge/Beli%20di%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Dukung di GoFundMe](https://img.shields.io/badge/Dukung%20di%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
 ## Fitur
 

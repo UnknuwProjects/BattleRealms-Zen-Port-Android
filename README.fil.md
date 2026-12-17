@@ -13,9 +13,9 @@ I-download ang pinakabagong APK mula sa pahinang [Releases](../../releases).
 > legal na nakuha na kopya ng **Battle Realms: Zen Edition** `1.60.1`
 > (DX9).
 
-Suportahan ang orihinal na developers — kunin ang sarili mong kopya ng laro sa Steam:
+Ang Battle Realms ay nilikha nina Ed Del Castillo at Liquid Entertainment. Kung nagbabalik ng magagandang alaala ang port na ito, suportahan sila nang direkta: bilhin ang sarili mong kopya sa Steam o tumulong sa opisyal nilang Help Fund Battle Realms GoFundMe.
 
-[![Bilhin sa Steam](https://img.shields.io/badge/Bilhin%20sa%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
+[![Bilhin sa Steam](https://img.shields.io/badge/Bilhin%20sa%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Suportahan sa GoFundMe](https://img.shields.io/badge/Suportahan%20sa%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
 ## Mga Tampok
 

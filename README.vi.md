@@ -12,9 +12,9 @@ Tải APK mới nhất từ trang [Releases](../../releases).
 > trò chơi nào. Bạn phải tự cung cấp bản sao **Battle Realms: Zen
 > Edition** `1.60.1` (DX9) được mua hợp pháp của riêng mình.
 
-Ủng hộ nhà phát triển gốc — sở hữu bản sao game của riêng bạn trên Steam:
+Battle Realms do Ed Del Castillo và Liquid Entertainment tạo ra. Nếu bản port này gợi lại kỷ niệm đẹp, hãy ủng hộ họ trực tiếp: mua bản sao của riêng bạn trên Steam hoặc góp sức qua GoFundMe chính thức Help Fund Battle Realms.
 
-[![Mua trên Steam](https://img.shields.io/badge/Mua%20tr%C3%AAn%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
+[![Mua trên Steam](https://img.shields.io/badge/Mua%20tr%C3%AAn%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/) [![Ủng hộ trên GoFundMe](https://img.shields.io/badge/%E1%BB%A6ng%20h%E1%BB%99%20tr%C3%AAn%20GoFundMe-00B964?style=for-the-badge&logo=gofundme&logoColor=white)](https://www.gofundme.com/f/help-fund-battle-realms)
 
 ## Tính năng
 
