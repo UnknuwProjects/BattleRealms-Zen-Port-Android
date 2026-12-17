@@ -1,4 +1,4 @@
-[English](README.md) · [Bahasa Indonesia](README.id.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Filipino](README.fil.md) · [Tiếng Việt](README.vi.md) · [Русский](README.ru.md) · [ไทย](README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
 
 # Battle Realms: Zen Edition — Port para Android
 
@@ -11,6 +11,10 @@ Descarga el APK más reciente desde la página de [Releases](../../releases).
 > Este repositorio y sus versiones **no** incluyen ningún archivo del
 > juego. Debes aportar tu propia copia de **Battle Realms: Zen Edition**
 > `1.60.1` (DX9) adquirida legalmente.
+
+Apoya a los desarrolladores originales: consigue tu propia copia del juego en Steam:
+
+[![Comprar en Steam](https://img.shields.io/badge/Comprar%20en%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
 
 ## Características
 
@@ -49,6 +53,14 @@ Descarga el APK más reciente desde la página de [Releases](../../releases).
 Tus partidas guardadas y ajustes permanecen en la carpeta del juego, así
 que reinstalar el APK no hace que pierdas tu progreso.
 
+## 📱 Rendimiento
+
+| 📱 Dispositivo | ⚙️ Chipset | 🎮 GPU | 📊 Estado |
+|---|---|---|---|
+| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Probado — jugable |
+
+¿Juegas en otro teléfono? [Reporta tu dispositivo y FPS](../../issues) para ampliar la tabla.
+
 ## Créditos
 
 - Base de recompilación: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
@@ -59,9 +71,7 @@ Este port lo desarrollo y mantengo en mi tiempo libre, con
 herramientas de desarrollo de pago. Si te gusta y quieres ayudar a que
 el proyecto siga adelante, puedes apoyarlo aquí:
 
-- [Ko-fi](https://ko-fi.com/unknuwprojects)
-- [Saweria](https://saweria.co/Unknuw)
-- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
 Gracias: cada aporte ayuda a cubrir las herramientas y el tiempo
 detrás de las próximas actualizaciones.

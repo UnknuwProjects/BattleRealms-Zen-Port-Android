@@ -1,4 +1,4 @@
-[English](README.md) · [Bahasa Indonesia](README.id.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Filipino](README.fil.md) · [Tiếng Việt](README.vi.md) · [Русский](README.ru.md) · [ไทย](README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
 
 # Battle Realms: Zen Edition — Android Port
 
@@ -12,6 +12,10 @@ I-download ang pinakabagong APK mula sa pahinang [Releases](../../releases).
 > ng anumang file ng laro. Kailangan mong magbigay ng sarili mong
 > legal na nakuha na kopya ng **Battle Realms: Zen Edition** `1.60.1`
 > (DX9).
+
+Suportahan ang orihinal na developers — kunin ang sarili mong kopya ng laro sa Steam:
+
+[![Bilhin sa Steam](https://img.shields.io/badge/Bilhin%20sa%20Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/)
 
 ## Mga Tampok
 
@@ -50,6 +54,14 @@ I-download ang pinakabagong APK mula sa pahinang [Releases](../../releases).
 Nananatili ang mga save at setting mo sa folder ng laro, kaya hindi
 mawala ang progreso kapag muling in-install ang APK.
 
+## 📱 Performance
+
+| 📱 Device | ⚙️ Chipset | 🎮 GPU | 📊 Status |
+|---|---|---|---|
+| Xiaomi 22101316G | MediaTek | Mali-G68 MC4 | ✅ Nasubukan — nalalaro |
+
+Naglalaro sa ibang phone? [I-report ang device at FPS mo](../../issues) para lumaki ang table.
+
 ## Mga Credit
 
 - Base ng recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
@@ -61,9 +73,7 @@ gamit ang mga bayad na development tool. Kung nagustuhan mo ito at
 gusto mong makatulong na magpatuloy ang proyekto, maaari kang
 sumuporta dito:
 
-- [Ko-fi](https://ko-fi.com/unknuwprojects)
-- [Saweria](https://saweria.co/Unknuw)
-- [Sociabuzz](https://sociabuzz.com/unknuw/tribe)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/unknuwprojects) [![Saweria](https://img.shields.io/badge/Saweria-FFAA00?style=for-the-badge)](https://saweria.co/Unknuw) [![Sociabuzz](https://img.shields.io/badge/Sociabuzz-6C5CE7?style=for-the-badge)](https://sociabuzz.com/unknuw/tribe) [![Trakteer](https://img.shields.io/badge/Trakteer-E5484D?style=for-the-badge)](https://trakteer.id/UnknuwProjects)
 
 Salamat — ang bawat suporta ay nakakatulong sa mga tool at oras sa
 likod ng mga susunod na update.
