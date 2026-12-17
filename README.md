@@ -58,7 +58,7 @@ FPS colours: 🟩 60+ Smooth · 🟨 30–59 Playable · 🟥 <30 Heavy
 
 FPS from device log (236 samples; range trimmed of loading spikes).
 
-Playing on another phone? [Upload your device log](../../issues/new?template=performance-report-en.yml) so the list can grow.
+[Help us fill the device performance list](../../issues/new?template=performance-report-en.yml) — upload your log, we read everything from your phone model to its FPS and add it to the tested-device list.
 
 ## Credits
 

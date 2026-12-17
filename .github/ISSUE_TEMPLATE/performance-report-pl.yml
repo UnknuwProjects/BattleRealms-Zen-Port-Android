@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Pomóż nam uzupełnić listę wydajności urządzeń — prześlij log, odczytamy wszystko od modelu telefonu po FPS i dodamy go do listy przetestowanych urządzeń.
+
         ## Jak zdobyć plik logu
 
         1. Zagraj chwilę jak zwykle.

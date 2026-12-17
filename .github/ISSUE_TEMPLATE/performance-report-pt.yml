@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Ajude-nos a preencher a lista de desempenho por dispositivo — envie seu log, lemos do modelo do seu celular até o FPS e adicionamos à lista de dispositivos testados.
+
         ## Como obter o arquivo de log
 
         1. Jogue um pouco como sempre.

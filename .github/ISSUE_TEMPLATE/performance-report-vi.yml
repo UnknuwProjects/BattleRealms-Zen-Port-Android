@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Hãy giúp chúng tôi điền danh sách hiệu năng thiết bị — tải lên log của bạn, chúng tôi đọc từ mẫu điện thoại đến FPS và thêm vào danh sách thiết bị đã kiểm tra.
+
         ## Cách lấy file log
 
         1. Chơi một lúc như thường.

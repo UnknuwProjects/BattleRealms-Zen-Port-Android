@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Bantu kami mengisi daftar performa perangkat — upload log-mu, kami baca model HP sampai FPS-nya dan menambahkannya ke daftar perangkat teruji.
+
         ## Cara mendapatkan file log
 
         1. Main dulu sebentar seperti biasa.

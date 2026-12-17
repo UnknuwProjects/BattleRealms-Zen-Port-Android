@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Pomozte nám naplnit seznam výkonu zařízení — nahrajte log, přečteme vše od modelu telefonu po FPS a přidáme ho do seznamu otestovaných zařízení.
+
         ## Jak získat soubor logu
 
         1. Chvíli hrajte jako obvykle.

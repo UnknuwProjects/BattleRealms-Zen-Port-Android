@@ -63,7 +63,7 @@ Colores de FPS: 🟩 60+ Fluido · 🟨 30–59 Jugable · 🟥 <30 Pesado
 
 FPS del registro del dispositivo (236 muestras; rango sin picos de carga).
 
-¿Juegas en otro teléfono? [Sube el registro de tu dispositivo](../../issues/new?template=performance-report-es.yml) para ampliar la lista.
+[Ayúdanos a completar la lista de rendimiento por dispositivo](../../issues/new?template=performance-report-es.yml): sube tu registro, leemos desde el modelo de tu teléfono hasta sus FPS y lo añadimos a la lista de dispositivos probados.
 
 ## Créditos
 

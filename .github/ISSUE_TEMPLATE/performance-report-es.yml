@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Ayúdanos a completar la lista de rendimiento por dispositivo: sube tu registro, leemos desde el modelo de tu teléfono hasta sus FPS y lo añadimos a la lista de dispositivos probados.
+
         ## Cómo obtener el archivo de registro
 
         1. Juega un rato como siempre.

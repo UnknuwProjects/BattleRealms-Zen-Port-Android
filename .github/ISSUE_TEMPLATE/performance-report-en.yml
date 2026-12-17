@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Help us fill the device performance list — upload your log, we read everything from your phone model to its FPS and add it to the tested-device list.
+
         ## How to get the log file
 
         1. Play for a bit as usual.

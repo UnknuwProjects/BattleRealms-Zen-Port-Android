@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Hilf uns, die Geräte-Performance-Liste zu füllen — lade dein Log hoch, wir lesen vom Handymodell bis zu den FPS alles aus und tragen es in die Liste getesteter Geräte ein.
+
         ## So bekommst du die Logdatei
 
         1. Spiele kurz wie gewohnt.

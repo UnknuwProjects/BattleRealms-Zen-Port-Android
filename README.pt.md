@@ -62,7 +62,7 @@ Cores de FPS: 🟩 60+ Fluido · 🟨 30–59 Jogável · 🟥 <30 Pesado
 
 FPS do registo do dispositivo (236 amostras; intervalo sem picos de carregamento).
 
-Joga em outro celular? [Envie o log do seu dispositivo](../../issues/new?template=performance-report-pt.yml) para a lista crescer.
+[Ajude-nos a preencher a lista de desempenho por dispositivo](../../issues/new?template=performance-report-pt.yml) — envie seu log, lemos do modelo do seu celular até o FPS e adicionamos à lista de dispositivos testados.
 
 ## Créditos
 
