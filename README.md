@@ -19,6 +19,11 @@ Battle Realms is the work of Ed Del Castillo and Liquid Entertainment. The best 
 ## Features
 
 - **Full game**: campaign, skirmish up to 8 players, and Online PvP
+- **Online multiplayer on Server SEA**: play with others without the same Wi-Fi
+- **Global chat and friends**: messages, images, voice notes, reactions,
+  mentions, private chat, and invite-to-room
+- **Player profiles**: clan icons or your own photo, bio, and online status
+- **Custom GPU drivers** matched to your phone, downloaded in-app
 - **Touch controls made for RTS**: tap to select, tap once to walk, tap
   twice to run, double-tap a unit to select all of its kind on screen
 - **Target mode** for abilities and building placement: aim first,
@@ -63,6 +68,13 @@ FPS from device log (236 samples; range trimmed of loading spikes).
 ## Credits
 
 - Recompilation base: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Optional GPU drivers are downloaded in-app from their open-source
+  projects: Turnip builds by [K11MCH1](https://github.com/K11MCH1/AdrenoToolsDrivers)
+  (Adreno 6xx/7xx), [StevenMXZ](https://github.com/StevenMXZ/freedreno_turnip-CI)
+  (Adreno 8xx) and [MrPurple666](https://github.com/MrPurple666/purple-turnip)
+  (unified), [MaliSX2](https://github.com/bmdhacks/malisx2) by bmdhacks for
+  Mali, loaded with [libadrenotools](https://github.com/bylaws/libadrenotools)
+  by bylaws. The port runs on the phone's own driver without them.
 
 ## Support
 

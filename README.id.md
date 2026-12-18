@@ -19,6 +19,11 @@ Battle Realms adalah karya Ed Del Castillo dan Liquid Entertainment. Cara terbai
 ## Fitur
 
 - **Game lengkap**: campaign, skirmish hingga 8 pemain, dan Online PvP
+- **Multiplayer online di Server SEA**: main bareng tanpa Wi-Fi yang sama
+- **Chat global dan teman**: pesan, gambar, voice note, reaksi, mention,
+  chat pribadi, dan ajak masuk room
+- **Profil pemain**: ikon klan atau foto sendiri, bio, dan status online
+- **Driver GPU kustom** sesuai HP-mu, diunduh dari dalam aplikasi
 - **Kontrol sentuh khusus RTS**: ketuk untuk memilih, ketuk sekali untuk
   berjalan, ketuk dua kali untuk berlari, ketuk dua kali unit untuk
   memilih semua unit sejenis di layar
@@ -64,6 +69,13 @@ FPS dari log perangkat (236 sampel; rentang dipangkas dari lonjakan loading).
 ## Kredit
 
 - Basis recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Driver GPU opsional diunduh dari proyek open-source-nya: Turnip oleh
+  [K11MCH1](https://github.com/K11MCH1/AdrenoToolsDrivers) (Adreno 6xx/7xx),
+  [StevenMXZ](https://github.com/StevenMXZ/freedreno_turnip-CI) (Adreno 8xx),
+  [MrPurple666](https://github.com/MrPurple666/purple-turnip) (unified),
+  [MaliSX2](https://github.com/bmdhacks/malisx2) oleh bmdhacks untuk Mali,
+  dimuat dengan [libadrenotools](https://github.com/bylaws/libadrenotools)
+  oleh bylaws. Tanpa driver itu port tetap jalan dengan driver bawaan HP.
 
 ## Dukungan
 
