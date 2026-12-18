@@ -1,0 +1,34 @@
+name: "I-upload ang log ng device"
+description: "I-upload lang ang log file, walang form"
+title: "[Performance] "
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tulungan kaming punan ang listahan ng performance ng device — i-upload ang log mo, babasahin namin mula modelo ng phone mo hanggang FPS nito at idadagdag sa listahan ng nasubok na device.
+
+        ## Paano kunin ang log file
+
+        1. Maglaro muna sandali gaya ng dati.
+        2. Buksan ang app, pumunta sa tab na **Tulong**, i-tap ang **Mag-ulat ng Bug**, tapos **I-share ang Log File**. Awtomatikong ginagawa ang sanitized report file.
+        3. I-attach ang file na iyon sa kahon sa ibaba (i-drag ito, o i-tap para pumili).
+
+        Nasa:
+        - Sarili mong game folder: `logs/` sa loob ng game folder mo
+        - Na-download sa app: `Download/Battle Realms Zen Edition Logs/`
+
+        Ang pangalan ng file ay gaya ng `BattleRealms-recomp-<petsa>.log`. Puwede rin ang `recomp.log` sa parehong folder. Mula sa log binabasa namin ang modelo, chipset, GPU, graphics at FPS — wala kang kailangang punan.
+  - type: textarea
+    id: log
+    attributes:
+      label: "Log file"
+      description: "I-drag ang log file sa kahong ito, o i-tap para pumili ng file"
+      placeholder: "I-attach ang log file dito"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Mga tala (opsyonal)"
+      placeholder: "May problema o dagdag na impormasyon?"

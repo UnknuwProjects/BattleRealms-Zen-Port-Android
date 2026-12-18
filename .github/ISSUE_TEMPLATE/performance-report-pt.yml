@@ -1,0 +1,34 @@
+name: "Enviar log do dispositivo"
+description: "Só envie seu arquivo de log, sem formulário"
+title: "[Desempenho] "
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ajude-nos a preencher a lista de desempenho por dispositivo — envie seu log, lemos do modelo do seu celular até o FPS e adicionamos à lista de dispositivos testados.
+
+        ## Como obter o arquivo de log
+
+        1. Jogue um pouco como sempre.
+        2. Abra o app, entre na aba **Ajuda**, toque em **Relatar um bug** e depois em **Compartilhar arquivo de log**. O relatório sanitizado é criado automaticamente.
+        3. Anexe esse arquivo na caixa abaixo (arraste ou toque para escolher).
+
+        O arquivo fica em:
+        - Sua própria pasta do jogo: `logs/` dentro da pasta do jogo
+        - Baixado no app: `Download/Battle Realms Zen Edition Logs/`
+
+        O arquivo se chama como `BattleRealms-recomp-<data>.log`. O `recomp.log` da mesma pasta também serve. Do log lemos modelo, chipset, GPU, gráficos e FPS — você não precisa preencher nada.
+  - type: textarea
+    id: log
+    attributes:
+      label: "Arquivo de log"
+      description: "Arraste o log para esta caixa ou toque para escolher o arquivo"
+      placeholder: "Anexe o log aqui"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Notas (opcional)"
+      placeholder: "Algum problema ou informação extra?"
