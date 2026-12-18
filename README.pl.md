@@ -63,7 +63,7 @@ FPS z dziennika urządzenia (236 próbek; zakres bez skoków ładowania).
 
 ## Podziękowania
 
-- Baza rekompilacji: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
+- Baza rekompilacji: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Wsparcie
 

@@ -68,7 +68,7 @@ FPS dari log perangkat (236 sampel; rentang dipangkas dari lonjakan loading).
 
 ## Kredit
 
-- Basis recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
+- Basis recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 - Driver GPU opsional diunduh dari proyek open-source-nya: Turnip oleh
   [K11MCH1](https://github.com/K11MCH1/AdrenoToolsDrivers) (Adreno 6xx/7xx),
   [StevenMXZ](https://github.com/StevenMXZ/freedreno_turnip-CI) (Adreno 8xx),

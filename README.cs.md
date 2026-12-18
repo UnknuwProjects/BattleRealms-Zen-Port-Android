@@ -62,7 +62,7 @@ FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 
 ## Poděkování
 
-- Základ rekompilace: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
+- Základ rekompilace: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Podpora
 

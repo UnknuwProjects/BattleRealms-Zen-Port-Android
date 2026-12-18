@@ -67,7 +67,7 @@ FPS from device log (236 samples; range trimmed of loading spikes).
 
 ## Credits
 
-- Recompilation base: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
+- Recompilation base: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 - Optional GPU drivers are downloaded in-app from their open-source
   projects: Turnip builds by [K11MCH1](https://github.com/K11MCH1/AdrenoToolsDrivers)
   (Adreno 6xx/7xx), [StevenMXZ](https://github.com/StevenMXZ/freedreno_turnip-CI)

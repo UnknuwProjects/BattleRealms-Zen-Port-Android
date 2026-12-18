@@ -67,7 +67,7 @@ FPS du journal de l’appareil (236 échantillons ; plage sans pics de chargemen
 
 ## Crédits
 
-- Base de recompilation : [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
+- Base de recompilation : [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Soutien
 

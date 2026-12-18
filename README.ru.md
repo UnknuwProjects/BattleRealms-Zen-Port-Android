@@ -64,7 +64,7 @@ FPS из журнала устройства (236 замеров; диапазо
 
 ## Благодарности
 
-- База рекомпиляции: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
+- База рекомпиляции: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
 
 ## Поддержка
 
