@@ -68,7 +68,7 @@ FPS mula sa log ng device (236 sample; saklaw na tinanggal ang loading spikes).
 
 ## Mga Credit
 
-- Base ng recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Base ng recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
 
 ## Suporta
 

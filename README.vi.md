@@ -66,7 +66,7 @@ FPS từ nhật ký thiết bị (236 mẫu; khoảng đã loại bỏ đột bi
 
 ## Ghi công
 
-- Nền tảng biên dịch lại: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Nền tảng biên dịch lại: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
 
 ## Ủng hộ
 

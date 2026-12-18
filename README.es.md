@@ -67,7 +67,7 @@ FPS del registro del dispositivo (236 muestras; rango sin picos de carga).
 
 ## Créditos
 
-- Base de recompilación: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Base de recompilación: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
 
 ## Apoyo
 

@@ -65,7 +65,7 @@ FPS จากบันทึกอุปกรณ์ (236 ตัวอย่า�
 
 ## เครดิต
 
-- ฐานการคอมไพล์ใหม่: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- ฐานการคอมไพล์ใหม่: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
 
 ## การสนับสนุน
 

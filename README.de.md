@@ -67,7 +67,7 @@ FPS aus dem Geräteprotokoll (236 Messwerte; Bereich ohne Lade-Spitzen).
 
 ## Credits
 
-- Rekompilierungsbasis: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
+- Rekompilierungsbasis: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/rodnee)
 
 ## Unterstützung
 
