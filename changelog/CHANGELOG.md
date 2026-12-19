@@ -6,7 +6,6 @@
 
 - Global chat: translate other players' messages, and set the chat font size (Small / Normal / Large).
 - Clan: pick your Clan in your profile, clan photos/avatars show correctly in chat bubbles, and reply bubbles are no longer cut off.
-- Folder picker fixed on Android 10: folders appear after granting storage permission.
 - Download from Steam (Experimental): sign in with your own Steam account that owns Battle Realms: Zen Edition to download your own game, with a remember-account option.
 - The update dialog now shows the What's new list in your language, with a Full Changelog link.
 

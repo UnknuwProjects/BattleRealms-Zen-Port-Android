@@ -6,7 +6,6 @@
 
 - Chat global : traduis les messages des autres joueurs et règle la taille de police du chat (Petite / Normale / Grande).
 - Clan : choisis ton Clan dans ton profil, les photos/avatars de clan s'affichent correctement dans les bulles de chat et les bulles de réponse ne sont plus coupées.
-- Sélecteur de dossier corrigé sur Android 10 : les dossiers apparaissent après l'autorisation de stockage.
 - Télécharger depuis Steam (Experimental) : connecte-toi avec ton propre compte Steam qui possède Battle Realms: Zen Edition pour télécharger ton propre jeu, avec option de mémorisation du compte.
 - La fenêtre de mise à jour affiche maintenant les Nouveautés dans ta langue, avec un lien vers le journal complet.
 

@@ -6,7 +6,6 @@
 
 - Global chat: isalin ang mga mensahe ng ibang manlalaro, at itakda ang laki ng font ng chat (Maliit / Normal / Malaki).
 - Angkan: piliin ang iyong Angkan sa profile, tama na ang litrato/avatar ng angkan sa chat bubbles, at hindi na napuputol ang reply bubbles.
-- Naayos ang folder picker sa Android 10: lumalabas ang mga folder pagkatapos ibigay ang storage permission.
 - I-download mula sa Steam (Experimental): mag-sign in gamit ang sarili mong Steam account na may Battle Realms: Zen Edition para i-download ang sarili mong game, may remember-account option.
 - Ipinapakita na ng update dialog ang Ano ang bago sa wika mo, may link sa Buong Changelog.
 

@@ -6,7 +6,6 @@
 
 - Chat global: traduce los mensajes de otros jugadores y ajusta el tamaño de fuente del chat (Pequeño / Normal / Grande).
 - Clan: elige tu Clan en tu perfil, las fotos/avatares de clan se ven bien en las burbujas de chat y las burbujas de respuesta ya no se cortan.
-- Selector de carpeta corregido en Android 10: las carpetas aparecen tras conceder el permiso de almacenamiento.
 - Descargar desde Steam (Experimental): inicia sesión con tu propia cuenta de Steam que tenga Battle Realms: Zen Edition para descargar tu propio juego, con opción de recordar la cuenta.
 - El diálogo de actualización ahora muestra las Novedades en tu idioma, con un enlace al registro completo.
 

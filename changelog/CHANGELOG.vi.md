@@ -6,7 +6,6 @@
 
 - Chat toàn cục: dịch tin nhắn của người chơi khác và chỉnh cỡ chữ chat (Nhỏ / Thường / Lớn).
 - Bang hội: chọn Bang hội trong hồ sơ, ảnh/avatar bang hội hiển thị đúng trong bong bóng chat và bong bóng trả lời không còn bị cắt.
-- Đã sửa bộ chọn thư mục trên Android 10: thư mục hiện sau khi cấp quyền lưu trữ.
 - Tải từ Steam (Experimental): đăng nhập bằng tài khoản Steam của bạn có Battle Realms: Zen Edition để tải game của chính bạn, kèm tùy chọn nhớ tài khoản.
 - Hộp thoại cập nhật nay hiển thị danh sách Có gì mới theo ngôn ngữ của bạn, kèm liên kết nhật ký thay đổi đầy đủ.
 

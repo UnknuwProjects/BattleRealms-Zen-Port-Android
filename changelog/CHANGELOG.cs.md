@@ -6,7 +6,6 @@
 
 - Globální chat: překládej zprávy ostatních hráčů a nastav velikost písma chatu (Malé / Normální / Velké).
 - Klan: vyber si Klan v profilu, fotky/avatary klanu se v bublinách chatu zobrazují správně a bubliny odpovědí už nejsou oříznuté.
-- Opraven výběr složky na Androidu 10: složky se zobrazí po udělení oprávnění k úložišti.
 - Stáhnout ze Steamu (Experimental): přihlas se vlastním účtem Steam, který vlastní Battle Realms: Zen Edition, a stáhni si vlastní hru, s možností zapamatovat si účet.
 - Dialog aktualizace nyní zobrazuje Novinky ve tvém jazyce a odkaz na úplný seznam změn.
 

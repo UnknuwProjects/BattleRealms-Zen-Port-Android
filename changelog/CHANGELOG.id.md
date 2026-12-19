@@ -6,7 +6,6 @@
 
 - Chat global: terjemahkan pesan pemain lain, dan atur ukuran font chat (Kecil / Normal / Besar).
 - Klan: pilih Klan di profil, foto/avatar Klan tampil benar di bubble chat, dan bubble balasan tidak terpotong lagi.
-- Folder picker diperbaiki di Android 10: folder tampil setelah izin penyimpanan diberikan.
 - Download dari Steam (Experimental): masuk dengan akun Steam milikmu yang punya Battle Realms: Zen Edition untuk mengunduh game milikmu sendiri, dengan opsi ingat akun.
 - Dialog update sekarang menampilkan daftar Yang baru sesuai bahasa dan tautan Changelog Lengkap.
 

@@ -6,7 +6,6 @@
 
 - Chat global: traduza as mensagens de outros jogadores e ajuste o tamanho da fonte do chat (Pequeno / Normal / Grande).
 - Clã: escolha seu Clã no perfil, fotos/avatares do clã aparecem corretamente nas bolhas do chat e as bolhas de resposta não são mais cortadas.
-- Seletor de pasta corrigido no Android 10: as pastas aparecem após conceder a permissão de armazenamento.
 - Baixar da Steam (Experimental): entre com sua própria conta Steam que possui Battle Realms: Zen Edition para baixar seu próprio jogo, com opção de lembrar a conta.
 - A janela de atualização agora mostra as Novidades no seu idioma, com link para o changelog completo.
 
