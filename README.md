@@ -21,7 +21,8 @@ Battle Realms is the work of Ed Del Castillo and Liquid Entertainment. The best 
 - **Full game**: campaign, skirmish up to 8 players, and Online PvP
 - **Online multiplayer on Server SEA**: play with others without the same Wi-Fi
 - **Global chat and friends**: messages, images, voice notes, reactions,
-  mentions, private chat, and invite-to-room
+  mentions, private chat, invite-to-room, tap-to-translate, and
+  adjustable chat font size
 - **Player profiles**: clan icons or your own photo, bio, and online status
 - **Custom GPU drivers** matched to your phone, downloaded in-app
 - **Touch controls made for RTS**: tap to select, tap once to walk, tap
@@ -46,7 +47,8 @@ Battle Realms is the work of Ed Del Castillo and Liquid Entertainment. The best 
 
 1. Download and install the latest APK from [Releases](../../releases).
 2. Copy your Battle Realms: Zen Edition `1.60.1` (DX9) game folder to
-   your phone.
+   your phone, or sign in with your own Steam account in the app and
+   download your copy there.
 3. Open the app, tap **Game Folder**, and select that folder.
 4. Tap **Play**.
 

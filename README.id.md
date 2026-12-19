@@ -21,7 +21,8 @@ Battle Realms adalah karya Ed Del Castillo dan Liquid Entertainment. Cara terbai
 - **Game lengkap**: campaign, skirmish hingga 8 pemain, dan Online PvP
 - **Multiplayer online di Server SEA**: main bareng tanpa Wi-Fi yang sama
 - **Chat global dan teman**: pesan, gambar, voice note, reaksi, mention,
-  chat pribadi, dan ajak masuk room
+  chat pribadi, ajak masuk room, ketuk untuk terjemahkan, dan ukuran
+  font chat bisa diatur
 - **Profil pemain**: ikon klan atau foto sendiri, bio, dan status online
 - **Driver GPU kustom** sesuai HP-mu, diunduh dari dalam aplikasi
 - **Kontrol sentuh khusus RTS**: ketuk untuk memilih, ketuk sekali untuk
@@ -47,7 +48,9 @@ Battle Realms adalah karya Ed Del Castillo dan Liquid Entertainment. Cara terbai
 ## Instalasi
 
 1. Unduh dan instal APK terbaru dari [Releases](../../releases).
-2. Salin folder game Battle Realms: Zen Edition `1.60.1` (DX9) ke HP-mu.
+2. Salin folder game Battle Realms: Zen Edition `1.60.1` (DX9) ke HP-mu,
+   atau masuk dengan akun Steam milikmu di aplikasi dan unduh salinanmu
+   dari sana.
 3. Buka aplikasinya, ketuk **Folder Game**, lalu pilih folder itu.
 4. Ketuk **Mulai Game**.
 
