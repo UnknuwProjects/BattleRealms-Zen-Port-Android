@@ -1,4 +1,4 @@
-[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](docs/readme/README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](docs/readme/README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](docs/readme/README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](docs/readme/README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](docs/readme/README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](docs/readme/README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](docs/readme/README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](docs/readme/README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](docs/readme/README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](docs/readme/README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](docs/readme/README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](docs/readme/README.th.md)
 
 # Battle Realms: Zen Edition — Android Port
 
@@ -6,6 +6,8 @@ An unofficial native **Android (arm64)** port of **Battle Realms: Zen
 Edition**.
 
 Download the latest APK from the [Releases](../../releases) page.
+
+See the [Changelog](changelog/CHANGELOG.md) for what changed in each version.
 
 > [!NOTE]
 > This repository and its releases do **not** include any game files.
@@ -21,7 +23,8 @@ Battle Realms is the work of Ed Del Castillo and Liquid Entertainment. The best 
 - **Full game**: campaign, skirmish up to 8 players, and Online PvP
 - **Online multiplayer on Server SEA**: play with others without the same Wi-Fi
 - **Global chat and friends**: messages, images, voice notes, reactions,
-  mentions, private chat, and invite-to-room
+  mentions, private chat, invite-to-room, tap-to-translate, and
+  adjustable chat font size
 - **Player profiles**: clan icons or your own photo, bio, and online status
 - **Custom GPU drivers** matched to your phone, downloaded in-app
 - **Touch controls made for RTS**: tap to select, tap once to walk, tap
@@ -46,7 +49,8 @@ Battle Realms is the work of Ed Del Castillo and Liquid Entertainment. The best 
 
 1. Download and install the latest APK from [Releases](../../releases).
 2. Copy your Battle Realms: Zen Edition game folder to
-   your phone.
+   your phone, or sign in with your own Steam account in the app and
+   download your copy there.
 3. Open the app, tap **Game Folder**, and select that folder.
 4. Tap **Play**.
 

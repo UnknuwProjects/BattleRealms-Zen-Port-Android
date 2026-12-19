@@ -1,11 +1,12 @@
-[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](../../README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
 
 # Battle Realms: Zen Edition — Port Android
 
 Port **Android (arm64)** native tidak resmi dari **Battle Realms: Zen
 Edition**.
 
-Unduh APK terbaru dari halaman [Releases](../../releases).
+Unduh APK terbaru dari halaman [Releases](../../../../releases).
+[Changelog](../../changelog/CHANGELOG.id.md)
 
 > [!NOTE]
 > Repositori ini dan rilisnya **tidak** menyertakan file game apa pun.
@@ -21,7 +22,8 @@ Battle Realms adalah karya Ed Del Castillo dan Liquid Entertainment. Cara terbai
 - **Game lengkap**: campaign, skirmish hingga 8 pemain, dan Online PvP
 - **Multiplayer online di Server SEA**: main bareng tanpa Wi-Fi yang sama
 - **Chat global dan teman**: pesan, gambar, voice note, reaksi, mention,
-  chat pribadi, dan ajak masuk room
+  chat pribadi, ajak masuk room, ketuk untuk terjemahkan, dan ukuran
+  font chat bisa diatur
 - **Profil pemain**: ikon klan atau foto sendiri, bio, dan status online
 - **Driver GPU kustom** sesuai HP-mu, diunduh dari dalam aplikasi
 - **Kontrol sentuh khusus RTS**: ketuk untuk memilih, ketuk sekali untuk
@@ -46,8 +48,10 @@ Battle Realms adalah karya Ed Del Castillo dan Liquid Entertainment. Cara terbai
 
 ## Instalasi
 
-1. Unduh dan instal APK terbaru dari [Releases](../../releases).
-2. Salin folder game Battle Realms: Zen Edition ke HP-mu.
+1. Unduh dan instal APK terbaru dari [Releases](../../../../releases).
+2. Salin folder game Battle Realms: Zen Edition ke HP-mu,
+   atau masuk dengan akun Steam milikmu di aplikasi dan unduh salinanmu
+   dari sana.
 3. Buka aplikasinya, ketuk **Folder Game**, lalu pilih folder itu.
 4. Ketuk **Mulai Game**.
 
@@ -64,7 +68,7 @@ Arti warna FPS: 🟩 60+ Lancar · 🟨 30–59 Bisa dimainkan · 🟥 <30 Berat
 
 FPS dari log perangkat (236 sampel; rentang dipangkas dari lonjakan loading).
 
-[Bantu kami mengisi daftar performa perangkat](../../issues/new?template=performance-report-id.yml) — upload log-mu, kami baca model HP sampai FPS-nya dan menambahkannya ke daftar perangkat teruji.
+[Bantu kami mengisi daftar performa perangkat](../../../../issues/new?template=performance-report-id.yml) — upload log-mu, kami baca model HP sampai FPS-nya dan menambahkannya ke daftar perangkat teruji.
 
 ## Kredit
 
@@ -87,7 +91,7 @@ Port ini gratis untuk semua. Dukungan sukarela membantu biaya perangkat berbayar
 <summary>QRIS (Indonesia) — pindai untuk mendukung</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

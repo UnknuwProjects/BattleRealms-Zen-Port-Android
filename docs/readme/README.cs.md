@@ -1,10 +1,11 @@
-[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](../../README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
 
 # Battle Realms: Zen Edition — Port pro Android
 
 Neoficiální nativní port **Battle Realms: Zen Edition** pro **Android (arm64)**.
 
-Stáhněte si nejnovější APK ze stránky [Releases](../../releases).
+Stáhněte si nejnovější APK ze stránky [Releases](../../../../releases).
+[Seznam změn](../../changelog/CHANGELOG.cs.md)
 
 > [!NOTE]
 > Tento repozitář a jeho vydání **neobsahují** žádné herní soubory.
@@ -39,7 +40,7 @@ Battle Realms je dílem Eda Del Castillo a Liquid Entertainment. Nejlepší způ
 
 ## Instalace
 
-1. Stáhněte a nainstalujte nejnovější APK z [Releases](../../releases).
+1. Stáhněte a nainstalujte nejnovější APK z [Releases](../../../../releases).
 2. Zkopírujte složku hry Battle Realms: Zen Edition do telefonu.
 3. Otevřete aplikaci, klepněte na **Složka hry** a vyberte tuto složku.
 4. Klepněte na **Hrát**.
@@ -57,7 +58,7 @@ Barvy FPS: 🟩 60+ Plynulé · 🟨 30–59 Hratelné · 🟥 <30 Náročné
 
 FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 
-[Pomozte nám naplnit seznam výkonu zařízení](../../issues/new?template=performance-report-cs.yml) — nahrajte log, přečteme vše od modelu telefonu po FPS a přidáme ho do seznamu otestovaných zařízení.
+[Pomozte nám naplnit seznam výkonu zařízení](../../../../issues/new?template=performance-report-cs.yml) — nahrajte log, přečteme vše od modelu telefonu po FPS a přidáme ho do seznamu otestovaných zařízení.
 
 ## Poděkování
 
@@ -73,7 +74,7 @@ Tento port je zdarma pro všechny. Dobrovolná podpora pomáhá pokrýt placené
 <summary>QRIS (Indonésie) — naskenujte pro podporu</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>
