@@ -1,21 +1,39 @@
-# Registro delle modifiche
+# Changelog
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: tocca i punti nell'anteprima della mappa per scegliere i punti di spawn per te, alleati, IA e slot multigiocatore. I colori seguono colore e squadra scelti, e Alleati vicini mette gli alleati sul punto più vicino.
+- Scorri elenchi mappe, menu e tendine trascinando il testo: barra di scorrimento e frecce funzionano ancora.
+- Interruttore Balance in Strumenti > Mod: tocca la riga per vedere tutte le modifiche alle unità, la pillola attiva/disattiva (riavvio richiesto).
+- I colori della lobby mostrano stanze di amici, accessibili, quasi piene e piene a colpo d'occhio.
+- Download from Steam (Experimental) ora controlla i vecchi manifest per la build compatibile prima del download, e gli errori Steam sono nel log di segnalazione.
+- Gestisci mod apre direttamente il menu mod, il carosello ha 15 screenshot e il log è ora logs/battlerealms.log.
+
 ## 1.0.2
 
-- Chat globale: traduci i messaggi degli altri giocatori e imposta la dimensione del carattere della chat (Piccolo / Normale / Grande).
-- Clan: scegli il tuo Clan nel profilo, foto/avatar del clan si vedono correttamente nelle bolle della chat e le bolle di risposta non vengono più tagliate.
-- Selettore cartelle corretto su Android 10: le cartelle appaiono dopo aver concesso il permesso di archiviazione.
-- Scarica da Steam (Experimental): accedi con il tuo account Steam che possiede Battle Realms: Zen Edition per scaricare il tuo gioco, con opzione per ricordare l'account.
-- La finestra di aggiornamento ora mostra le Novità nella tua lingua, con un link al changelog completo.
-
-- Il server SEA è attivo per impostazione predefinita su una nuova installazione; se lo avevi disattivato, resta disattivato.
+- Download da Steam (Experimental): accedi con il tuo account Steam (QR o password + Steam Guard) per scaricare la tua copia, con avanzamento, annulla/riprendi e verifica della versione. La password non viene mai salvata né inviata al nostro server; ricordare l'account conserva solo un token cifrato sul dispositivo.
+- Chat globale e con gli amici: tocca un messaggio per tradurlo nella lingua del launcher e imposta la dimensione del font della chat (Piccola / Normale / Grande).
+- Profilo: scegli il tuo Clan e si sincronizza con avatar e lista online; cambiare Clan non sostituisce più una foto profilo personalizzata.
+- Le bolle di risposta ora stanno nel cassetto chat e nella finestra libera senza essere tagliate.
+- Server SEA è attivo per impostazione predefinita su una nuova installazione; se lo avevi disattivato, resta disattivato.
+- La finestra di aggiornamento ora mostra le novità nella tua lingua, con link al changelog completo.
 
 ## 1.0.1
 
-- Selettore cartelle corretto su Android 10.
+- Selettore cartella corretto su Android 10: le cartelle di archiviazione sono di nuovo visibili e salvataggi/log possono essere scritti nella cartella del gioco.
 
 ## 1.0.0
 
-- Prima versione pubblica: Server SEA, chat globale e amici, profili, driver GPU, rilevamento cartella interna/Download.
+- Prima versione pubblica per Android 7 e successivi. Porta la tua cartella Battle Realms: Zen Edition — nessun file di gioco è incluso. Selettore manuale della cartella, più rilevamento in memoria interna e Download.
+- Campagna, schermaglia e multigiocatore, incluse le difficoltà IA Very Hard e Insane.
+- Gioco online su Server SEA, con modalità LAN e Server SEA + LAN, inviti agli amici nella tua stanza e stato di occupazione delle stanze.
+- Chat globale e DM con gli amici: testo, immagini, note vocali, emoji, risposte, menzioni, reazioni, segnalazione e blocco.
+- Profili giocatore: nickname, avatar del clan o foto personalizzata, bio, stato di presenza, lista online e stato partita in diretta con tempo trascorso.
+- Controlli touch e scorciatoie personalizzabili, cursore trackpad con scorrimento esattamente al bordo dello schermo, corsa con un tocco e pulsanti HP/UI.
+- Launcher e pannello in gioco: impostazioni grafiche, scala di rendering, palette colori, contatore e grafico FPS, ping e indicatore batteria.
+- Scelta del renderer (ANGLE su Vulkan, Mesa Zink, GLES di sistema Android) e download opzionali di driver GPU adatti al dispositivo.
+- 13 lingue, intro sulla fonte ufficiale e avvio diretto nel gioco.
+- Gestore mod per importare mod e mappe, pausa offline da pannello/chat e log per segnalazioni di bug.
+- Cheat opzionali per giocatore singolo dietro accordo per sessione; bloccati in multigiocatore.

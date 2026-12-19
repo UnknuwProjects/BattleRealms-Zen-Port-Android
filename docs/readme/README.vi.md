@@ -63,7 +63,7 @@ Màu FPS: 🟩 60+ Mượt · 🟨 30–59 Chơi được · 🟥 <30 Nặng
 
 FPS từ nhật ký thiết bị (236 mẫu; khoảng đã loại bỏ đột biến tải).
 
-[Hãy giúp chúng tôi điền danh sách hiệu năng thiết bị](../../../../issues/new?template=performance-report-vi.yml) — tải lên log của bạn, chúng tôi đọc từ mẫu điện thoại đến FPS và thêm vào danh sách thiết bị đã kiểm tra.
+[Hãy giúp chúng tôi điền danh sách hiệu năng thiết bị](../../../../issues/new?template=upload-device-log.yml) — tải lên log của bạn, chúng tôi đọc từ mẫu điện thoại đến FPS và thêm vào danh sách thiết bị đã kiểm tra.
 
 ## Ghi công
 

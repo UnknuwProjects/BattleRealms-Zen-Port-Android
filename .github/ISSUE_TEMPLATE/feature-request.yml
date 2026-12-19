@@ -1,0 +1,161 @@
+name: Feature Request
+description: Suggest a new feature — 13 languages inside
+title: '[Feature] '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: '<details open>
+
+      <summary>🇬🇧 English</summary>
+
+
+      Describe the feature you want and why it would help.
+
+
+      </details>
+
+
+      <details open>
+
+      <summary>🇮🇩 Bahasa Indonesia</summary>
+
+
+      Jelaskan fitur yang kamu mau dan kenapa fitur itu membantu.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇩🇪 Deutsch</summary>
+
+
+      Beschreibe die gewünschte Funktion und warum sie helfen würde.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇫🇷 Français</summary>
+
+
+      Décrivez la fonctionnalité souhaitée et pourquoi elle aiderait.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇷🇺 Русский</summary>
+
+
+      Опишите нужную функцию и чем она поможет.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇪🇸 Español</summary>
+
+
+      Describe la función que quieres y por qué ayudaría.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇱 Polski</summary>
+
+
+      Opisz funkcję, której chcesz, i dlaczego by pomogła.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇮🇹 Italiano</summary>
+
+
+      Descrivi la funzione che vuoi e perché aiuterebbe.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇻🇳 Tiếng Việt</summary>
+
+
+      Mô tả tính năng bạn muốn và vì sao nó hữu ích.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇹🇭 ไทย</summary>
+
+
+      อธิบายฟีเจอร์ที่ต้องการและเหตุผลที่จะช่วยได้
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇭 Filipino</summary>
+
+
+      Ilarawan ang feature na gusto mo at kung bakit ito makakatulong.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇹 Português</summary>
+
+
+      Descreva o recurso que você quer e por que ele ajudaria.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇨🇿 Čeština</summary>
+
+
+      Popište funkci, kterou chcete, a proč by pomohla.
+
+
+      </details>'
+- type: textarea
+  id: feature
+  attributes:
+    label: Feature
+    placeholder: What would you like?
+  validations:
+    required: true
+- type: textarea
+  id: why
+  attributes:
+    label: Why? (optional)
+    placeholder: How would it help?

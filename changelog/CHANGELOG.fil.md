@@ -2,20 +2,38 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: i-tap ang mga tuldok sa preview ng mapa para pumili ng spawn points para sa iyo, kakampi, AI, at multiplayer slots. Sumusunod ang kulay ng tuldok sa piniling kulay at team, at inilalagay ng Allies Nearby ang kakampi sa pinakamalapit na punto.
+- I-scroll ang listahan ng mapa, menu, at dropdown sa pag-drag ng teksto — gumagana pa rin ang scrollbar at arrows.
+- Balance toggle sa Tools > Mod: i-tap ang row para makita lahat ng pagbabago sa unit, pill para i-on/off (kailangan ng restart).
+- Ipinapakita ng lobby colours ang room ng kaibigan, puwedeng salihan, halos puno, at puno sa isang tingin.
+- Sinusuri na ng Download from Steam (Experimental) ang lumang manifests para sa compatible na build bago mag-download, at kasama ang Steam errors sa bug-report log.
+- Direktang binubuksan ng Manage Mods ang mod menu, 15 screenshots na ang carousel, at logs/battlerealms.log na ang log.
+
 ## 1.0.2
 
-- Global chat: isalin ang mga mensahe ng ibang manlalaro, at itakda ang laki ng font ng chat (Maliit / Normal / Malaki).
-- Angkan: piliin ang iyong Angkan sa profile, tama na ang litrato/avatar ng angkan sa chat bubbles, at hindi na napuputol ang reply bubbles.
-- Naayos ang folder picker sa Android 10: lumalabas ang mga folder pagkatapos ibigay ang storage permission.
-- I-download mula sa Steam (Experimental): mag-sign in gamit ang sarili mong Steam account na may Battle Realms: Zen Edition para i-download ang sarili mong game, may remember-account option.
-- Ipinapakita na ng update dialog ang Ano ang bago sa wika mo, may link sa Buong Changelog.
-
+- Download mula Steam (Experimental): mag-sign in gamit ang sarili mong Steam account (QR o password + Steam Guard) para i-download ang sarili mong kopya, may progress, cancel/resume, at version verification. Hindi kailanman sine-save o ipinapadala sa server namin ang password mo; encrypted token lang sa device ang itinatago ng remember-account.
+- Global at friend chat: i-tap ang mensahe para isalin sa wika ng launcher, at itakda ang laki ng font ng chat (Maliit / Normal / Malaki).
+- Profile: piliin ang Clan mo at magsi-sync ito sa avatar at online list; hindi na pinapalitan ng pagpapalit ng Clan ang custom profile photo.
+- Kasya na ang reply bubbles sa chat drawer at free window nang hindi napuputol.
 - Naka-on ang Server SEA bilang default sa bagong install; kung pinatay mo ito dati, mananatili itong naka-off.
+- Ipinapakita na ng update dialog ang What's new sa wika mo, may link sa Full Changelog.
 
 ## 1.0.1
 
-- Naayos ang folder picker sa Android 10.
+- Naayos ang folder picker sa Android 10: nakikita na ulit ang storage folders, at naisusulat ang saves/logs sa game folder.
 
 ## 1.0.0
 
-- Unang public release: Server SEA, global at friend chat, profile, GPU driver, pag-detect ng folder sa internal/Download.
+- Unang public release para sa Android 7 pataas. Dalhin ang sarili mong Battle Realms: Zen Edition folder — walang kasamang game files. Manual folder picker, plus detection sa internal storage at Download.
+- Campaign, skirmish, at multiplayer, kasama ang Very Hard at Insane AI difficulty.
+- Online play sa Server SEA, may LAN at Server SEA + LAN modes, imbitasyon ng kaibigan sa room mo, at room occupancy status.
+- Global chat at friend DMs: text, images, voice notes, emoji, replies, mentions, reactions, report, at block.
+- Player profiles: nickname, clan avatar o custom photo, bio, presence status, online list, at live match status na may elapsed time.
+- Customisable touch controls at shortcuts, trackpad cursor na may exact-edge scrolling, one-tap run, at HP/UI toggles.
+- Launcher at in-game panel: graphics settings, render scale, colour palette, FPS meter at graph, ping, at battery indicator.
+- Renderer choices (ANGLE on Vulkan, Mesa Zink, Android system GLES) at optional GPU driver downloads na akma sa device mo.
+- 13 wika, official-source intro, at direct launch papasok sa game.
+- Mod manager para mag-import ng mods at maps, offline pause mula panel/chat, at bug-report logs.
+- Optional single-player cheats sa likod ng per-session agreement; naka-lock sa multiplayer.

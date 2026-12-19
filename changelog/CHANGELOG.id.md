@@ -2,20 +2,38 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: ketuk titik di preview map untuk memilih titik spawn kamu, sekutu, AI, dan slot multiplayer. Warna titik mengikuti warna pemain dan tim yang dipilih, dan Sekutu di Dekat memindahkan sekutu ke titik terdekat.
+- Scroll daftar map, menu, dan dropdown dengan menyeret teksnya — thumb dan panah scrollbar tetap bisa dipakai.
+- Toggle Balance di Tools > Mod: ketuk barisnya untuk melihat semua perubahan unit, pakai pill untuk menyalakan/mematikan (perlu restart).
+- Warna lobby menunjukkan room teman, bisa gabung, hampir penuh, dan penuh sekilas.
+- Download from Steam (Experimental) kini memeriksa manifest lama untuk build yang kompatibel sebelum mengunduh, dan error Steam ikut di log laporan bug.
+- Kelola Mod langsung membuka menu mod, carousel launcher kini 15 screenshot, dan log menjadi logs/battlerealms.log.
+
 ## 1.0.2
 
-- Chat global: terjemahkan pesan pemain lain, dan atur ukuran font chat (Kecil / Normal / Besar).
-- Klan: pilih Klan di profil, foto/avatar Klan tampil benar di bubble chat, dan bubble balasan tidak terpotong lagi.
-- Folder picker diperbaiki di Android 10: folder tampil setelah izin penyimpanan diberikan.
-- Download dari Steam (Experimental): masuk dengan akun Steam milikmu yang punya Battle Realms: Zen Edition untuk mengunduh game milikmu sendiri, dengan opsi ingat akun.
-- Dialog update sekarang menampilkan daftar Yang baru sesuai bahasa dan tautan Changelog Lengkap.
-
+- Download dari Steam (Experimental): masuk dengan akun Steam milikmu (QR atau password + Steam Guard) untuk mengunduh game milikmu sendiri, lengkap dengan progres, batal/lanjut, dan verifikasi versi. Password tidak pernah disimpan atau dikirim ke server kami; opsi ingat akun hanya menyimpan token terenkripsi di perangkatmu.
+- Chat global dan teman: ketuk pesan untuk menerjemahkannya ke bahasa launcher, dan atur ukuran font chat (Kecil / Normal / Besar).
+- Profil: pilih Klan dan tersinkron dengan avatar serta daftar online; mengganti Klan tidak lagi mengganti foto profil kustom.
+- Bubble balasan sekarang muat di drawer chat dan jendela bebas tanpa terpotong.
 - Server SEA nyala secara default di install baru; kalau sebelumnya kamu matikan, tetap mati.
+- Dialog update sekarang menampilkan Yang baru sesuai bahasamu, dengan tautan Changelog Lengkap.
 
 ## 1.0.1
 
-- Folder picker diperbaiki di Android 10.
+- Folder picker diperbaiki di Android 10: folder penyimpanan terlihat lagi, dan save/log bisa ditulis ke folder game.
 
 ## 1.0.0
 
-- Rilis publik pertama: Server SEA, chat global & teman, profil, driver GPU, deteksi folder internal/Download.
+- Rilis publik pertama untuk Android 7 ke atas. Bawa folder Battle Realms: Zen Edition milikmu sendiri — tidak ada file game di dalam APK. Folder picker manual, plus deteksi di penyimpanan internal dan Download.
+- Campaign, skirmish, dan multiplayer, termasuk tingkat AI Very Hard dan Insane.
+- Main online di Server SEA, dengan mode LAN dan Server SEA + LAN, undangan teman ke room, dan status isi room.
+- Chat global dan DM teman: teks, gambar, pesan suara, emoji, balasan, mention, reaksi, lapor, dan blokir.
+- Profil pemain: nickname, avatar klan atau foto kustom, bio, status kehadiran, daftar online, dan status match langsung dengan waktu berjalan.
+- Kontrol sentuh dan shortcut yang bisa diatur, kursor trackpad dengan scroll tepat di tepi layar, lari satu ketuk, dan tombol HP/UI.
+- Launcher dan panel dalam game: pengaturan grafis, skala render, palet warna, meter dan grafik FPS, ping, dan indikator baterai.
+- Pilihan renderer (ANGLE on Vulkan, Mesa Zink, Android system GLES) dan unduhan driver GPU opsional yang disesuaikan dengan perangkatmu.
+- 13 bahasa, intro sumber resmi, dan langsung masuk game.
+- Mod manager untuk impor mod dan map, jeda offline dari panel/chat, dan log laporan bug.
+- Cheat single-player opsional di balik persetujuan per sesi; terkunci di multiplayer.

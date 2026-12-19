@@ -1,0 +1,422 @@
+name: Upload Device Log
+description: Just upload your log file, no form to fill — 13 languages inside
+title: '[Performance] '
+labels:
+- performance
+body:
+- type: markdown
+  attributes:
+    value: '<details open>
+
+      <summary>🇬🇧 English</summary>
+
+
+      Help us fill the device performance list — upload your log, we read everything from your phone model to its FPS and add it to the tested-device list.
+
+
+      ## How to get the log file
+
+
+      1. Play for a bit as usual.
+
+      2. Open the app, go to the **Help** tab, tap **Report a Bug**, then **Share Log File**. A sanitized report file is created automatically.
+
+      3. Attach that file in the box below (drag it in, or tap to pick the file).
+
+
+      The file lives in:
+
+      - Your own game folder: `logs/` inside your game folder
+
+      - Log exported by the app (not a Steam download): `Download/Battle Realms Zen Edition Logs/`
+
+
+      The file is named like `BattleRealms-recomp-<date>.log`. The `recomp.log` file from the same folder works too. From the log we read your phone model, chipset, GPU, graphics settings, and FPS — you don''t need to fill in anything.
+
+
+      </details>
+
+
+      <details open>
+
+      <summary>🇮🇩 Bahasa Indonesia</summary>
+
+
+      Bantu kami mengisi daftar performa perangkat — upload log-mu, kami baca model HP sampai FPS-nya dan menambahkannya ke daftar perangkat teruji.
+
+
+      ## Cara mendapatkan file log
+
+
+      1. Main dulu sebentar seperti biasa.
+
+      2. Buka aplikasi, masuk tab **Bantuan**, ketuk **Lapor Bug**, lalu **Bagikan File Log**. File laporan tersanitasi dibuat otomatis.
+
+      3. Lampirkan file itu di kotak di bawah ini (seret file ke kotak, atau ketuk untuk memilih file).
+
+
+      File-nya ada di:
+
+      - Folder game sendiri: `logs/` di dalam folder game kamu
+
+      - Log diekspor aplikasi (bukan download Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      Nama file-nya seperti `BattleRealms-recomp-<tanggal>.log`. File `recomp.log` dari folder yang sama juga boleh. Dari log itu kami membaca model HP, chipset, GPU, setting grafis, dan FPS kamu — kamu tidak perlu mengisi apa pun.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇩🇪 Deutsch</summary>
+
+
+      Hilf uns, die Geräte-Performance-Liste zu füllen — lade dein Log hoch, wir lesen vom Handymodell bis zu den FPS alles aus und tragen es in die Liste getesteter Geräte ein.
+
+
+      ## So bekommst du die Logdatei
+
+
+      1. Spiele kurz wie gewohnt.
+
+      2. Öffne die App, gehe zum Tab **Hilfe**, tippe auf **Bug melden** und dann auf **Logdatei teilen**. Die bereinigte Berichtsdatei wird automatisch erstellt.
+
+      3. Hänge die Datei unten an (hineinziehen oder tippen, um sie zu wählen).
+
+
+      Die Datei liegt in:
+
+      - Dein eigener Spieleordner: `logs/` in deinem Spieleordner
+
+      - Von der App exportiertes Log (kein Steam-Download): `Download/Battle Realms Zen Edition Logs/`
+
+
+      Die Datei heißt wie `BattleRealms-recomp-<Datum>.log`. Die `recomp.log` aus demselben Ordner geht auch. Aus dem Log lesen wir Modell, Chipsatz, GPU, Grafik und FPS — du musst nichts ausfüllen.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇫🇷 Français</summary>
+
+
+      Aidez-nous à compléter la liste de performances par appareil : envoyez votre log, nous lisons du modèle de votre téléphone à ses FPS et l''ajoutons à la liste des appareils testés.
+
+
+      ## Comment obtenir le fichier log
+
+
+      1. Jouez un peu comme d''habitude.
+
+      2. Ouvrez l''app, allez dans l''onglet **Aide**, touchez **Signaler un bug**, puis **Partager le fichier log**. Le rapport nettoyé est créé automatiquement.
+
+      3. Joignez ce fichier dans le cadre ci-dessous (glissez-le ou touchez pour le choisir).
+
+
+      Le fichier se trouve dans :
+
+      - Votre propre dossier du jeu : `logs/` dans votre dossier du jeu
+
+      - Log exporté par l''app (pas un téléchargement Steam) : `Download/Battle Realms Zen Edition Logs/`
+
+
+      Le fichier s''appelle comme `BattleRealms-recomp-<date>.log`. Le `recomp.log` du même dossier convient aussi. Du log nous lisons modèle, chipset, GPU, graphismes et FPS — rien à remplir.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇷🇺 Русский</summary>
+
+
+      Помогите нам заполнить список производительности устройств — загрузите лог, мы прочитаем всё от модели телефона до FPS и добавим его в список протестированных устройств.
+
+
+      ## Как получить файл лога
+
+
+      1. Поиграйте немного как обычно.
+
+      2. Откройте приложение, перейдите во вкладку **Помощь**, нажмите **Сообщить об ошибке**, затем **Поделиться файлом лога**. Очищенный отчёт создаётся автоматически.
+
+      3. Прикрепите этот файл в поле ниже (перетащите его или нажмите, чтобы выбрать).
+
+
+      Файл находится в:
+
+      - Ваша собственная папка игры: `logs/` в вашей папке игры
+
+      - Лог, экспортированный приложением (не загрузка Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      Файл называется как `BattleRealms-recomp-<дата>.log`. Файл `recomp.log` из той же папки тоже подойдёт. Из лога мы прочитаем модель, чипсет, GPU, графику и FPS — заполнять ничего не нужно.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇪🇸 Español</summary>
+
+
+      Ayúdanos a completar la lista de rendimiento por dispositivo: sube tu registro, leemos desde el modelo de tu teléfono hasta sus FPS y lo añadimos a la lista de dispositivos probados.
+
+
+      ## Cómo obtener el archivo de registro
+
+
+      1. Juega un rato como siempre.
+
+      2. Abre la app, entra en la pestaña **Ayuda**, toca **Reportar un error** y luego **Compartir archivo de registro**. El informe saneado se crea automáticamente.
+
+      3. Adjunta ese archivo en el cuadro de abajo (arrástralo o toca para elegirlo).
+
+
+      El archivo está en:
+
+      - Tu propia carpeta del juego: `logs/` dentro de tu carpeta del juego
+
+      - Registro exportado por la app (no es descarga de Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      El archivo se llama como `BattleRealms-recomp-<fecha>.log`. El `recomp.log` de la misma carpeta también sirve. Del registro leemos tu modelo, chipset, GPU, ajustes gráficos y FPS: no tienes que rellenar nada.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇱 Polski</summary>
+
+
+      Pomóż nam uzupełnić listę wydajności urządzeń — prześlij log, odczytamy wszystko od modelu telefonu po FPS i dodamy go do listy przetestowanych urządzeń.
+
+
+      ## Jak zdobyć plik logu
+
+
+      1. Zagraj chwilę jak zwykle.
+
+      2. Otwórz aplikację, wejdź w zakładkę **Pomoc**, dotknij **Zgłoś błąd**, a potem **Udostępnij plik logu**. Oczyszczony raport tworzy się automatycznie.
+
+      3. Dołącz ten plik w polu poniżej (przeciągnij go lub dotknij, aby wybrać).
+
+
+      Plik znajduje się w:
+
+      - Twój własny folder gry: `logs/` w twoim folderze gry
+
+      - Log wyeksportowany przez aplikację (nie pobranie ze Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      Plik nazywa się jak `BattleRealms-recomp-<data>.log`. Plik `recomp.log` z tego samego folderu też się nadaje. Z logu odczytamy model, chipset, GPU, grafikę i FPS — nie musisz nic wypełniać.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇮🇹 Italiano</summary>
+
+
+      Aiutaci a completare l''elenco delle prestazioni per dispositivo: carica il tuo log, leggiamo dal modello del telefono agli FPS e lo aggiungiamo all''elenco dei dispositivi testati.
+
+
+      ## Come ottenere il file log
+
+
+      1. Gioca un po'' come sempre.
+
+      2. Apri l''app, vai nella scheda **Aiuto**, tocca **Segnala un bug**, poi **Condividi file log**. Il rapporto ripulito viene creato automaticamente.
+
+      3. Allega quel file nel riquadro sotto (trascinalo o tocca per sceglierlo).
+
+
+      Il file si trova in:
+
+      - La tua cartella del gioco: `logs/` nella tua cartella del gioco
+
+      - Log esportato dall''app (non un download Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      Il file si chiama come `BattleRealms-recomp-<data>.log`. Va bene anche il `recomp.log` della stessa cartella. Dal log leggiamo modello, chipset, GPU, grafica e FPS: non devi compilare nulla.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇻🇳 Tiếng Việt</summary>
+
+
+      Hãy giúp chúng tôi điền danh sách hiệu năng thiết bị — tải lên log của bạn, chúng tôi đọc từ mẫu điện thoại đến FPS và thêm vào danh sách thiết bị đã kiểm tra.
+
+
+      ## Cách lấy file log
+
+
+      1. Chơi một lúc như thường.
+
+      2. Mở ứng dụng, vào tab **Trợ giúp**, chạm **Báo lỗi**, rồi **Chia sẻ file log**. File báo cáo đã làm sạch được tạo tự động.
+
+      3. Đính kèm file đó vào ô bên dưới (kéo vào, hoặc chạm để chọn file).
+
+
+      File nằm ở:
+
+      - Thư mục game của bạn: `logs/` trong thư mục game của bạn
+
+      - Log do ứng dụng xuất ra (không phải tải từ Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      File có tên như `BattleRealms-recomp-<ngày>.log`. File `recomp.log` trong cùng thư mục cũng được. Từ log chúng tôi đọc model, chipset, GPU, đồ họa và FPS — bạn không cần điền gì.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇹🇭 ไทย</summary>
+
+
+      ช่วยเราเติมรายการประสิทธิภาพอุปกรณ์ — อัปโหลด log ของคุณ เราจะอ่านตั้งแต่รุ่นมือถือไปจนถึง FPS และเพิ่มลงในรายการอุปกรณ์ที่ทดสอบแล้ว
+
+
+      ## วิธีรับไฟล์ log
+
+
+      1. เล่นสักครู่ตามปกติ
+
+      2. เปิดแอป ไปที่แท็บ **ช่วยเหลือ** แตะ **รายงานบั๊ก** แล้ว **แชร์ไฟล์ log** ไฟล์รายงานที่ทำความสะอาดแล้วจะถูกสร้างอัตโนมัติ
+
+      3. แนบไฟล์นั้นในช่องด้านล่าง (ลากเข้ามา หรือแตะเพื่อเลือกไฟล์)
+
+
+      ไฟล์อยู่ที่:
+
+      - โฟลเดอร์เกมของคุณเอง: `logs/` ในโฟลเดอร์เกมของคุณ
+
+      - Log ที่แอปส่งออก (ไม่ใช่การดาวน์โหลดจาก Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      ไฟล์มีชื่อแบบ `BattleRealms-recomp-<วันที่>.log` ไฟล์ `recomp.log` ในโฟลเดอร์เดียวกันก็ใช้ได้ จาก log เราอ่านรุ่นมือถือ ชิปเซ็ต GPU กราฟิก และ FPS — คุณไม่ต้องกรอกอะไรเลย
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇭 Filipino</summary>
+
+
+      Tulungan kaming punan ang listahan ng performance ng device — i-upload ang log mo, babasahin namin mula modelo ng phone mo hanggang FPS nito at idadagdag sa listahan ng nasubok na device.
+
+
+      ## Paano kunin ang log file
+
+
+      1. Maglaro muna sandali gaya ng dati.
+
+      2. Buksan ang app, pumunta sa tab na **Tulong**, i-tap ang **Mag-ulat ng Bug**, tapos **I-share ang Log File**. Awtomatikong ginagawa ang sanitized report file.
+
+      3. I-attach ang file na iyon sa kahon sa ibaba (i-drag ito, o i-tap para pumili).
+
+
+      Nasa:
+
+      - Sarili mong game folder: `logs/` sa loob ng game folder mo
+
+      - Log na in-export ng app (hindi Steam download): `Download/Battle Realms Zen Edition Logs/`
+
+
+      Ang pangalan ng file ay gaya ng `BattleRealms-recomp-<petsa>.log`. Puwede rin ang `recomp.log` sa parehong folder. Mula sa log binabasa namin ang modelo, chipset, GPU, graphics at FPS — wala kang kailangang punan.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇹 Português</summary>
+
+
+      Ajude-nos a preencher a lista de desempenho por dispositivo — envie seu log, lemos do modelo do seu celular até o FPS e adicionamos à lista de dispositivos testados.
+
+
+      ## Como obter o arquivo de log
+
+
+      1. Jogue um pouco como sempre.
+
+      2. Abra o app, entre na aba **Ajuda**, toque em **Relatar um bug** e depois em **Compartilhar arquivo de log**. O relatório sanitizado é criado automaticamente.
+
+      3. Anexe esse arquivo na caixa abaixo (arraste ou toque para escolher).
+
+
+      O arquivo fica em:
+
+      - Sua própria pasta do jogo: `logs/` dentro da pasta do jogo
+
+      - Log exportado pelo app (não é download da Steam): `Download/Battle Realms Zen Edition Logs/`
+
+
+      O arquivo se chama como `BattleRealms-recomp-<data>.log`. O `recomp.log` da mesma pasta também serve. Do log lemos modelo, chipset, GPU, gráficos e FPS — você não precisa preencher nada.
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇨🇿 Čeština</summary>
+
+
+      Pomozte nám naplnit seznam výkonu zařízení — nahrajte log, přečteme vše od modelu telefonu po FPS a přidáme ho do seznamu otestovaných zařízení.
+
+
+      ## Jak získat soubor logu
+
+
+      1. Chvíli hrajte jako obvykle.
+
+      2. Otevřete aplikaci, přejděte na kartu **Nápověda**, klepněte na **Nahlásit chybu** a pak na **Sdílet soubor logu**. Vyčištěné hlášení se vytvoří automaticky.
+
+      3. Přiložte ten soubor do pole níže (přetáhněte ho, nebo klepněte pro výběr).
+
+
+      Soubor je v:
+
+      - Vaše vlastní složka hry: `logs/` ve vaší složce hry
+
+      - Log exportovaný aplikací (ne stahování ze Steamu): `Download/Battle Realms Zen Edition Logs/`
+
+
+      Soubor se jmenuje jako `BattleRealms-recomp-<datum>.log`. Soubor `recomp.log` ze stejné složky také stačí. Z logu přečteme model, chipset, GPU, grafiku a FPS — nic nemusíte vyplňovat.
+
+
+      </details>'
+- type: textarea
+  id: log
+  attributes:
+    label: Log file
+    description: Drag the log file into this box, or tap to pick the file
+    placeholder: Attach the log file here
+  validations:
+    required: true
+- type: textarea
+  id: notes
+  attributes:
+    label: Notes (optional)
+    placeholder: Any issues or extra info?

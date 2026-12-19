@@ -1,0 +1,174 @@
+name: Bug Report
+description: Something is broken — tell us what happened, 13 languages inside
+title: '[Bug] '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: '<details open>
+
+      <summary>🇬🇧 English</summary>
+
+
+      Describe what happened, the steps to reproduce it, and attach your log file if you can (Help → Report a Bug → Share Log File).
+
+
+      </details>
+
+
+      <details open>
+
+      <summary>🇮🇩 Bahasa Indonesia</summary>
+
+
+      Jelaskan yang terjadi, langkah memunculkannya, dan lampirkan file log kalau bisa (Bantuan → Laporkan Bug → Bagikan File Log).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇩🇪 Deutsch</summary>
+
+
+      Beschreibe, was passiert ist, die Schritte zum Reproduzieren, und hänge wenn möglich deine Logdatei an (Hilfe → Bug melden → Logdatei teilen).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇫🇷 Français</summary>
+
+
+      Décrivez ce qui s’est passé, les étapes pour le reproduire, et joignez votre fichier log si possible (Aide → Signaler un bug → Partager le fichier log).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇷🇺 Русский</summary>
+
+
+      Опишите, что произошло, шаги для повторения, и прикрепите файл лога, если можете (Помощь → Сообщить об ошибке → Поделиться файлом лога).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇪🇸 Español</summary>
+
+
+      Describe qué pasó, los pasos para reproducirlo y adjunta tu archivo de registro si puedes (Ayuda → Reportar un error → Compartir archivo de registro).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇱 Polski</summary>
+
+
+      Opisz, co się stało, kroki do odtworzenia i dołącz plik logu, jeśli możesz (Pomoc → Zgłoś błąd → Udostępnij plik logu).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇮🇹 Italiano</summary>
+
+
+      Descrivi cosa è successo, i passaggi per riprodurlo e allega il file log se puoi (Aiuto → Segnala un bug → Condividi file log).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇻🇳 Tiếng Việt</summary>
+
+
+      Mô tả chuyện đã xảy ra, các bước tái hiện, và đính kèm file log nếu có thể (Trợ giúp → Báo lỗi → Chia sẻ file log).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇹🇭 ไทย</summary>
+
+
+      อธิบายสิ่งที่เกิดขึ้น ขั้นตอนทำให้เกิดซ้ำ และแนบไฟล์ log ถ้าทำได้ (ช่วยเหลือ → รายงานบั๊ก → แชร์ไฟล์ log)
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇭 Filipino</summary>
+
+
+      Ilarawan ang nangyari, ang mga hakbang para maulit ito, at i-attach ang log file kung kaya (Tulong → Mag-ulat ng Bug → I-share ang Log File).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇵🇹 Português</summary>
+
+
+      Descreva o que aconteceu, os passos para reproduzir e anexe seu arquivo de log se puder (Ajuda → Relatar um bug → Compartilhar arquivo de log).
+
+
+      </details>
+
+
+      <details>
+
+      <summary>🇨🇿 Čeština</summary>
+
+
+      Popište, co se stalo, kroky k reprodukci, a pokud můžete, přiložte soubor logu (Nápověda → Nahlásit chybu → Sdílet soubor logu).
+
+
+      </details>'
+- type: textarea
+  id: what
+  attributes:
+    label: What happened?
+    placeholder: Describe the bug
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    placeholder: '1. ...
+
+      2. ...'
+- type: textarea
+  id: log
+  attributes:
+    label: Log file
+    description: Drag the log file into this box, or tap to pick the file
+    placeholder: Attach the log file here
+- type: input
+  id: device
+  attributes:
+    label: Phone / Android version (optional)
+    placeholder: e.g. Redmi Note 12 Pro 5G, Android 14

@@ -59,7 +59,7 @@ Kolory FPS: 🟩 60+ Płynnie · 🟨 30–59 Grywalne · 🟥 <30 Mało płynni
 
 FPS z dziennika urządzenia (236 próbek; zakres bez skoków ładowania).
 
-[Pomóż nam uzupełnić listę wydajności urządzeń](../../../../issues/new?template=performance-report-pl.yml) — prześlij log, odczytamy wszystko od modelu telefonu po FPS i dodamy go do listy przetestowanych urządzeń.
+[Pomóż nam uzupełnić listę wydajności urządzeń](../../../../issues/new?template=upload-device-log.yml) — prześlij log, odczytamy wszystko od modelu telefonu po FPS i dodamy go do listy przetestowanych urządzeń.
 
 ## Podziękowania
 
