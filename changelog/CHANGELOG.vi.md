@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: chạm các điểm trên bản xem trước bản đồ để chọn điểm xuất phát cho bạn, đồng minh, AI và ô nhiều người chơi. Màu điểm theo màu người chơi và đội đã chọn, Đồng minh gần đặt đồng minh ở điểm gần nhất.
+- Cuộn danh sách bản đồ, menu và dropdown bằng cách kéo chữ — thanh cuộn và mũi tên vẫn dùng được.
+- Công tắc Balance 1.61 trong Công cụ > Mod: chạm hàng để xem mọi thay đổi đơn vị, viên thuốc để bật/tắt (cần khởi động lại).
+- Màu sảnh cho thấy phòng bạn bè, vào được, gần đầy và đầy ngay lập tức.
+- Download from Steam (Experimental) nay kiểm tra manifest cũ tìm bản 1.60.1 (DX9) trước khi tải, lỗi Steam nằm trong log báo lỗi.
+- Quản lý Mod mở thẳng menu mod, carousel có 15 ảnh chụp, log nay là logs/battlerealms.log.
+
 ## 1.0.2
 
 - Tải từ Steam (Experimental): đăng nhập bằng tài khoản Steam của bạn (QR hoặc mật khẩu + Steam Guard) để tải bản game của chính bạn, có tiến trình, hủy/tiếp tục và xác minh phiên bản. Mật khẩu không bao giờ được lưu hay gửi tới máy chủ của chúng tôi; ghi nhớ tài khoản chỉ lưu token đã mã hóa trên thiết bị.

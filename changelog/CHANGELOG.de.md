@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: Tippe auf die Punkte in der Kartenvorschau, um Spawnpunkte für dich, Verbündete, KI und Mehrspieler-Slots zu wählen. Die Punktfarben folgen der gewählten Spielerfarbe und dem Team, und Verbündete in der Nähe setzt Verbündete auf den nächsten Punkt.
+- Scrolle Kartenlisten, Menüs und Dropdowns durch Ziehen des Texts — Scrollbalken und Pfeile funktionieren weiterhin.
+- Balance-1.61-Schalter unter Tools > Mod: Tippe auf die Zeile für alle Einheitenänderungen, mit der Pille ein- oder ausschalten (Neustart nötig).
+- Lobbyfarben zeigen Räume mit Freunden, beitretbare, fast volle und volle Räume auf einen Blick.
+- Download von Steam (Experimental) prüft jetzt vor dem Download ältere Manifeste auf den 1.60.1-(DX9)-Build, und Steam-Fehler stehen im Bug-Report-Log.
+- Mods verwalten öffnet das Mod-Menü direkt, das Launcher-Karussell hat 15 Screenshots, und das Log heißt jetzt logs/battlerealms.log.
+
 ## 1.0.2
 
 - Download von Steam (Experimental): Melde dich mit deinem eigenen Steam-Konto an (QR oder Passwort + Steam Guard), um deine eigene Kopie herunterzuladen, mit Fortschritt, Abbrechen/Fortsetzen und Versionsprüfung. Dein Passwort wird nie gespeichert oder an unseren Server gesendet; die Option zum Merken des Kontos speichert nur ein verschlüsseltes Token auf deinem Gerät.

@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: ketuk titik di preview map untuk memilih titik spawn kamu, sekutu, AI, dan slot multiplayer. Warna titik mengikuti warna pemain dan tim yang dipilih, dan Sekutu di Dekat memindahkan sekutu ke titik terdekat.
+- Scroll daftar map, menu, dan dropdown dengan menyeret teksnya — thumb dan panah scrollbar tetap bisa dipakai.
+- Toggle Balance 1.61 di Tools > Mod: ketuk barisnya untuk melihat semua perubahan unit, pakai pill untuk menyalakan/mematikan (perlu restart).
+- Warna lobby menunjukkan room teman, bisa gabung, hampir penuh, dan penuh sekilas.
+- Download from Steam (Experimental) kini memeriksa manifest lama untuk build 1.60.1 (DX9) sebelum mengunduh, dan error Steam ikut di log laporan bug.
+- Kelola Mod langsung membuka menu mod, carousel launcher kini 15 screenshot, dan log menjadi logs/battlerealms.log.
+
 ## 1.0.2
 
 - Download dari Steam (Experimental): masuk dengan akun Steam milikmu (QR atau password + Steam Guard) untuk mengunduh game milikmu sendiri, lengkap dengan progres, batal/lanjut, dan verifikasi versi. Password tidak pernah disimpan atau dikirim ke server kami; opsi ingat akun hanya menyimpan token terenkripsi di perangkatmu.

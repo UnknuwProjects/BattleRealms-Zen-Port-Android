@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: klepněte na body v náhledu mapy a vyberte startovní body pro sebe, spojence, AI i sloty pro více hráčů. Barvy bodů následují zvolenou barvu hráče a tým a Spojenci nablízku přesune spojence na nejbližší bod.
+- Posouvejte seznamy map, nabídky a rozevírací seznamy tažením textu — posuvník i šipky stále fungují.
+- Přepínač Balance 1.61 v Nástroje > Mod: klepněte na řádek pro všechny změny jednotek, pilulka zapíná/vypíná (nutný restart).
+- Barvy lobby na první pohled ukazují místnosti přátel, přístupné, téměř plné a plné.
+- Download from Steam (Experimental) nyní před stažením kontroluje staré manifesty kvůli buildu 1.60.1 (DX9) a chyby Steamu jsou v logu hlášení chyb.
+- Správa modů otevírá menu modů přímo, karusel má 15 snímků a log je nyní logs/battlerealms.log.
+
 ## 1.0.2
 
 - Stažení ze Steamu (Experimental): přihlas se vlastním účtem Steam (QR nebo heslo + Steam Guard) a stáhni si vlastní kopii, s průběhem, zrušením/pokračováním a ověřením verze. Heslo se nikdy neukládá ani neposílá na náš server; zapamatování účtu uchovává jen šifrovaný token v zařízení.

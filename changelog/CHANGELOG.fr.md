@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection : touchez les points sur l'aperçu de la carte pour choisir les points d'apparition pour vous, vos alliés, l'IA et les emplacements multijoueur. Les couleurs suivent la couleur et l'équipe choisies, et Alliés à proximité place les alliés au point le plus proche.
+- Faites défiler les listes de cartes, menus et listes déroulantes en glissant le texte — la barre de défilement et les flèches fonctionnent toujours.
+- Interrupteur Balance 1.61 dans Outils > Mod : touchez la ligne pour voir tous les changements d'unités, la pastille pour activer/désactiver (redémarrage requis).
+- Les couleurs du lobby montrent les salons d'amis, rejoignables, presque pleins et pleins en un coup d'œil.
+- Download from Steam (Experimental) vérifie maintenant les anciens manifestes pour la version 1.60.1 (DX9) avant le téléchargement, et les erreurs Steam figurent dans le journal de rapport de bug.
+- Gérer les mods ouvre directement le menu des mods, le carrousel du lanceur compte 15 captures, et le journal s'appelle logs/battlerealms.log.
+
 ## 1.0.2
 
 - Téléchargement depuis Steam (Experimental) : connecte-toi avec ton propre compte Steam (QR ou mot de passe + Steam Guard) pour télécharger ta propre copie, avec progression, annulation/reprise et vérification de version. Ton mot de passe n'est jamais stocké ni envoyé à notre serveur ; l'option « se souvenir du compte » ne garde qu'un jeton chiffré sur ton appareil.

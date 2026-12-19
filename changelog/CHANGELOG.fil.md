@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: i-tap ang mga tuldok sa preview ng mapa para pumili ng spawn points para sa iyo, kakampi, AI, at multiplayer slots. Sumusunod ang kulay ng tuldok sa piniling kulay at team, at inilalagay ng Allies Nearby ang kakampi sa pinakamalapit na punto.
+- I-scroll ang listahan ng mapa, menu, at dropdown sa pag-drag ng teksto — gumagana pa rin ang scrollbar at arrows.
+- Balance 1.61 toggle sa Tools > Mod: i-tap ang row para makita lahat ng pagbabago sa unit, pill para i-on/off (kailangan ng restart).
+- Ipinapakita ng lobby colours ang room ng kaibigan, puwedeng salihan, halos puno, at puno sa isang tingin.
+- Sinusuri na ng Download from Steam (Experimental) ang lumang manifests para sa 1.60.1 (DX9) build bago mag-download, at kasama ang Steam errors sa bug-report log.
+- Direktang binubuksan ng Manage Mods ang mod menu, 15 screenshots na ang carousel, at logs/battlerealms.log na ang log.
+
 ## 1.0.2
 
 - Download mula Steam (Experimental): mag-sign in gamit ang sarili mong Steam account (QR o password + Steam Guard) para i-download ang sarili mong kopya, may progress, cancel/resume, at version verification. Hindi kailanman sine-save o ipinapadala sa server namin ang password mo; encrypted token lang sa device ang itinatago ng remember-account.

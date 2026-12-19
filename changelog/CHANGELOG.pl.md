@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: dotknij punktów na podglądzie mapy, aby wybrać punkty startowe dla siebie, sojuszników, SI i slotów wieloosobowych. Kolory punktów podążają za wybranym kolorem gracza i drużyną, a Sojusznicy w pobliżu ustawiają sojuszników na najbliższym punkcie.
+- Przewijaj listy map, menu i listy rozwijane, przeciągając tekst — suwak i strzałki paska przewijania nadal działają.
+- Przełącznik Balance 1.61 w Narzędzia > Mod: dotknij wiersza, aby zobaczyć wszystkie zmiany jednostek, pigułka włącza/wyłącza (wymagany restart).
+- Kolory lobby pokazują pokoje znajomych, dostępne, prawie pełne i pełne na pierwszy rzut oka.
+- Download from Steam (Experimental) sprawdza teraz starsze manifesty pod kątem wersji 1.60.1 (DX9) przed pobraniem, a błędy Steam trafiają do logu zgłoszenia błędu.
+- Zarządzaj modami otwiera menu modów bezpośrednio, karuzela ma 15 zrzutów, a log to teraz logs/battlerealms.log.
+
 ## 1.0.2
 
 - Pobieranie ze Steam (Experimental): zaloguj się na własne konto Steam (QR albo hasło + Steam Guard), aby pobrać własną kopię, z postępem, anulowaniem/wznawianiem i weryfikacją wersji. Hasło nigdy nie jest zapisywane ani wysyłane na nasz serwer; zapamiętanie konta przechowuje tylko zaszyfrowany token na urządzeniu.

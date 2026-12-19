@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.3
+
+- Starting Point Selection: tap dots on the map preview to choose spawn points for you, allies, AI, and multiplayer slots. Dot colours follow the chosen player colour and team, and Allies Nearby moves allies to the nearest point.
+- Scroll map lists, menus, and dropdowns by dragging the text — the scrollbar thumb and arrows still work too.
+- Balance 1.61 toggle in Tools > Mod: tap the row to see every unit change, use the pill to turn it on or off (restart required).
+- Lobby colours show friend, joinable, almost full, and full rooms at a glance.
+- Download from Steam (Experimental) now checks older manifests for the 1.60.1 (DX9) build before downloading, and Steam errors are included in bug-report logs.
+- Manage Mods opens the mod menu directly, the launcher carousel has 15 screenshots, and the log is now logs/battlerealms.log.
+
 ## 1.0.2
 
 - Download from Steam (Experimental): sign in with your own Steam account (QR or password + Steam Guard) to download your own copy, with progress, cancel/resume, and version verification. Your password is never stored or sent to our server; the remember-account option keeps only an encrypted token on your device.
