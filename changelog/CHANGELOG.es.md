@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Descarga desde Steam (Experimental): el manifiesto del 24 de septiembre, día de lanzamiento de la 1.60.1, ahora se comprueba primero, y el mensaje de error dice honestamente cuando no se encontró una versión 1.60.1 (DX9) compatible en Steam en lugar de afirmar que una descarga falló.
+- Corregida la congelación del lobby multijugador durante varios segundos al entrar en una sala; los puntos de inicio permanecen visibles mientras carga.
+- Las etiquetas de menús y paneles ahora se ajustan en varias líneas en lugar de cortarse, incluidos los controles de trucos.
+- Nuevo interruptor «Ver IA contra IA» en el panel Sistema: en Escaramuza, el espacio 1 puede entregarse a la IA y tú solo miras. Las bonificaciones de recursos Insane/Very Hard permanecen apagadas al mirar, para una partida justa.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): se añadieron manifiestos candidatos de septiembre–octubre, empezando por el del 28 de septiembre de la época 1.60.1, para que los propietarios obtengan la versión compatible 1.60.1 (DX9) en lugar de la actual 1.61. Cada candidato se comprueba con el tamaño y hash exactos del ejecutable 1.60.1 antes de la descarga completa.

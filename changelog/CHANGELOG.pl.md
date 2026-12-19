@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Pobieranie ze Steam (Eksperymentalne): manifest z 24 września, dnia premiery 1.60.1, jest teraz sprawdzany jako pierwszy, a komunikat błędu uczciwie mówi, gdy na Steam nie znaleziono zgodnej wersji 1.60.1 (DX9), zamiast twierdzić, że pobieranie się nie powiodło.
+- Naprawiono kilkusekundowe zamrażanie lobby gry wieloosobowej po wejściu do pokoju; punkty startowe pozostają widoczne podczas ładowania.
+- Etykiety menu i paneli zawijają się teraz zamiast być ucinane, w tym suwaki cheatów.
+- Nowy przełącznik „Oglądaj SI kontra SI” w panelu System: w Potyczce slot 1 można oddać SI i tylko oglądać. Bonusy zasobów Insane/Very Hard pozostają wyłączone podczas oglądania, dla uczciwego meczu.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): dodano kandydatów manifestów z września–października, zaczynając od manifestu z 28 września z ery 1.60.1, aby właściciele mogli pobrać zgodną wersję 1.60.1 (DX9) zamiast obecnej 1.61. Każdy kandydat jest sprawdzany pod kątem dokładnego rozmiaru i hasha exe 1.60.1 przed pełnym pobraniem.

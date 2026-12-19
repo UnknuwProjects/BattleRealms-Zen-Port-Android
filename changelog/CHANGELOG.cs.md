@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Stažení ze Steamu (Experimentální): manifest z 24. září, dne vydání 1.60.1, se nyní kontroluje jako první a chybová zpráva poctivě říká, když na Steamu nebyla nalezena kompatibilní verze 1.60.1 (DX9), místo tvrzení, že stažení selhalo.
+- Opraveno několikasekundové zamrzání lobby pro více hráčů po vstupu do místnosti; startovní body zůstávají viditelné během načítání.
+- Popisky nabídek a panelů se nyní zalamují místo ořezávání, včetně posuvníků cheatů.
+- Nový přepínač „Sledovat AI proti AI“ v panelu Systém: ve Šarvátce lze slot 1 předat AI a jen sledovat. Bonusy zdrojů Insane/Very Hard zůstávají při sledování vypnuté, kvůli férovému zápasu.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): přidáni kandidáti manifestů ze září–října, počínaje manifestem z 28. září z éry 1.60.1, aby vlastníci mohli stáhnout kompatibilní build 1.60.1 (DX9) místo současného 1.61. Každý kandidát se před úplným stažením kontroluje podle přesné velikosti a hashe exe 1.60.1.

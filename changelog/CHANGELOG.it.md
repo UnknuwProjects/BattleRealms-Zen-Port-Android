@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Download da Steam (Sperimentale): il manifest del 24 settembre, giorno di uscita della 1.60.1, ora viene controllato per primo, e il messaggio di errore dice onestamente quando su Steam non è stata trovata una versione 1.60.1 (DX9) compatibile invece di affermare che un download è fallito.
+- Corretto il congelamento della lobby multigiocatore per diversi secondi dopo l'ingresso in una stanza; i punti di partenza restano visibili durante il caricamento.
+- Le etichette di menu e pannelli ora vanno a capo invece di essere tagliate, inclusi i cursori dei trucchi.
+- Nuovo interruttore «Guarda IA contro IA» nel pannello Sistema: in Schermaglia, lo slot 1 può essere affidato all'IA e tu guardi soltanto. I bonus di risorse Insane/Very Hard restano spenti mentre guardi, per una partita equa.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): aggiunti manifest candidati di settembre–ottobre, a partire da quello del 28 settembre dell'era 1.60.1, così i proprietari possono scaricare la build compatibile 1.60.1 (DX9) invece dell'attuale 1.61. Ogni candidato viene verificato con dimensione e hash esatti dell'exe 1.60.1 prima del download completo.

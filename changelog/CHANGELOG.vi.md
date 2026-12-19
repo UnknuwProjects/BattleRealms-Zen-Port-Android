@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Tải từ Steam (Thử nghiệm): manifest ngày 24 tháng 9, ngày phát hành 1.60.1, giờ được kiểm tra đầu tiên, và thông báo lỗi nói thật khi không tìm thấy phiên bản 1.60.1 (DX9) tương thích trên Steam thay vì khẳng định tải xuống thất bại.
+- Sửa lỗi sảnh nhiều người chơi bị đơ vài giây sau khi vào phòng; các điểm xuất phát vẫn hiển thị trong lúc tải.
+- Nhãn menu và bảng điều khiển giờ tự xuống dòng thay vì bị cắt, kể cả thanh trượt cheat.
+- Công tắc mới “Xem AI đấu AI” trong bảng Hệ thống: ở Skirmish, ô 1 có thể giao cho AI và bạn chỉ xem. Bonus tài nguyên Insane/Very Hard tắt khi xem, để trận đấu công bằng.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): thêm các manifest ứng viên tháng 9–10, bắt đầu từ manifest 28 tháng 9 thời 1.60.1, để chủ game tải bản 1.60.1 (DX9) tương thích thay vì bản 1.61 hiện tại. Mỗi ứng viên được kiểm tra đúng kích thước và hash exe 1.60.1 trước khi tải đầy đủ.

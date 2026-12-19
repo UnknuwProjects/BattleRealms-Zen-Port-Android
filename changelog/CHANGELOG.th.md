@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- ดาวน์โหลดจาก Steam (ทดลอง): manifest วันที่ 24 กันยายน ซึ่งเป็นวันวางจำหน่าย 1.60.1 จะถูกตรวจสอบก่อน และข้อความผิดพลาดจะบอกตรง ๆ เมื่อไม่พบเวอร์ชัน 1.60.1 (DX9) ที่เข้ากันได้บน Steam แทนที่จะอ้างว่าการดาวน์โหลดล้มเหลว
+- แก้ไขล็อบบี้ผู้เล่นหลายคนที่ค้างหลายวินาทีหลังเข้าห้อง จุดเริ่มต้นยังคงแสดงขณะโหลด
+- ป้ายเมนูและแผงควบคุมตัดบรรทัดแทนการถูกตัด รวมถึงแถบเลื่อนสูตรโกง
+- สวิตช์ใหม่ “ดู AI ปะทะ AI” ในแผงระบบ: ใน Skirmish สามารถมอบช่อง 1 ให้ AI และคุณเพียงแค่ดู โบนัสทรัพยากร Insane/Very Hard จะปิดขณะดู เพื่อการแข่งขันที่ยุติธรรม
+
 ## 1.0.4
 
 - Download from Steam (Experimental): เพิ่ม manifest ตัวเลือกเดือนกันยายน–ตุลาคม เริ่มจาก manifest 28 กันยายนยุค 1.60.1 เพื่อให้เจ้าของเกมดาวน์โหลดบิลด์ 1.60.1 (DX9) ที่เข้ากันได้แทนบิลด์ 1.61 ปัจจุบัน แต่ละตัวเลือกจะถูกตรวจขนาดและแฮช exe 1.60.1 ที่แน่นอนก่อนเริ่มดาวน์โหลดเต็ม

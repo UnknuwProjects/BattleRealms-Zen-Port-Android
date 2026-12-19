@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Download von Steam (Experimentell): Das Manifest vom 24. September, dem Erscheinungstag von 1.60.1, wird jetzt zuerst geprüft, und die Fehlermeldung sagt nun ehrlich, wenn auf Steam keine kompatible 1.60.1-Version (DX9) gefunden wurde, statt einen fehlgeschlagenen Download zu behaupten.
+- Das mehrsekündige Einfrieren der Multiplayer-Lobby nach dem Betreten eines Raums wurde behoben; die Startpunkte bleiben während des Ladens sichtbar.
+- Menü- und Panel-Beschriftungen werden jetzt umgebrochen statt abgeschnitten, auch die Cheat-Regler.
+- Neuer Schalter „KI gegen KI ansehen“ im System-Panel: Im Skirmish kann Slot 1 der KI übergeben werden, du schaust nur zu. Die Ressourcen-Boni von Insane/Very Hard bleiben beim Zuschauen aus, für ein faires Spiel.
+
 ## 1.0.4
 
 - Download von Steam (Experimental): Manifest-Kandidaten aus September–Oktober hinzugefügt, beginnend mit dem Manifest vom 28. September aus der 1.60.1-Ära, damit Besitzer den kompatiblen 1.60.1-(DX9)-Build statt des aktuellen 1.61-Builds laden können. Jeder Kandidat wird vor dem vollständigen Download gegen die exakte Größe und den Hash der 1.60.1-Exe geprüft.
