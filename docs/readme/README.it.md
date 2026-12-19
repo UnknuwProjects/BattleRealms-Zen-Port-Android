@@ -1,11 +1,12 @@
-[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](../../README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
 
 # Battle Realms: Zen Edition — Port Android
 
 Port nativo non ufficiale per **Android (arm64)** di **Battle Realms:
 Zen Edition** (versione `1.60.1`, DX9).
 
-Scarica l'APK più recente dalla pagina [Releases](../../releases).
+Scarica l'APK più recente dalla pagina [Releases](../../../../releases).
+[Registro delle modifiche](../../changelog/CHANGELOG.it.md)
 
 > [!NOTE]
 > Questo repository e le sue versioni **non** includono alcun file di
@@ -43,7 +44,7 @@ Battle Realms è opera di Ed Del Castillo e Liquid Entertainment. Il modo miglio
 
 ## Installazione
 
-1. Scarica e installa l'APK più recente da [Releases](../../releases).
+1. Scarica e installa l'APK più recente da [Releases](../../../../releases).
 2. Copia la cartella del gioco Battle Realms: Zen Edition `1.60.1` (DX9)
    sul telefono.
 3. Apri l'app, tocca **Cartella di gioco** e seleziona quella cartella.
@@ -62,7 +63,7 @@ Colori FPS: 🟩 60+ Fluido · 🟨 30–59 Giocabile · 🟥 <30 Pesante
 
 FPS dal log del dispositivo (236 campioni; intervallo senza picchi di caricamento).
 
-[Aiutaci a completare l'elenco delle prestazioni per dispositivo](../../issues/new?template=performance-report-it.yml): carica il tuo log, leggiamo dal modello del telefono agli FPS e lo aggiungiamo all'elenco dei dispositivi testati.
+[Aiutaci a completare l'elenco delle prestazioni per dispositivo](../../../../issues/new?template=performance-report-it.yml): carica il tuo log, leggiamo dal modello del telefono agli FPS e lo aggiungiamo all'elenco dei dispositivi testati.
 
 ## Crediti
 
