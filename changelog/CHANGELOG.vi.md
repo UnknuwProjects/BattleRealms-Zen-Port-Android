@@ -10,6 +10,8 @@
 - Tải từ Steam (Experimental): đăng nhập bằng tài khoản Steam của bạn có Battle Realms: Zen Edition để tải game của chính bạn, kèm tùy chọn nhớ tài khoản.
 - Hộp thoại cập nhật nay hiển thị danh sách Có gì mới theo ngôn ngữ của bạn, kèm liên kết nhật ký thay đổi đầy đủ.
 
+- Máy chủ SEA bật mặc định khi cài mới; nếu bạn đã tắt trước đó, nó vẫn tắt.
+
 ## 1.0.1
 
 - Đã sửa bộ chọn thư mục trên Android 10.

@@ -10,6 +10,8 @@
 - Descargar desde Steam (Experimental): inicia sesión con tu propia cuenta de Steam que tenga Battle Realms: Zen Edition para descargar tu propio juego, con opción de recordar la cuenta.
 - El diálogo de actualización ahora muestra las Novedades en tu idioma, con un enlace al registro completo.
 
+- El servidor SEA está activado por defecto en una instalación nueva; si lo desactivaste antes, seguirá desactivado.
+
 ## 1.0.1
 
 - Selector de carpeta corregido en Android 10.

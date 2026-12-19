@@ -10,6 +10,8 @@
 - Scarica da Steam (Experimental): accedi con il tuo account Steam che possiede Battle Realms: Zen Edition per scaricare il tuo gioco, con opzione per ricordare l'account.
 - La finestra di aggiornamento ora mostra le Novità nella tua lingua, con un link al changelog completo.
 
+- Il server SEA è attivo per impostazione predefinita su una nuova installazione; se lo avevi disattivato, resta disattivato.
+
 ## 1.0.1
 
 - Selettore cartelle corretto su Android 10.

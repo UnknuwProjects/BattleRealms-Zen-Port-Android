@@ -10,6 +10,8 @@
 - Download from Steam (Experimental): sign in with your own Steam account that owns Battle Realms: Zen Edition to download your own game, with a remember-account option.
 - The update dialog now shows the What's new list in your language, with a Full Changelog link.
 
+- Server SEA is on by default on a fresh install; if you turned it off before, it stays off.
+
 ## 1.0.1
 
 - Folder picker fixed on Android 10.

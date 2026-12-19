@@ -10,6 +10,8 @@
 - Download dari Steam (Experimental): masuk dengan akun Steam milikmu yang punya Battle Realms: Zen Edition untuk mengunduh game milikmu sendiri, dengan opsi ingat akun.
 - Dialog update sekarang menampilkan daftar Yang baru sesuai bahasa dan tautan Changelog Lengkap.
 
+- Server SEA nyala secara default di install baru; kalau sebelumnya kamu matikan, tetap mati.
+
 ## 1.0.1
 
 - Folder picker diperbaiki di Android 10.

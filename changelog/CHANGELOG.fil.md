@@ -10,6 +10,8 @@
 - I-download mula sa Steam (Experimental): mag-sign in gamit ang sarili mong Steam account na may Battle Realms: Zen Edition para i-download ang sarili mong game, may remember-account option.
 - Ipinapakita na ng update dialog ang Ano ang bago sa wika mo, may link sa Buong Changelog.
 
+- Naka-on ang Server SEA bilang default sa bagong install; kung pinatay mo ito dati, mananatili itong naka-off.
+
 ## 1.0.1
 
 - Naayos ang folder picker sa Android 10.

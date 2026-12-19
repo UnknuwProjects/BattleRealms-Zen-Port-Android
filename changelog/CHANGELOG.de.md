@@ -10,6 +10,8 @@
 - Von Steam herunterladen (Experimental): Mit dem eigenen Steam-Konto anmelden, das Battle Realms: Zen Edition besitzt, um das eigene Spiel herunterzuladen, mit Konto-merken-Option.
 - Der Update-Dialog zeigt jetzt die Neuigkeiten in deiner Sprache und einen Link zum vollständigen Changelog.
 
+- Server SEA ist bei einer Neuinstallation standardmäßig an; wer ihn vorher ausgeschaltet hat, bleibt aus.
+
 ## 1.0.1
 
 - Ordnerauswahl unter Android 10 behoben.
