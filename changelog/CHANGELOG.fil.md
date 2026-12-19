@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): nagdagdag ng September–October manifest candidates, simula sa 28 September 1.60.1-era manifest, para makuha ng owners ang compatible na 1.60.1 (DX9) build imbes na kasalukuyang 1.61 build. Sinusuri ang bawat candidate laban sa eksaktong laki at hash ng 1.60.1 exe bago magsimula ang buong download.
+
 ## 1.0.3
 
 - Starting Point Selection: i-tap ang mga tuldok sa preview ng mapa para pumili ng spawn points para sa iyo, kakampi, AI, at multiplayer slots. Sumusunod ang kulay ng tuldok sa piniling kulay at team, at inilalagay ng Allies Nearby ang kakampi sa pinakamalapit na punto.

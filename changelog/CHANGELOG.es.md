@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): se añadieron manifiestos candidatos de septiembre–octubre, empezando por el del 28 de septiembre de la época 1.60.1, para que los propietarios obtengan la versión compatible 1.60.1 (DX9) en lugar de la actual 1.61. Cada candidato se comprueba con el tamaño y hash exactos del ejecutable 1.60.1 antes de la descarga completa.
+
 ## 1.0.3
 
 - Starting Point Selection: toca los puntos en la vista previa del mapa para elegir puntos de aparición para ti, aliados, IA y espacios multijugador. Los colores siguen el color y equipo elegidos, y Aliados cercanos coloca a los aliados en el punto más cercano.

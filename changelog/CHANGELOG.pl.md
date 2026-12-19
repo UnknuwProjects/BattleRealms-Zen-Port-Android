@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): dodano kandydatów manifestów z września–października, zaczynając od manifestu z 28 września z ery 1.60.1, aby właściciele mogli pobrać zgodną wersję 1.60.1 (DX9) zamiast obecnej 1.61. Każdy kandydat jest sprawdzany pod kątem dokładnego rozmiaru i hasha exe 1.60.1 przed pełnym pobraniem.
+
 ## 1.0.3
 
 - Starting Point Selection: dotknij punktów na podglądzie mapy, aby wybrać punkty startowe dla siebie, sojuszników, SI i slotów wieloosobowych. Kolory punktów podążają za wybranym kolorem gracza i drużyną, a Sojusznicy w pobliżu ustawiają sojuszników na najbliższym punkcie.

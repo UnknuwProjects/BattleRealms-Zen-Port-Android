@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): thêm các manifest ứng viên tháng 9–10, bắt đầu từ manifest 28 tháng 9 thời 1.60.1, để chủ game tải bản 1.60.1 (DX9) tương thích thay vì bản 1.61 hiện tại. Mỗi ứng viên được kiểm tra đúng kích thước và hash exe 1.60.1 trước khi tải đầy đủ.
+
 ## 1.0.3
 
 - Starting Point Selection: chạm các điểm trên bản xem trước bản đồ để chọn điểm xuất phát cho bạn, đồng minh, AI và ô nhiều người chơi. Màu điểm theo màu người chơi và đội đã chọn, Đồng minh gần đặt đồng minh ở điểm gần nhất.

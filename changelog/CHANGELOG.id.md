@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): kandidat manifest September–Oktober ditambahkan, dimulai dari manifest 28 September era 1.60.1, supaya pemilik game bisa mengambil build 1.60.1 (DX9) yang kompatibel, bukan build 1.61 saat ini. Setiap kandidat dicek terhadap ukuran dan hash exe 1.60.1 yang persis sebelum download penuh dimulai.
+
 ## 1.0.3
 
 - Starting Point Selection: ketuk titik di preview map untuk memilih titik spawn kamu, sekutu, AI, dan slot multiplayer. Warna titik mengikuti warna pemain dan tim yang dipilih, dan Sekutu di Dekat memindahkan sekutu ke titik terdekat.

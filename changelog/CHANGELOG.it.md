@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): aggiunti manifest candidati di settembre–ottobre, a partire da quello del 28 settembre dell'era 1.60.1, così i proprietari possono scaricare la build compatibile 1.60.1 (DX9) invece dell'attuale 1.61. Ogni candidato viene verificato con dimensione e hash esatti dell'exe 1.60.1 prima del download completo.
+
 ## 1.0.3
 
 - Starting Point Selection: tocca i punti nell'anteprima della mappa per scegliere i punti di spawn per te, alleati, IA e slot multigiocatore. I colori seguono colore e squadra scelti, e Alleati vicini mette gli alleati sul punto più vicino.
