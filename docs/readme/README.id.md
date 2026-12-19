@@ -68,7 +68,7 @@ Arti warna FPS: 🟩 60+ Lancar · 🟨 30–59 Bisa dimainkan · 🟥 <30 Berat
 
 FPS dari log perangkat (236 sampel; rentang dipangkas dari lonjakan loading).
 
-[Bantu kami mengisi daftar performa perangkat](../../../../issues/new?template=performance-report-id.yml) — upload log-mu, kami baca model HP sampai FPS-nya dan menambahkannya ke daftar perangkat teruji.
+[Bantu kami mengisi daftar performa perangkat](../../../../issues/new?template=upload-device-log.yml) — upload log-mu, kami baca model HP sampai FPS-nya dan menambahkannya ke daftar perangkat teruji.
 
 ## Kredit
 

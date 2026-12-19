@@ -65,7 +65,7 @@ Kulay ng FPS: 🟩 60+ Makinis · 🟨 30–59 Nalalaro · 🟥 <30 Mabigat
 
 FPS mula sa log ng device (236 sample; saklaw na tinanggal ang loading spikes).
 
-[Tulungan kaming punan ang listahan ng performance ng device](../../../../issues/new?template=performance-report-fil.yml) — i-upload ang log mo, babasahin namin mula modelo ng phone mo hanggang FPS nito at idadagdag sa listahan ng nasubok na device.
+[Tulungan kaming punan ang listahan ng performance ng device](../../../../issues/new?template=upload-device-log.yml) — i-upload ang log mo, babasahin namin mula modelo ng phone mo hanggang FPS nito at idadagdag sa listahan ng nasubok na device.
 
 ## Mga Credit
 

@@ -59,7 +59,7 @@ Barvy FPS: 🟩 60+ Plynulé · 🟨 30–59 Hratelné · 🟥 <30 Náročné
 
 FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 
-[Pomozte nám naplnit seznam výkonu zařízení](../../../../issues/new?template=performance-report-cs.yml) — nahrajte log, přečteme vše od modelu telefonu po FPS a přidáme ho do seznamu otestovaných zařízení.
+[Pomozte nám naplnit seznam výkonu zařízení](../../../../issues/new?template=upload-device-log.yml) — nahrajte log, přečteme vše od modelu telefonu po FPS a přidáme ho do seznamu otestovaných zařízení.
 
 ## Poděkování
 

@@ -64,7 +64,7 @@ Couleurs FPS: 🟩 60+ Fluide · 🟨 30–59 Jouable · 🟥 <30 Lourd
 
 FPS du journal de l’appareil (236 échantillons ; plage sans pics de chargement).
 
-[Aidez-nous à compléter la liste de performances par appareil ](../../../../issues/new?template=performance-report-fr.yml): envoyez votre log, nous lisons du modèle de votre téléphone à ses FPS et l'ajoutons à la liste des appareils testés.
+[Aidez-nous à compléter la liste de performances par appareil ](../../../../issues/new?template=upload-device-log.yml): envoyez votre log, nous lisons du modèle de votre téléphone à ses FPS et l'ajoutons à la liste des appareils testés.
 
 ## Crédits
 
