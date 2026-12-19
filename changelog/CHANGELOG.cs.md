@@ -1,20 +1,30 @@
-# Seznam změn
+# Changelog
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
 ## 1.0.2
 
-- Globální chat: překládej zprávy ostatních hráčů a nastav velikost písma chatu (Malé / Normální / Velké).
-- Klan: vyber si Klan v profilu, fotky/avatary klanu se v bublinách chatu zobrazují správně a bubliny odpovědí už nejsou oříznuté.
-- Stáhnout ze Steamu (Experimental): přihlas se vlastním účtem Steam, který vlastní Battle Realms: Zen Edition, a stáhni si vlastní hru, s možností zapamatovat si účet.
-- Dialog aktualizace nyní zobrazuje Novinky ve tvém jazyce a odkaz na úplný seznam změn.
-
-- Server SEA je při nové instalaci ve výchozím nastavení zapnutý; pokud jste ho dříve vypnuli, zůstane vypnutý.
+- Stažení ze Steamu (Experimental): přihlas se vlastním účtem Steam (QR nebo heslo + Steam Guard) a stáhni si vlastní kopii, s průběhem, zrušením/pokračováním a ověřením verze. Heslo se nikdy neukládá ani neposílá na náš server; zapamatování účtu uchovává jen šifrovaný token v zařízení.
+- Globální chat a chat s přáteli: klepni na zprávu a přelož ji do jazyka launcheru a nastav velikost písma chatu (Malé / Normální / Velké).
+- Profil: vyber si Klan a synchronizuje se s avatarem a seznamem online; změna Klanu už nenahrazuje vlastní profilovou fotku.
+- Bubliny odpovědí se nyní vejdou do zásuvky chatu i volného okna bez oříznutí.
+- Server SEA je při nové instalaci ve výchozím stavu zapnutý; pokud jsi ho dříve vypnul, zůstane vypnutý.
+- Dialog aktualizace nyní zobrazuje novinky ve tvém jazyce, s odkazem na úplný seznam změn.
 
 ## 1.0.1
 
-- Opraven výběr složky na Androidu 10.
+- Výběr složky opraven na Androidu 10: složky úložiště jsou znovu viditelné a uložené hry/logy lze zapisovat do složky hry.
 
 ## 1.0.0
 
-- První veřejné vydání: Server SEA, globální chat a chat s přáteli, profily, GPU ovladače, detekce složky v interním úložišti/Download.
+- První veřejné vydání pro Android 7 a novější. Přines vlastní složku Battle Realms: Zen Edition 1.60.1 (DX9) — soubory hry nejsou součástí. Ruční výběr složky plus detekce v interním úložišti a Download.
+- Kampaň, potyčka a multiplayer, včetně obtížností AI Very Hard a Insane.
+- Online hra na Server SEA, režimy LAN a Server SEA + LAN, pozvánky přátel do tvého pokoje a stav obsazenosti pokojů.
+- Globální chat a DM přátel: text, obrázky, hlasové zprávy, emoji, odpovědi, zmínky, reakce, nahlášení a blokování.
+- Profily hráčů: přezdívka, avatar klanu nebo vlastní foto, bio, stav přítomnosti, seznam online a živý stav zápasu s časem.
+- Přizpůsobitelné dotykové ovládání a zkratky, kurzor trackpadu s posouváním přesně u okraje obrazovky, běh jedním klepnutím a tlačítka HP/UI.
+- Launcher a panel ve hře: nastavení grafiky, měřítko renderování, barevná paleta, měřič a graf FPS, ping a indikátor baterie.
+- Volba rendereru (ANGLE na Vulkanu, Mesa Zink, systémový GLES Androidu) a volitelné stahování GPU ovladačů podle zařízení.
+- 13 jazyků, intro o oficiálním zdroji a přímý vstup do hry.
+- Správce modů pro import modů a map, offline pauza z panelu/chatu a logy pro hlášení chyb.
+- Volitelné cheaty pro jednoho hráče po souhlasu na relaci; v multiplayeru uzamčené.

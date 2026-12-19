@@ -1,20 +1,30 @@
-# Lista zmian
+# Changelog
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
 ## 1.0.2
 
-- Czat globalny: tłumacz wiadomości innych graczy i ustaw rozmiar czcionki czatu (Mały / Normalny / Duży).
-- Klan: wybierz Klan w profilu, zdjęcia/awatary klanu wyświetlają się poprawnie w dymkach czatu, a dymki odpowiedzi nie są już ucinane.
-- Pobierz ze Steam (Experimental): zaloguj się na własne konto Steam posiadające Battle Realms: Zen Edition, aby pobrać własną grę, z opcją zapamiętania konta.
-- Okno aktualizacji pokazuje teraz Nowości w twoim języku oraz link do pełnej listy zmian.
-
-- Serwer SEA jest domyślnie włączony przy nowej instalacji; jeśli wcześniej go wyłączyłeś, pozostanie wyłączony.
+- Pobieranie ze Steam (Experimental): zaloguj się na własne konto Steam (QR albo hasło + Steam Guard), aby pobrać własną kopię, z postępem, anulowaniem/wznawianiem i weryfikacją wersji. Hasło nigdy nie jest zapisywane ani wysyłane na nasz serwer; zapamiętanie konta przechowuje tylko zaszyfrowany token na urządzeniu.
+- Czat globalny i znajomych: dotknij wiadomości, aby przetłumaczyć ją na język launchera, i ustaw rozmiar czcionki czatu (Mała / Normalna / Duża).
+- Profil: wybierz Klan, synchronizuje się z awatarem i listą online; zmiana Klanu nie zastępuje już własnego zdjęcia profilowego.
+- Dymki odpowiedzi mieszczą się teraz w szufladzie czatu i wolnym oknie bez przycinania.
+- Server SEA jest domyślnie włączony przy nowej instalacji; jeśli wcześniej go wyłączyłeś, pozostaje wyłączony.
+- Okno aktualizacji pokazuje teraz nowości w twoim języku, z linkiem do pełnej listy zmian.
 
 ## 1.0.1
 
-- Naprawiony wybór folderu na Androidzie 10.
+- Wybór folderu naprawiony na Androidzie 10: foldery pamięci są znów widoczne, a zapisy/logi można zapisywać w folderze gry.
 
 ## 1.0.0
 
-- Pierwsze publiczne wydanie: Server SEA, czat globalny i znajomych, profile, sterowniki GPU, wykrywanie folderu wewnętrznego/Download.
+- Pierwsze publiczne wydanie dla Androida 7 i nowszego. Przynieś własny folder Battle Realms: Zen Edition 1.60.1 (DX9) — pliki gry nie są dołączone. Ręczny wybór folderu oraz wykrywanie w pamięci wewnętrznej i Download.
+- Kampania, potyczka i tryb wieloosobowy, w tym poziomy trudności AI Very Hard i Insane.
+- Gra online na Server SEA, tryby LAN oraz Server SEA + LAN, zaproszenia znajomych do pokoju i status zajętości pokojów.
+- Czat globalny i wiadomości prywatne znajomych: tekst, obrazy, wiadomości głosowe, emoji, odpowiedzi, wzmianki, reakcje, zgłaszanie i blokowanie.
+- Profile graczy: nick, awatar klanu lub własne zdjęcie, bio, status obecności, lista online i status meczu na żywo z czasem gry.
+- Konfigurowalne sterowanie dotykowe i skróty, kursor trackpada z przewijaniem dokładnie przy krawędzi ekranu, bieg jednym dotknięciem i przyciski HP/UI.
+- Launcher i panel w grze: ustawienia grafiki, skala renderowania, paleta kolorów, licznik i wykres FPS, ping i wskaźnik baterii.
+- Wybór renderera (ANGLE na Vulkanie, Mesa Zink, systemowy GLES Androida) i opcjonalne pobieranie sterowników GPU dopasowanych do urządzenia.
+- 13 języków, intro o oficjalnym źródle i bezpośrednie wejście do gry.
+- Menedżer modów do importu modów i map, pauza offline z panelu/czatu i logi do zgłoszeń błędów.
+- Opcjonalne cheaty dla jednego gracza po zgodzie na sesję; zablokowane w trybie wieloosobowym.

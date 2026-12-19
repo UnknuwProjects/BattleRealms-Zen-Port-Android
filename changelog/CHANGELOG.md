@@ -4,17 +4,27 @@
 
 ## 1.0.2
 
-- Global chat: translate other players' messages, and set the chat font size (Small / Normal / Large).
-- Clan: pick your Clan in your profile, clan photos/avatars show correctly in chat bubbles, and reply bubbles are no longer cut off.
-- Download from Steam (Experimental): sign in with your own Steam account that owns Battle Realms: Zen Edition to download your own game, with a remember-account option.
-- The update dialog now shows the What's new list in your language, with a Full Changelog link.
-
+- Download from Steam (Experimental): sign in with your own Steam account (QR or password + Steam Guard) to download your own copy, with progress, cancel/resume, and version verification. Your password is never stored or sent to our server; the remember-account option keeps only an encrypted token on your device.
+- Global and friend chat: tap a message to translate it into your launcher language, and set the chat font size (Small / Normal / Large).
+- Profile: pick your Clan and it syncs with your avatar and online list; changing Clan no longer replaces a custom profile photo.
+- Reply bubbles now fit the chat drawer and free window without being cut off.
 - Server SEA is on by default on a fresh install; if you turned it off before, it stays off.
+- The update dialog now shows What's new in your language, with a Full Changelog link.
 
 ## 1.0.1
 
-- Folder picker fixed on Android 10.
+- Folder picker fixed on Android 10: storage folders are visible again, and saves/logs can be written to the game folder.
 
 ## 1.0.0
 
-- First public release: Server SEA, global and friend chat, profiles, GPU drivers, internal/Download folder detection.
+- First public release for Android 7 and newer. Bring your own Battle Realms: Zen Edition 1.60.1 (DX9) folder — no game files are included. Manual folder picker, plus detection in internal storage and Download.
+- Campaign, skirmish, and multiplayer, including Very Hard and Insane AI difficulty.
+- Online play on Server SEA, with LAN and Server SEA + LAN modes, friend invites into your room, and room occupancy status.
+- Global chat and friend DMs: text, images, voice notes, emoji, replies, mentions, reactions, report, and block.
+- Player profiles: nickname, clan avatar or custom photo, bio, presence status, online list, and live match status with elapsed time.
+- Customisable touch controls and shortcuts, trackpad cursor with exact-edge scrolling, one-tap run, and HP/UI toggles.
+- Launcher and in-game panel: graphics settings, render scale, colour palette, FPS meter and graph, ping, and battery indicator.
+- Renderer choices (ANGLE on Vulkan, Mesa Zink, Android system GLES) and optional GPU driver downloads matched to your device.
+- 13 languages, official-source intro, and direct launch into the game.
+- Mod manager for importing mods and maps, offline pause from the panel/chat, and bug-report logs.
+- Optional single-player cheats behind a per-session agreement; locked in multiplayer.
