@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Download from Steam fixed: the correct September manifest is now checked first, and the error message now honestly says when no compatible version was found on Steam instead of claiming a download failed.
+- Fixed the multiplayer lobby freezing for several seconds after entering a room; starting-point dots also stay visible while the lobby loads.
+- Menu and panel labels now wrap instead of being cut off, including the cheat sliders.
+- New "Watch AI vs AI" toggle in the System panel: in Skirmish, slot 1 can be handed to the AI so you only spectate. Insane/Very Hard resource boosts stay off while spectating, for a fair match.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): added September–October manifest candidates so owners can fetch the compatible build. Each candidate is checked against the exact executable size and hash before the full download starts.

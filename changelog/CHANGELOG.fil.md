@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Naayos ang Download mula sa Steam: ang tamang manifest noong Setyembre ang una nang sinusuri, at tapat nang sinasabi ng error message kapag walang katugmang bersyon na nakita sa Steam sa halip na sabihing nabigo ang download.
+- Naayos ang pag-freeze ng multiplayer lobby nang ilang segundo pagkatapos pumasok sa room; nananatiling nakikita ang mga starting point habang naglo-load.
+- Nagwa-wrap na ang mga label ng menu at panel sa halip na maputol, kasama ang mga cheat slider.
+- Bagong toggle na “Panoorin ang AI laban sa AI” sa System panel: sa Skirmish, maaaring ibigay ang slot 1 sa AI at manonood ka lang. Naka-off ang resource boost ng Insane/Very Hard habang nanonood, para patas ang laban.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): nagdagdag ng September–October manifest candidates para makuha ng owners ang compatible na build. Sinusuri ang bawat candidate laban sa eksaktong laki at hash ng exe bago magsimula ang buong download.

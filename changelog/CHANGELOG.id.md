@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Download from Steam diperbaiki: manifest September yang tepat kini dicek pertama, dan pesan errornya kini jujur menyebut tidak ada versi yang kompatibel di Steam, bukan mengklaim download gagal.
+- Freeze lobby multiplayer beberapa detik sesudah masuk room diperbaiki; titik posisi mulai juga tetap tampil selama lobby memuat.
+- Label menu dan panel kini membungkus (wrap), tidak terpotong lagi, termasuk slider cheat.
+- Toggle baru "Tonton AI vs AI" di panel Sistem: di Skirmish, slot 1 bisa diserahkan ke AI dan kamu hanya menonton. Boost resource Insane/Very Hard mati selama menonton, supaya match-nya adil.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): kandidat manifest September–Oktober ditambahkan supaya pemilik game bisa mengambil build yang kompatibel. Setiap kandidat dicek terhadap ukuran dan hash exe yang persis sebelum download penuh dimulai.

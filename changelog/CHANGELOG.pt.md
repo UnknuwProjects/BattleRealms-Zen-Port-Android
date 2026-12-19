@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Download da Steam corrigido: o manifesto certo de setembro agora é verificado primeiro, e a mensagem de erro diz honestamente quando nenhuma versão compatível foi encontrada na Steam em vez de afirmar que um download falhou.
+- Corrigido o congelamento do lobby multijogador por vários segundos ao entrar numa sala; os pontos de partida permanecem visíveis durante o carregamento.
+- Os rótulos de menus e painéis agora quebram de linha em vez de serem cortados, incluindo os controles de trapaça.
+- Novo interruptor “Assistir IA contra IA” no painel Sistema: em Escaramuça, o espaço 1 pode ser entregue à IA e você só assiste. Os bônus de recursos Insane/Very Hard ficam desligados ao assistir, para uma partida justa.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): adicionados manifestos candidatos de setembro–outubro para os proprietários obterem a build compatível. Cada candidato é verificado pelo tamanho e hash exatos do exe antes do download completo.

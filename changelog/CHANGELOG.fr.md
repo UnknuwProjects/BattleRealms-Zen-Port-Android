@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Téléchargement depuis Steam corrigé : le bon manifeste de septembre est désormais vérifié en premier, et le message d'erreur indique honnêtement quand aucune version compatible n'a été trouvée sur Steam au lieu d'affirmer qu'un téléchargement a échoué.
+- Correction du gel du lobby multijoueur pendant plusieurs secondes après l'entrée dans une salle ; les points de départ restent visibles pendant le chargement.
+- Les libellés des menus et panneaux passent maintenant à la ligne au lieu d'être coupés, y compris les curseurs de triche.
+- Nouvel interrupteur « Regarder IA contre IA » dans le panneau Système : en Escarmouche, l'emplacement 1 peut être confié à l'IA et vous ne faites que regarder. Les bonus de ressources Insane/Very Hard restent désactivés pendant le visionnage, pour un match équitable.
+
 ## 1.0.4
 
 - Download from Steam (Experimental) : ajout de manifestes candidats de septembre–octobre pour que les propriétaires récupèrent la version compatible. Chaque candidat est vérifié par rapport à la taille et au hash exacts de l'exécutable avant le téléchargement complet.

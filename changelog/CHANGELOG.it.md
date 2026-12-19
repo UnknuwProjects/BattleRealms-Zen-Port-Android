@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.5
+
+- Download da Steam corretto: il manifest corretto di settembre ora viene controllato per primo, e il messaggio di errore dice onestamente quando su Steam non è stata trovata una versione compatibile invece di affermare che un download è fallito.
+- Corretto il congelamento della lobby multigiocatore per diversi secondi dopo l'ingresso in una stanza; i punti di partenza restano visibili durante il caricamento.
+- Le etichette di menu e pannelli ora vanno a capo invece di essere tagliate, inclusi i cursori dei trucchi.
+- Nuovo interruttore «Guarda IA contro IA» nel pannello Sistema: in Schermaglia, lo slot 1 può essere affidato all'IA e tu guardi soltanto. I bonus di risorse Insane/Very Hard restano spenti mentre guardi, per una partita equa.
+
 ## 1.0.4
 
 - Download from Steam (Experimental): aggiunti manifest candidati di settembre–ottobre, così i proprietari possono scaricare la build compatibile. Ogni candidato viene verificato con dimensione e hash esatti dell'exe prima del download completo.
