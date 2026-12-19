@@ -78,7 +78,7 @@ FPS จากบันทึกอุปกรณ์ (236 ตัวอย่า�
 <summary>QRIS (อินโดนีเซีย) — สแกนเพื่อสนับสนุน</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

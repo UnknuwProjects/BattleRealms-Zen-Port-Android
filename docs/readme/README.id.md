@@ -91,7 +91,7 @@ Port ini gratis untuk semua. Dukungan sukarela membantu biaya perangkat berbayar
 <summary>QRIS (Indonesia) — pindai untuk mendukung</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

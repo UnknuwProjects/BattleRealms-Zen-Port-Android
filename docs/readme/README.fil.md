@@ -81,7 +81,7 @@ Libre ang port na ito para sa lahat. Ang boluntaryong suporta ay nakakatulong sa
 <summary>QRIS (Indonesia) — i-scan para sumuporta</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

@@ -80,7 +80,7 @@ Ce port est gratuit pour tout le monde. Le soutien volontaire aide à couvrir le
 <summary>QRIS (Indonésie) — scannez pour soutenir</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

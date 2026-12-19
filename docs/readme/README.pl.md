@@ -76,7 +76,7 @@ Ten port jest darmowy dla wszystkich. Dobrowolne wsparcie pomaga pokryć płatne
 <summary>QRIS (Indonezja) — zeskanuj, aby wesprzeć</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

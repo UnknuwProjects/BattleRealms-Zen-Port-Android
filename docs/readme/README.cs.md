@@ -75,7 +75,7 @@ Tento port je zdarma pro všechny. Dobrovolná podpora pomáhá pokrýt placené
 <summary>QRIS (Indonésie) — naskenujte pro podporu</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

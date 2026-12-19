@@ -79,7 +79,7 @@ Bản port này miễn phí cho mọi người. Sự ủng hộ tự nguyện gi
 <summary>QRIS (Indonesia) — quét để ủng hộ</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>

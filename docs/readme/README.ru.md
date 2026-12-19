@@ -77,7 +77,7 @@ FPS из журнала устройства (236 замеров; диапазо
 <summary>QRIS (Индонезия) — отсканируйте, чтобы поддержать</summary>
 
 <p align="center">
-  <img src="assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
+  <img src="../../assets/qris.jpg" alt="QRIS Unknuw Projects" width="320">
 </p>
 
 </details>
