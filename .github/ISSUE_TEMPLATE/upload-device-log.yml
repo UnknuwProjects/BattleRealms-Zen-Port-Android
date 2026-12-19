@@ -28,7 +28,7 @@ body:
 
       - Your own game folder: `logs/` inside your game folder
 
-      - Downloaded in the app: `Download/Battle Realms Zen Edition Logs/`
+      - Log exported by the app (not a Steam download): `Download/Battle Realms Zen Edition Logs/`
 
 
       The file is named like `BattleRealms-recomp-<date>.log`. The `recomp.log` file from the same folder works too. From the log we read your phone model, chipset, GPU, graphics settings, and FPS — you don''t need to fill in anything.
@@ -59,7 +59,7 @@ body:
 
       - Folder game sendiri: `logs/` di dalam folder game kamu
 
-      - Download dari aplikasi: `Download/Battle Realms Zen Edition Logs/`
+      - Log diekspor aplikasi (bukan download Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       Nama file-nya seperti `BattleRealms-recomp-<tanggal>.log`. File `recomp.log` dari folder yang sama juga boleh. Dari log itu kami membaca model HP, chipset, GPU, setting grafis, dan FPS kamu — kamu tidak perlu mengisi apa pun.
@@ -90,7 +90,7 @@ body:
 
       - Dein eigener Spieleordner: `logs/` in deinem Spieleordner
 
-      - In der App heruntergeladen: `Download/Battle Realms Zen Edition Logs/`
+      - Von der App exportiertes Log (kein Steam-Download): `Download/Battle Realms Zen Edition Logs/`
 
 
       Die Datei heißt wie `BattleRealms-recomp-<Datum>.log`. Die `recomp.log` aus demselben Ordner geht auch. Aus dem Log lesen wir Modell, Chipsatz, GPU, Grafik und FPS — du musst nichts ausfüllen.
@@ -121,7 +121,7 @@ body:
 
       - Votre propre dossier du jeu : `logs/` dans votre dossier du jeu
 
-      - Téléchargé dans l''app : `Download/Battle Realms Zen Edition Logs/`
+      - Log exporté par l''app (pas un téléchargement Steam) : `Download/Battle Realms Zen Edition Logs/`
 
 
       Le fichier s''appelle comme `BattleRealms-recomp-<date>.log`. Le `recomp.log` du même dossier convient aussi. Du log nous lisons modèle, chipset, GPU, graphismes et FPS — rien à remplir.
@@ -152,7 +152,7 @@ body:
 
       - Ваша собственная папка игры: `logs/` в вашей папке игры
 
-      - Скачано в приложении: `Download/Battle Realms Zen Edition Logs/`
+      - Лог, экспортированный приложением (не загрузка Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       Файл называется как `BattleRealms-recomp-<дата>.log`. Файл `recomp.log` из той же папки тоже подойдёт. Из лога мы прочитаем модель, чипсет, GPU, графику и FPS — заполнять ничего не нужно.
@@ -183,7 +183,7 @@ body:
 
       - Tu propia carpeta del juego: `logs/` dentro de tu carpeta del juego
 
-      - Descargado en la app: `Download/Battle Realms Zen Edition Logs/`
+      - Registro exportado por la app (no es descarga de Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       El archivo se llama como `BattleRealms-recomp-<fecha>.log`. El `recomp.log` de la misma carpeta también sirve. Del registro leemos tu modelo, chipset, GPU, ajustes gráficos y FPS: no tienes que rellenar nada.
@@ -214,7 +214,7 @@ body:
 
       - Twój własny folder gry: `logs/` w twoim folderze gry
 
-      - Pobrane w aplikacji: `Download/Battle Realms Zen Edition Logs/`
+      - Log wyeksportowany przez aplikację (nie pobranie ze Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       Plik nazywa się jak `BattleRealms-recomp-<data>.log`. Plik `recomp.log` z tego samego folderu też się nadaje. Z logu odczytamy model, chipset, GPU, grafikę i FPS — nie musisz nic wypełniać.
@@ -245,7 +245,7 @@ body:
 
       - La tua cartella del gioco: `logs/` nella tua cartella del gioco
 
-      - Scaricato nell''app: `Download/Battle Realms Zen Edition Logs/`
+      - Log esportato dall''app (non un download Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       Il file si chiama come `BattleRealms-recomp-<data>.log`. Va bene anche il `recomp.log` della stessa cartella. Dal log leggiamo modello, chipset, GPU, grafica e FPS: non devi compilare nulla.
@@ -276,7 +276,7 @@ body:
 
       - Thư mục game của bạn: `logs/` trong thư mục game của bạn
 
-      - Tải trong ứng dụng: `Download/Battle Realms Zen Edition Logs/`
+      - Log do ứng dụng xuất ra (không phải tải từ Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       File có tên như `BattleRealms-recomp-<ngày>.log`. File `recomp.log` trong cùng thư mục cũng được. Từ log chúng tôi đọc model, chipset, GPU, đồ họa và FPS — bạn không cần điền gì.
@@ -307,7 +307,7 @@ body:
 
       - โฟลเดอร์เกมของคุณเอง: `logs/` ในโฟลเดอร์เกมของคุณ
 
-      - ดาวน์โหลดในแอป: `Download/Battle Realms Zen Edition Logs/`
+      - Log ที่แอปส่งออก (ไม่ใช่การดาวน์โหลดจาก Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       ไฟล์มีชื่อแบบ `BattleRealms-recomp-<วันที่>.log` ไฟล์ `recomp.log` ในโฟลเดอร์เดียวกันก็ใช้ได้ จาก log เราอ่านรุ่นมือถือ ชิปเซ็ต GPU กราฟิก และ FPS — คุณไม่ต้องกรอกอะไรเลย
@@ -338,7 +338,7 @@ body:
 
       - Sarili mong game folder: `logs/` sa loob ng game folder mo
 
-      - Na-download sa app: `Download/Battle Realms Zen Edition Logs/`
+      - Log na in-export ng app (hindi Steam download): `Download/Battle Realms Zen Edition Logs/`
 
 
       Ang pangalan ng file ay gaya ng `BattleRealms-recomp-<petsa>.log`. Puwede rin ang `recomp.log` sa parehong folder. Mula sa log binabasa namin ang modelo, chipset, GPU, graphics at FPS — wala kang kailangang punan.
@@ -369,7 +369,7 @@ body:
 
       - Sua própria pasta do jogo: `logs/` dentro da pasta do jogo
 
-      - Baixado no app: `Download/Battle Realms Zen Edition Logs/`
+      - Log exportado pelo app (não é download da Steam): `Download/Battle Realms Zen Edition Logs/`
 
 
       O arquivo se chama como `BattleRealms-recomp-<data>.log`. O `recomp.log` da mesma pasta também serve. Do log lemos modelo, chipset, GPU, gráficos e FPS — você não precisa preencher nada.
@@ -400,7 +400,7 @@ body:
 
       - Vaše vlastní složka hry: `logs/` ve vaší složce hry
 
-      - Staženo v aplikaci: `Download/Battle Realms Zen Edition Logs/`
+      - Log exportovaný aplikací (ne stahování ze Steamu): `Download/Battle Realms Zen Edition Logs/`
 
 
       Soubor se jmenuje jako `BattleRealms-recomp-<datum>.log`. Soubor `recomp.log` ze stejné složky také stačí. Z logu přečteme model, chipset, GPU, grafiku a FPS — nic nemusíte vyplňovat.
