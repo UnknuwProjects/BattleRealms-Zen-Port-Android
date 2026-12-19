@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download von Steam (Experimental): Manifest-Kandidaten aus September–Oktober hinzugefügt, damit Besitzer den kompatiblen Build laden können. Jeder Kandidat wird vor dem vollständigen Download gegen die exakte Größe und den Hash der Exe geprüft.
+
 ## 1.0.3
 
 - Starting Point Selection: Tippe auf die Punkte in der Kartenvorschau, um Spawnpunkte für dich, Verbündete, KI und Mehrspieler-Slots zu wählen. Die Punktfarben folgen der gewählten Spielerfarbe und dem Team, und Verbündete in der Nähe setzt Verbündete auf den nächsten Punkt.

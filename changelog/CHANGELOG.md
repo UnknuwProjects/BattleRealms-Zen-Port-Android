@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): added September–October manifest candidates so owners can fetch the compatible build. Each candidate is checked against the exact executable size and hash before the full download starts.
+
 ## 1.0.3
 
 - Starting Point Selection: tap dots on the map preview to choose spawn points for you, allies, AI, and multiplayer slots. Dot colours follow the chosen player colour and team, and Allies Nearby moves allies to the nearest point.

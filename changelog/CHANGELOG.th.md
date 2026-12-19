@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): เพิ่ม manifest ตัวเลือกเดือนกันยายน–ตุลาคม เพื่อให้เจ้าของเกมดาวน์โหลดบิลด์ที่เข้ากันได้ แต่ละตัวเลือกจะถูกตรวจขนาดและแฮช exe ที่แน่นอนก่อนเริ่มดาวน์โหลดเต็ม
+
 ## 1.0.3
 
 - Starting Point Selection: แตะจุดบนภาพตัวอย่างแผนที่เพื่อเลือกจุดเกิดของคุณ พันธมิตร AI และช่องผู้เล่นหลายคน สีจุดตามสีผู้เล่นและทีมที่เลือก และพันธมิตรใกล้เคียงจะย้ายพันธมิตรไปจุดใกล้ที่สุด

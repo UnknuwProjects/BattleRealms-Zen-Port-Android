@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): добавлены кандидаты манифестов за сентябрь–октябрь, чтобы владельцы могли скачать совместимую сборку. Каждый кандидат проверяется по точному размеру и хэшу exe до начала полной загрузки.
+
 ## 1.0.3
 
 - Starting Point Selection: нажимайте точки на превью карты, чтобы выбрать точки появления для себя, союзников, ИИ и слотов мультиплеера. Цвета точек следуют выбранному цвету игрока и команде, а «Союзники рядом» ставит союзников на ближайшую точку.

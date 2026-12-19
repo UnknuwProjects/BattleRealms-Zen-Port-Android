@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): přidáni kandidáti manifestů ze září–října, aby vlastníci mohli stáhnout kompatibilní build. Každý kandidát se před úplným stažením kontroluje podle přesné velikosti a hashe exe.
+
 ## 1.0.3
 
 - Starting Point Selection: klepněte na body v náhledu mapy a vyberte startovní body pro sebe, spojence, AI i sloty pro více hráčů. Barvy bodů následují zvolenou barvu hráče a tým a Spojenci nablízku přesune spojence na nejbližší bod.

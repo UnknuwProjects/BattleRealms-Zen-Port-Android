@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.4
+
+- Download from Steam (Experimental): adicionados manifestos candidatos de setembro–outubro para os proprietários obterem a build compatível. Cada candidato é verificado pelo tamanho e hash exatos do exe antes do download completo.
+
 ## 1.0.3
 
 - Starting Point Selection: toque nos pontos na prévia do mapa para escolher pontos de surgimento para você, aliados, IA e espaços multijogador. As cores seguem a cor e a equipe escolhidas, e Aliados próximos coloca aliados no ponto mais próximo.
