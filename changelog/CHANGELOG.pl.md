@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- „Oglądaj SI kontra SI” jest gotowe. Jak to działa: włącz „Oglądaj SI kontra SI” w panelu System przed potyczką, wybierz SI dla slotu 1 tak jak dla pozostałych i rozpocznij mecz. Mgła otwiera się automatycznie i tylko oglądasz; kamera, mapa i Stats nadal działają. Bonusy Insane i Very Hard pozostają wyłączone, żeby mecz był uczciwy.
+- Nowa karta Stats SI: dotknij ikony Stats, aby zobaczyć na żywo ryż, wodę, jednostki i budynki oraz wszystkie 14 statystyk meczu dla każdej SI. Pokonane SI są przekreślone, wybrana SI się wyróżnia, a menu pauzy jest w karcie. Mecz trwa dalej, gdy karta jest otwarta.
+- Powiadomienia obejmują teraz wszystkie SI, z nazwą SI i kolorem slotu. Zwykła linia bez nazwy jest ukryta.
+- Kwadratowa mapa widza jak oryginalna: przeciągaj ją, zmieniaj rozmiar, ukrywaj i dotykaj, aby przesunąć kamerę. Dolny HUD pozostaje ukryty podczas oglądania; licznik FPS zostaje.
+- Kamera Mixed naprawiona: uszczypnij, aby płasko przybliżyć, przesuń dwa palce w górę, aby pochylić w 3D, w dół, aby wrócić do normalnego widoku. Tryby kamery to teraz 3D, Normal i Mixed.
+- Teksty panelu i launchera uporządkowane we wszystkich 13 językach. Server SEA pokazuje teraz, ilu graczy jest połączonych.
+
 ## 1.0.5
 
 - Pobieranie ze Steam naprawione: właściwy manifest z września jest teraz sprawdzany jako pierwszy, a komunikat błędu uczciwie mówi, gdy na Steam nie znaleziono zgodnej wersji, zamiast twierdzić, że pobieranie się nie powiodło.

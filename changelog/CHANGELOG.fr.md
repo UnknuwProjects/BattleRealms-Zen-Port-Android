@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- « Regarder IA contre IA » est terminé. Comment ça marche : activez « Regarder IA contre IA » dans le panneau Système avant l'escarmouche, choisissez une IA pour l'emplacement 1 comme pour les autres, puis lancez la partie. Le brouillard s'ouvre automatiquement et vous regardez simplement ; la caméra, la carte et les Stats restent utilisables. Les bonus Insane et Very Hard restent désactivés, pour une partie équitable.
+- Nouvelle carte Stats IA : touchez l'icône Stats pour voir en direct le riz, l'eau, les unités et les bâtiments, plus les 14 statistiques de partie pour chaque IA. Les IA vaincues sont barrées, l'IA sélectionnée ressort, et le menu pause est dans la carte. La partie continue pendant qu'elle est ouverte.
+- Les notifications couvrent maintenant toutes les IA, avec le nom de l'IA et la couleur de l'emplacement. La ligne standard sans nom est masquée.
+- Carte spectateur carrée comme celle d'origine : déplacez-la, redimensionnez-la, masquez-la et touchez-la pour déplacer la caméra. Le HUD du bas reste masqué pendant que vous regardez ; le compteur FPS reste.
+- Caméra Mixed réparée : pincez pour un zoom plat, glissez deux doigts vers le haut pour incliner en 3D, vers le bas pour revenir à la normale. Les modes caméra sont maintenant 3D, Normal et Mixed.
+- Textes du panneau et du lanceur nettoyés dans les 13 langues. Server SEA affiche maintenant le nombre de joueurs connectés.
+
 ## 1.0.5
 
 - Téléchargement depuis Steam corrigé : le bon manifeste de septembre est désormais vérifié en premier, et le message d'erreur indique honnêtement quand aucune version compatible n'a été trouvée sur Steam au lieu d'affirmer qu'un téléchargement a échoué.

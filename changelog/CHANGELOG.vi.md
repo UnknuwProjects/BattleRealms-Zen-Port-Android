@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- «Xem AI đấu AI» đã hoàn thiện. Cách hoạt động: bật «Xem AI đấu AI» trong bảng Hệ thống trước trận Skirmish, chọn AI cho ô 1 như các ô khác, rồi bắt đầu trận. Sương mù tự mở và bạn chỉ việc xem; camera, bản đồ và Stats vẫn dùng được. Thưởng Insane và Very Hard tắt để trận đấu công bằng.
+- Thẻ Stats AI mới: chạm biểu tượng Stats để xem trực tiếp gạo, nước, quân và nhà, cùng toàn bộ 14 thống kê trận đấu của mọi AI. AI đã thua bị gạch ngang, AI được chọn nổi bật hơn, và menu tạm dừng nằm trong thẻ. Trận đấu vẫn tiếp tục khi thẻ đang mở.
+- Thông báo giờ có cho mọi AI, kèm tên AI và màu ô. Dòng mặc định không tên đã được ẩn.
+- Bản đồ khán giả hình vuông như bản gốc: kéo, đổi kích thước, ẩn, và chạm để di chuyển camera. HUD dưới vẫn ẩn khi xem; đồng hồ FPS vẫn hiện.
+- Camera Mixed đã sửa: chụm để zoom phẳng, vuốt hai ngón lên để nghiêng 3D, vuốt xuống để về bình thường. Chế độ camera giờ là 3D, Normal và Mixed.
+- Chữ trong bảng điều khiển và trình khởi chạy đã gọn gàng ở cả 13 ngôn ngữ. Server SEA giờ hiện số người chơi đang kết nối.
+
 ## 1.0.5
 
 - Tải từ Steam đã sửa: manifest tháng 9 đúng giờ được kiểm tra đầu tiên, và thông báo lỗi nói thật khi không tìm thấy phiên bản tương thích trên Steam thay vì khẳng định tải xuống thất bại.

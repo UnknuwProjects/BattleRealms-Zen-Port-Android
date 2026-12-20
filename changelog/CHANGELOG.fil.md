@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- Kumpleto na ang “Panoorin ang AI vs AI”. Ganito ito gumagana: i-on ang “Panoorin ang AI vs AI” sa System panel bago ang Skirmish, pumili ng AI para sa slot 1 tulad ng ibang slot, tapos simulan ang laban. Kusang bubukas ang fog at manonood ka na lang; gumagana pa rin ang camera, mapa, at Stats. Naka-off ang bonus ng Insane at Very Hard para patas ang laban.
+- Bagong Stats AI card: i-tap ang Stats icon para makita nang live ang bigas, tubig, unit, at gusali, pati ang lahat ng 14 na stats ng laban para sa bawat AI. Naka-strikethrough ang talong AI, mas kitang-kita ang napiling AI, at nasa loob ng card ang pause menu. Tuloy ang laban habang bukas ito.
+- Sakop na ng notifications ang lahat ng AI, kasama ang pangalan ng AI at kulay ng slot. Nakatago ang plain na stock line na walang pangalan.
+- Parisukat na spectator map tulad ng stock: i-drag, baguhin ang laki, itago, at i-tap para ilipat ang camera. Nakatago ang ibabang HUD habang nanonood; nananatili ang FPS meter.
+- Naayos ang Mixed camera: i-pinch para sa flat zoom, i-swipe pataas ang dalawang daliri para tumagilid sa 3D, pababa para bumalik sa normal. Ang camera modes ngayon ay 3D, Normal, at Mixed.
+- Inayos ang mga salita sa panel at launcher sa lahat ng 13 wika. Ipinapakita na ng Server SEA kung ilang manlalaro ang konektado.
+
 ## 1.0.5
 
 - Naayos ang Download mula sa Steam: ang tamang manifest noong Setyembre ang una nang sinusuri, at tapat nang sinasabi ng error message kapag walang katugmang bersyon na nakita sa Steam sa halip na sabihing nabigo ang download.

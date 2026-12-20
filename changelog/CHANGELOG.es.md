@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- «Ver IA contra IA» está completo. Cómo funciona: activa «Ver IA contra IA» en el panel Sistema antes de la escaramuza, elige una IA para la ranura 1 como en las demás y empieza la partida. La niebla se abre automáticamente y solo miras; la cámara, el mapa y Stats siguen funcionando. Los bonos de Insane y Very Hard quedan desactivados, para una partida justa.
+- Nueva tarjeta Stats IA: toca el icono Stats para ver en vivo arroz, agua, unidades y edificios, más las 14 estadísticas de la partida de cada IA. Las IA derrotadas aparecen tachadas, la IA elegida destaca y el menú de pausa está dentro de la tarjeta. La partida sigue mientras está abierta.
+- Las notificaciones ahora cubren a todas las IA, con el nombre de la IA y el color de la ranura. La línea estándar sin nombre queda oculta.
+- Mapa de espectador cuadrado como el original: arrástralo, cambia su tamaño, ocúltalo y tócalo para mover la cámara. El HUD inferior queda oculto mientras miras; el medidor de FPS se queda.
+- Cámara Mixed reparada: pellizca para zoom plano, desliza dos dedos hacia arriba para inclinar en 3D y hacia abajo para volver a normal. Los modos de cámara ahora son 3D, Normal y Mixed.
+- Textos del panel y del lanzador ordenados en los 13 idiomas. Server SEA ahora muestra cuántos jugadores están conectados.
+
 ## 1.0.5
 
 - Descarga desde Steam corregida: el manifiesto correcto de septiembre ahora se comprueba primero, y el mensaje de error dice honestamente cuando no se encontró una versión compatible en Steam en lugar de afirmar que una descarga falló.

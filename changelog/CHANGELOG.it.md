@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- «Guarda IA contro IA» è completo. Come funziona: attiva «Guarda IA contro IA» nel pannello Sistema prima della schermaglia, scegli un'IA per lo slot 1 come per gli altri, poi inizia la partita. La nebbia si apre automaticamente e guardi soltanto; telecamera, mappa e Stats continuano a funzionare. I bonus Insane e Very Hard restano disattivati, per una partita equa.
+- Nuova scheda Stats IA: tocca l'icona Stats per vedere in diretta riso, acqua, unità ed edifici, più tutte le 14 statistiche della partita per ogni IA. Le IA sconfitte sono barrate, l'IA selezionata risalta e il menu di pausa è dentro la scheda. La partita continua mentre è aperta.
+- Le notifiche ora coprono tutte le IA, con nome dell'IA e colore dello slot. La riga standard senza nome è nascosta.
+- Mappa spettatore quadrata come quella originale: trascinala, ridimensionala, nascondila e toccala per spostare la telecamera. L'HUD inferiore resta nascosto mentre guardi; il contatore FPS resta.
+- Telecamera Mixed riparata: pizzica per lo zoom piatto, scorri due dita in su per inclinare in 3D, in giù per tornare normale. I modi telecamera ora sono 3D, Normal e Mixed.
+- Testi di pannello e launcher riordinati in tutte le 13 lingue. Server SEA ora mostra quanti giocatori sono connessi.
+
 ## 1.0.5
 
 - Download da Steam corretto: il manifest corretto di settembre ora viene controllato per primo, e il messaggio di errore dice onestamente quando su Steam non è stata trovata una versione compatibile invece di affermare che un download è fallito.

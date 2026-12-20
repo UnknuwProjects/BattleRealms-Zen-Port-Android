@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- Watch AI vs AI is complete. How it works: turn on "Watch AI vs AI" in the System panel before Skirmish, pick an AI for slot 1 like the other slots, then start the match. The fog opens automatically and you just watch; the camera, map, and Stats still work. Insane and Very Hard bonuses stay off, so the match is fair.
+- New Stats AI card: tap the Stats icon to see live rice, water, units, and buildings plus all 14 match stats for every AI. Defeated AIs are crossed out, the selected AI stands out, and the pause menu is inside the card. The match keeps running while it is open.
+- Notifications now cover every AI, with the AI name and slot colour. The plain stock line is hidden, so nothing shows without a name.
+- Square spectator map like the stock one: drag it, resize it, hide it, and tap it to move the camera. The bottom HUD stays hidden while watching; the FPS meter stays.
+- Mixed camera fixed: pinch for flat zoom, swipe up with two fingers to tilt into 3D, swipe down to return to normal. Camera modes are now 3D, Normal, and Mixed.
+- Panel and launcher wording tidied up in all 13 languages. Server SEA now shows how many players are connected.
+
 ## 1.0.5
 
 - Download from Steam fixed: the correct September manifest is now checked first, and the error message now honestly says when no compatible version was found on Steam instead of claiming a download failed.

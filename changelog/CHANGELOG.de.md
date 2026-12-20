@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- „KI gegen KI ansehen“ ist fertig. So geht es: „KI gegen KI ansehen“ im System-Panel vor dem Gefecht einschalten, für Slot 1 wie bei den anderen Slots eine KI wählen und das Spiel starten. Der Nebel öffnet sich automatisch und du schaust nur zu; Kamera, Karte und Stats funktionieren weiter. Boni für Insane und Very Hard bleiben aus, damit das Spiel fair ist.
+- Neue Stats-KI-Karte: Auf das Stats-Symbol tippen, um Reis, Wasser, Einheiten und Gebäude live plus alle 14 Spielstatistiken für jede KI zu sehen. Besiegte KIs sind durchgestrichen, die gewählte KI hebt sich ab, und das Pausenmenü ist in der Karte. Das Spiel läuft weiter, solange sie offen ist.
+- Meldungen gibt es jetzt für jede KI, mit KI-Name und Slotfarbe. Die namenlose Standardzeile ist versteckt.
+- Quadratische Zuschauerkarte wie im Original: ziehen, Größe ändern, verstecken und antippen, um die Kamera zu bewegen. Das untere HUD bleibt beim Zuschauen versteckt; die FPS-Anzeige bleibt.
+- Mixed-Kamera repariert: Mit zwei Fingern zoomen für flachen Zoom, nach oben wischen für 3D-Neigung, nach unten wischen für normal. Kameramodi sind jetzt 3D, Normal und Mixed.
+- Texte in Panel und Launcher in allen 13 Sprachen aufgeräumt. Server SEA zeigt jetzt, wie viele Spieler verbunden sind.
+
 ## 1.0.5
 
 - Download von Steam behoben: Das richtige September-Manifest wird jetzt zuerst geprüft, und die Fehlermeldung sagt nun ehrlich, wenn auf Steam keine kompatible Version gefunden wurde, statt einen fehlgeschlagenen Download zu behaupten.

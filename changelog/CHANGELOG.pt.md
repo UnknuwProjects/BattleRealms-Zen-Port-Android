@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- «Assistir IA contra IA» está completo. Como funciona: ative «Assistir IA contra IA» no painel Sistema antes da escaramuça, escolha uma IA para o slot 1 como nos outros slots e inicie a partida. A névoa abre automaticamente e você só assiste; a câmera, o mapa e o Stats continuam funcionando. Os bônus Insane e Very Hard ficam desligados, para uma partida justa.
+- Novo cartão Stats IA: toque no ícone Stats para ver ao vivo arroz, água, unidades e edifícios, mais todas as 14 estatísticas da partida de cada IA. IAs derrotadas ficam riscadas, a IA selecionada se destaca e o menu de pausa fica dentro do cartão. A partida continua enquanto ele está aberto.
+- As notificações agora cobrem todas as IAs, com o nome da IA e a cor do slot. A linha padrão sem nome fica oculta.
+- Mapa de espectador quadrado como o original: arraste, redimensione, oculte e toque para mover a câmera. O HUD inferior fica oculto enquanto você assiste; o medidor de FPS permanece.
+- Câmera Mixed corrigida: belisque para zoom plano, deslize dois dedos para cima para inclinar em 3D e para baixo para voltar ao normal. Os modos de câmera agora são 3D, Normal e Mixed.
+- Textos do painel e do launcher organizados nos 13 idiomas. O Server SEA agora mostra quantos jogadores estão conectados.
+
 ## 1.0.5
 
 - Download da Steam corrigido: o manifesto certo de setembro agora é verificado primeiro, e a mensagem de erro diz honestamente quando nenhuma versão compatível foi encontrada na Steam em vez de afirmar que um download falhou.

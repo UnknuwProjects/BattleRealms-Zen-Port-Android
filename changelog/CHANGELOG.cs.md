@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- „Sledovat AI proti AI“ je hotové. Jak to funguje: zapněte „Sledovat AI proti AI“ v panelu Systém před potyčkou, vyberte AI pro slot 1 stejně jako pro ostatní sloty a spusťte zápas. Mlha se otevře automaticky a vy jen sledujete; kamera, mapa i Stats dál fungují. Bonusy Insane a Very Hard zůstávají vypnuté, aby byl zápas férový.
+- Nová karta Stats AI: klepněte na ikonu Stats a uvidíte živě rýži, vodu, jednotky a budovy plus všech 14 statistik zápasu pro každou AI. Poražené AI jsou přeškrtnuté, vybraná AI vyniká a menu pauzy je uvnitř karty. Zápas běží dál, dokud je karta otevřená.
+- Oznámení teď pokrývají všechny AI, se jménem AI a barvou slotu. Obyčejný řádek bez jména je skrytý.
+- Čtvercová mapa diváka jako originální: táhněte ji, měňte velikost, skrývejte a klepejte pro pohyb kamery. Dolní HUD zůstává při sledování skrytý; měřič FPS zůstává.
+- Kamera Mixed opravena: štípnutí pro plochý zoom, přejetí dvěma prsty nahoru pro náklon do 3D, dolů pro návrat do normálu. Režimy kamery jsou teď 3D, Normal a Mixed.
+- Texty panelu a launcheru uklizené ve všech 13 jazycích. Server SEA teď ukazuje, kolik hráčů je připojeno.
+
 ## 1.0.5
 
 - Stažení ze Steamu opraveno: správný zářijový manifest se nyní kontroluje jako první a chybová zpráva poctivě říká, když na Steamu nebyla nalezena kompatibilní verze, místo tvrzení, že stažení selhalo.

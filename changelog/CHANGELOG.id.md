@@ -2,6 +2,15 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.6
+
+- Tonton AI vs AI sudah lengkap. Cara kerjanya: nyalakan "Tonton AI vs AI" di Panel Sistem sebelum Skirmish, pilih AI untuk slot 1 seperti slot lain, lalu mulai pertandingan. Fog terbuka otomatis dan kamu tinggal menonton; kamera, map, dan Stats tetap bisa dipakai. Bonus Insane dan Very Hard mati, supaya pertandingannya adil.
+- Kartu Stats AI baru: ketuk ikon Stats untuk melihat beras, air, unit, dan bangunan secara langsung plus 14 statistik pertandingan untuk semua AI. AI yang kalah dicoret, AI terpilih tampil menonjol, dan Menu Jeda ada di dalam kartu. Pertandingan tetap jalan selama kartu terbuka.
+- Notifikasi sekarang untuk semua AI, lengkap dengan nama AI dan warna slotnya. Baris stok polos disembunyikan, jadi tidak ada lagi notifikasi tanpa nama.
+- Map spectator kotak seperti bawaan game: bisa digeser, diubah ukurannya, disembunyikan, dan diketuk untuk memindah kamera. HUD bawah tetap sembunyi selama menonton; meter FPS tetap tampil.
+- Kamera Mixed diperbaiki: cubit untuk zoom datar, usap dua jari ke atas untuk miring 3D, usap ke bawah untuk kembali normal. Mode kamera sekarang 3D, Normal, dan Mixed.
+- Bahasa panel dan launcher dirapikan di 13 bahasa. Server SEA sekarang menunjukkan jumlah pemain yang terhubung.
+
 ## 1.0.5
 
 - Download from Steam diperbaiki: manifest September yang tepat kini dicek pertama, dan pesan errornya kini jujur menyebut tidak ada versi yang kompatibel di Steam, bukan mengklaim download gagal.
