@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Novo editor de Ajuste em Ferramentas: alcance, dano, HP, velocidade e custo de 140 unidades e edifícios, até 10x, com valores originais e resultantes, busca, filtros de clã e perfis com nome. Apenas um jogador.
+- O multijogador sempre usa estatísticas padrão. Entrar no multijogador com o Ajuste ativo reinicia uma vez com uma explicação clara; seu perfil volta a ficar ativo depois de fechar e reabrir o app.
+- Carregamento mais rápido: cada variante de estatísticas tem seu próprio cache, trocar entre padrão, Balance e Ajuste não reconstrói mais tudo.
+- Lista de amigos corrigida: a rolagem não pula mais para cima, e um amigo que trocou a foto de perfil não aparece mais duas vezes.
+- A seleção de unidade com toque duplo é mais segura com população alta, e todas as telas seguem agora a orientação do lançador.
+
 ## 1.0.6
 
 - «Assistir IA contra IA» está completo. Como funciona: ative «Assistir IA contra IA» no painel Sistema antes da escaramuça, escolha uma IA para o slot 1 como nos outros slots e inicie a partida. A névoa abre automaticamente e você só assiste; a câmera, o mapa e o Stats continuam funcionando. Os bônus Insane e Very Hard ficam desligados, para uma partida justa.

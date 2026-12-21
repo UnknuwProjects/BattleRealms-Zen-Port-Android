@@ -11,8 +11,7 @@ I-download ang pinakabagong APK mula sa pahinang [Releases](../../../../releases
 > [!NOTE]
 > Ang repository na ito at ang mga release nito ay **hindi** naglalaman
 > ng anumang file ng laro. Kailangan mong magbigay ng sarili mong
-> legal na nakuha na kopya ng **Battle Realms: Zen Edition**
->.
+> legal na nakuha na kopya ng **Battle Realms: Zen Edition**.
 
 Ang Battle Realms ay gawa nina Ed Del Castillo at Liquid Entertainment. Ang pinakamainam na pasasalamat sa kanila: magkaroon ng orihinal sa Steam, o mag-donate sa kanilang GoFundMe Help Fund Battle Realms.
 
@@ -47,6 +46,8 @@ Ang Battle Realms ay gawa nina Ed Del Castillo at Liquid Entertainment. Ang pina
 1. I-download at i-install ang pinakabagong APK mula sa
    [Releases](../../../../releases).
 2. Kopyahin ang folder ng laro mong Battle Realms: Zen Edition sa telepono mo.
+   O mag-sign in sa app gamit ang sarili mong Steam account at i-download
+   doon ang kopya mo.
 3. Buksan ang app, i-tap ang **Folder ng Laro**, at piliin ang folder na iyon.
 4. I-tap ang **Maglaro**.
 

@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Nowy edytor Dostosowania w Narzędziach: zasięg, obrażenia, HP, prędkość i koszt 140 jednostek i budynków do 10x, z wartościami oryginalnymi i wynikowymi, wyszukiwaniem, filtrami klanów i nazwanymi profilami. Tylko gra jednoosobowa.
+- Multiplayer zawsze używa domyślnych statystyk. Wejście do multiplayera z aktywnym Dostosowaniem restartuje grę raz z jasnym wyjaśnieniem; profil działa ponownie po zamknięciu i ponownym otwarciu aplikacji.
+- Szybsze ładowanie: każdy wariant statystyk ma własną pamięć podręczną, przełączanie między domyślnymi, Balance i Dostosowaniem niczego już nie przebudowuje.
+- Lista znajomych naprawiona: przewijanie nie skacze już w górę, a znajomy, który zmienił zdjęcie profilowe, nie pojawia się już dwa razy.
+- Wybór jednostki podwójnym stuknięciem jest bezpieczniejszy przy dużej populacji, a wszystkie ekrany podążają teraz za orientacją launchera.
+
 ## 1.0.6
 
 - „Oglądaj SI kontra SI” jest gotowe. Jak to działa: włącz „Oglądaj SI kontra SI” w panelu System przed potyczką, wybierz SI dla slotu 1 tak jak dla pozostałych i rozpocznij mecz. Mgła otwiera się automatycznie i tylko oglądasz; kamera, mapa i Stats nadal działają. Bonusy Insane i Very Hard pozostają wyłączone, żeby mecz był uczciwy.

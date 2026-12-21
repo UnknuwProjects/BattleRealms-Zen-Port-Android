@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Neuer Anpassungs-Editor in Tools: Reichweite, Schaden, HP, Tempo und Kosten für 140 Einheiten und Gebäude bis 10x einstellen, mit Original- und Ergebniswerten, Suche, Clan-Filtern und benannten Profilen. Nur Einzelspieler.
+- Multiplayer nutzt immer Standardwerte. Wer mit aktiver Anpassung in den Multiplayer geht, startet einmal neu, mit klarer Erklärung; das Profil ist nach Schließen und erneutem Öffnen wieder aktiv.
+- Schnelleres Laden: Jede Stat-Variante hat ihren eigenen Cache, Wechsel zwischen Standard, Balance und Anpassung baut nichts mehr neu.
+- Freundesliste repariert: Scrollen springt nicht mehr nach oben, und ein Freund mit neuem Profilfoto erscheint nicht mehr doppelt.
+- Doppel-Tipp zur Einheitenauswahl ist bei hoher Bevölkerung sicherer, und alle Bildschirme folgen jetzt der Launcher-Ausrichtung.
+
 ## 1.0.6
 
 - „KI gegen KI ansehen“ ist fertig. So geht es: „KI gegen KI ansehen“ im System-Panel vor dem Gefecht einschalten, für Slot 1 wie bei den anderen Slots eine KI wählen und das Spiel starten. Der Nebel öffnet sich automatisch und du schaust nur zu; Kamera, Karte und Stats funktionieren weiter. Boni für Insane und Very Hard bleiben aus, damit das Spiel fair ist.

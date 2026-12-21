@@ -46,6 +46,8 @@ Battle Realms ist das Werk von Ed Del Castillo und Liquid Entertainment. Am best
 1. Lade die neueste APK von [Releases](../../../../releases) herunter und
    installiere sie.
 2. Kopiere deinen Spieleordner von Battle Realms: Zen Edition auf dein Handy.
+   Oder melde dich in der App mit deinem eigenen Steam-Konto an und lade dort
+   deine Kopie herunter.
 3. Öffne die App, tippe auf **Spieleordner** und wähle diesen Ordner aus.
 4. Tippe auf **Spielen**.
 

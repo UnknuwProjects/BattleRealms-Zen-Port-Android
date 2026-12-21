@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Bagong Adjustment editor sa Tools: range, damage, HP, bilis, at gastos ng 140 unit at gusali, hanggang 10x, kasama ang orihinal at resultang halaga, search, clan filter, at named profile. Single player lang.
+- Laging default stats ang multiplayer. Ang pagpasok sa multiplayer habang aktibo ang Adjustment ay magre-restart nang isang beses na may malinaw na paliwanag; aktibo ulit ang profile mo pagkatapos isara at buksang muli ang app.
+- Mas mabilis mag-load: bawat stat variant ay may sariling cache, kaya ang paglipat sa default, Balance, at Adjustment ay hindi na muling bumubuo ng lahat.
+- Naayos ang friend list: hindi na tumatalon pataas ang scroll, at ang kaibigang nagpalit ng profile photo ay hindi na lumalabas nang dalawang beses.
+- Mas ligtas ang double-tap unit selection sa mataas na populasyon, at lahat ng screen ay sumusunod na ngayon sa orientation ng launcher.
+
 ## 1.0.6
 
 - Kumpleto na ang “Panoorin ang AI vs AI”. Ganito ito gumagana: i-on ang “Panoorin ang AI vs AI” sa System panel bago ang Skirmish, pumili ng AI para sa slot 1 tulad ng ibang slot, tapos simulan ang laban. Kusang bubukas ang fog at manonood ka na lang; gumagana pa rin ang camera, mapa, at Stats. Naka-off ang bonus ng Insane at Very Hard para patas ang laban.

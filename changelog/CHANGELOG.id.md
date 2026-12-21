@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Editor Penyesuaian baru di Tools: atur jangkauan, damage, HP, kecepatan, dan biaya 140 unit dan bangunan sampai 10x, lengkap dengan nilai asli dan hasil, pencarian, filter klan, dan profil bernama. Hanya single player.
+- Multiplayer selalu memakai stat bawaan. Masuk multiplayer saat Penyesuaian aktif akan restart sekali dengan penjelasan yang jelas; profilmu aktif lagi setelah keluar dan membuka ulang aplikasi.
+- Loading lebih cepat: tiap varian stat punya cache sendiri, jadi berpindah antara bawaan, Balance, dan Penyesuaian tidak lagi membangun ulang semuanya.
+- Daftar Teman diperbaiki: scroll tidak lagi naik sendiri, dan teman yang mengganti foto profil tidak lagi tampil dobel.
+- Double tap memilih unit lebih aman di populasi tinggi, dan semua layar sekarang mengikuti orientasi launcher.
+
 ## 1.0.6
 
 - Tonton AI vs AI sudah lengkap. Cara kerjanya: nyalakan "Tonton AI vs AI" di Panel Sistem sebelum Skirmish, pilih AI untuk slot 1 seperti slot lain, lalu mulai pertandingan. Fog terbuka otomatis dan kamu tinggal menonton; kamera, map, dan Stats tetap bisa dipakai. Bonus Insane dan Very Hard mati, supaya pertandingannya adil.

@@ -10,8 +10,7 @@ Unduh APK terbaru dari halaman [Releases](../../../../releases).
 
 > [!NOTE]
 > Repositori ini dan rilisnya **tidak** menyertakan file game apa pun.
-> Kamu harus menyediakan salinan **Battle Realms: Zen Edition**
-> milikmu sendiri yang diperoleh secara legal.
+> Kamu harus menyediakan salinan **Battle Realms: Zen Edition** milikmu sendiri yang diperoleh secara legal.
 
 Battle Realms adalah karya Ed Del Castillo dan Liquid Entertainment. Cara terbaik berterima kasih ke mereka: miliki versi aslinya di Steam, atau ikut donasi ke GoFundMe Help Fund Battle Realms.
 

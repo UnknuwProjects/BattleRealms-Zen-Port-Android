@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Nuevo editor de Ajuste en Herramientas: alcance, daño, HP, velocidad y coste de 140 unidades y edificios, hasta 10x, con valores originales y resultantes, búsqueda, filtros de clan y perfiles con nombre. Solo un jugador.
+- El multijugador siempre usa estadísticas por defecto. Entrar al multijugador con Ajuste activo reinicia una vez con una explicación clara; tu perfil vuelve a estar activo al cerrar y reabrir la app.
+- Carga más rápida: cada variante de estadísticas tiene su propia caché, cambiar entre defecto, Balance y Ajuste ya no reconstruye todo.
+- Lista de amigos corregida: el desplazamiento ya no salta hacia arriba y un amigo que cambió su foto de perfil ya no aparece dos veces.
+- La selección de unidad con doble toque es más segura con población alta, y todas las pantallas siguen ahora la orientación del lanzador.
+
 ## 1.0.6
 
 - «Ver IA contra IA» está completo. Cómo funciona: activa «Ver IA contra IA» en el panel Sistema antes de la escaramuza, elige una IA para la ranura 1 como en las demás y empieza la partida. La niebla se abre automáticamente y solo miras; la cámara, el mapa y Stats siguen funcionando. Los bonos de Insane y Very Hard quedan desactivados, para una partida justa.

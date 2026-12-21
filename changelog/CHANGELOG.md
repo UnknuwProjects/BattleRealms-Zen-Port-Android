@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- New Adjustment editor in Tools: tune range, damage, HP, speed, and cost for 140 units and buildings, up to 10x, with the original and resulting values shown, search, clan filters, and named profiles. Single player only.
+- Multiplayer always uses default stats. Entering multiplayer with Adjustment active restarts once with a clear explanation; your profile is active again after you close and reopen the app.
+- Faster loading: each stat variant keeps its own cache, so switching between default, Balance, and Adjustment no longer rebuilds everything.
+- Friend list fixes: scrolling no longer jumps back up, and a friend who changed their profile photo no longer appears twice.
+- Double-tap unit selection is safer at high population, and every screen now follows the launcher orientation.
+
 ## 1.0.6
 
 - Watch AI vs AI is complete. How it works: turn on "Watch AI vs AI" in the System panel before Skirmish, pick an AI for slot 1 like the other slots, then start the match. The fog opens automatically and you just watch; the camera, map, and Stats still work. Insane and Very Hard bonuses stay off, so the match is fair.

@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Nouvel éditeur d'Ajustement dans Outils : portée, dégâts, PV, vitesse et coût de 140 unités et bâtiments, jusqu'à 10x, avec valeurs d'origine et résultat, recherche, filtres de clan et profils nommés. Solo uniquement.
+- Le multijoueur utilise toujours les stats par défaut. Entrer en multijoueur avec l'Ajustement actif redémarre une fois avec une explication claire ; votre profil redevient actif après fermeture et réouverture de l'app.
+- Chargement plus rapide : chaque variante de stats a son propre cache, passer entre défaut, Balance et Ajustement ne reconstruit plus tout.
+- Liste d'amis corrigée : le défilement ne remonte plus tout seul, et un ami ayant changé sa photo de profil n'apparaît plus en double.
+- La sélection d'unité par double touche est plus sûre à forte population, et tous les écrans suivent maintenant l'orientation du lanceur.
+
 ## 1.0.6
 
 - « Regarder IA contre IA » est terminé. Comment ça marche : activez « Regarder IA contre IA » dans le panneau Système avant l'escarmouche, choisissez une IA pour l'emplacement 1 comme pour les autres, puis lancez la partie. Le brouillard s'ouvre automatiquement et vous regardez simplement ; la caméra, la carte et les Stats restent utilisables. Les bonus Insane et Very Hard restent désactivés, pour une partie équitable.

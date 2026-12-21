@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Trình chỉnh Điều chỉnh mới trong Công cụ: tầm, sát thương, HP, tốc độ và chi phí của 140 quân và nhà, tới 10x, kèm giá trị gốc và kết quả, tìm kiếm, lọc clan và hồ sơ có tên. Chỉ chơi đơn.
+- Chơi mạng luôn dùng chỉ số mặc định. Vào chơi mạng khi Điều chỉnh đang bật sẽ khởi động lại một lần kèm giải thích rõ ràng; hồ sơ của bạn hoạt động lại sau khi đóng và mở lại ứng dụng.
+- Tải nhanh hơn: mỗi biến thể chỉ số có bộ nhớ đệm riêng, chuyển giữa mặc định, Balance và Điều chỉnh không còn dựng lại mọi thứ.
+- Danh sách bạn bè đã sửa: cuộn không còn tự nhảy lên, và bạn bè đổi ảnh hồ sơ không còn hiện hai lần.
+- Chọn quân bằng chạm đúp an toàn hơn khi dân số cao, và mọi màn hình giờ theo hướng của trình khởi chạy.
+
 ## 1.0.6
 
 - «Xem AI đấu AI» đã hoàn thiện. Cách hoạt động: bật «Xem AI đấu AI» trong bảng Hệ thống trước trận Skirmish, chọn AI cho ô 1 như các ô khác, rồi bắt đầu trận. Sương mù tự mở và bạn chỉ việc xem; camera, bản đồ và Stats vẫn dùng được. Thưởng Insane và Very Hard tắt để trận đấu công bằng.

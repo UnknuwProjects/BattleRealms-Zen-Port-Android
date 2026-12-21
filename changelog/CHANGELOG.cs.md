@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Nový editor Úprav v Nástrojích: dosah, poškození, HP, rychlost a cena 140 jednotek a budov až 10x, s původními a výslednými hodnotami, hledáním, filtry klanů a pojmenovanými profily. Jen jeden hráč.
+- Multiplayer vždy používá výchozí statistiky. Vstup do multiplayeru s aktivní Úpravou restartuje jednou s jasným vysvětlením; váš profil je znovu aktivní po zavření a opětovném otevření aplikace.
+- Rychlejší načítání: každá varianta statistik má vlastní cache, přepínání mezi výchozími, Balance a Úpravou už nic nepřestavuje.
+- Seznam přátel opraven: posouvání už neskáče nahoru a přítel, který si změnil profilovou fotku, se už nezobrazuje dvakrát.
+- Výběr jednotky dvojitým klepnutím je při vysoké populaci bezpečnější a všechny obrazovky nyní následují orientaci launcheru.
+
 ## 1.0.6
 
 - „Sledovat AI proti AI“ je hotové. Jak to funguje: zapněte „Sledovat AI proti AI“ v panelu Systém před potyčkou, vyberte AI pro slot 1 stejně jako pro ostatní sloty a spusťte zápas. Mlha se otevře automaticky a vy jen sledujete; kamera, mapa i Stats dál fungují. Bonusy Insane a Very Hard zůstávají vypnuté, aby byl zápas férový.

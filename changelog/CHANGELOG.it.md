@@ -2,6 +2,14 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.7
+
+- Nuovo editor di Regolazione in Strumenti: portata, danni, HP, velocità e costo di 140 unità ed edifici, fino a 10x, con valori originali e risultanti, ricerca, filtri clan e profili con nome. Solo giocatore singolo.
+- Il multigiocatore usa sempre le statistiche predefinite. Entrare in multigiocatore con la Regolazione attiva riavvia una volta con una spiegazione chiara; il profilo torna attivo dopo aver chiuso e riaperto l'app.
+- Caricamento più veloce: ogni variante di statistiche ha la sua cache, passare tra predefinite, Balance e Regolazione non ricostruisce più tutto.
+- Lista amici corretta: lo scorrimento non salta più in alto e un amico che ha cambiato foto profilo non appare più due volte.
+- La selezione unità con doppio tocco è più sicura con popolazione alta e tutte le schermate seguono ora l'orientamento del launcher.
+
 ## 1.0.6
 
 - «Guarda IA contro IA» è completo. Come funziona: attiva «Guarda IA contro IA» nel pannello Sistema prima della schermaglia, scegli un'IA per lo slot 1 come per gli altri, poi inizia la partita. La nebbia si apre automaticamente e guardi soltanto; telecamera, mappa e Stats continuano a funzionare. I bonus Insane e Very Hard restano disattivati, per una partita equa.
