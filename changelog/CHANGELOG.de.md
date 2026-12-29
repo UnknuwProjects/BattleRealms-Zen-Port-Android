@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Neuer Zufalls-Spawn im System-Panel: Startpunkte werden versteckt und die Positionen beim Spielstart gemischt. Verbündete bleiben nahe beieinander, im Mehrspieler steuert der Rauminhaber und Gäste folgen automatisch.
+- Startpositionen im Mehrspieler bleiben jetzt für alle synchron, auch für Spieler, die einem Raum manuell beitreten. Spawnpunkte, Spielerfarben und Teams stimmen auf allen Geräten überein, mit Sync-Anzeige in der Lobby.
+- Raumsuche repariert: Räume auf Server SEA werden wieder zuverlässig gefunden, und Freundschaftsanfragen zeigen eine rote Markierung an der Chat-Blase, bis du annimmst oder ablehnst.
+- Bug melden kann das Log jetzt mit einer kurzen Notiz direkt an den Entwickler senden. Automatisches Senden nach einem Absturz ist optional und standardmäßig aus; das Teilen der Logdatei speichert weiterhin eine Zip mit aktuellem und vorherigem Log in Download.
+
 ## 1.0.7
 
 - Neuer Anpassungs-Editor in Tools: Reichweite, Schaden, HP, Tempo und Kosten für 140 Einheiten und Gebäude bis 10x einstellen, mit Original- und Ergebniswerten, Suche, Clan-Filtern und benannten Profilen. Nur Einzelspieler.

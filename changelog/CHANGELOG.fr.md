@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Nouveau Spawn aléatoire dans le panneau Système : les points de départ sont masqués et les positions mélangées au début du match. Les alliés restent proches, et en multijoueur le propriétaire du salon contrôle pendant que les invités suivent automatiquement.
+- Les positions de départ en multijoueur restent maintenant synchronisées pour tous, y compris les joueurs qui rejoignent un salon manuellement. Points de spawn, couleurs des joueurs et équipes correspondent sur tous les appareils, avec un indicateur de synchro dans le lobby.
+- Recherche de salon réparée : les salons sur Server SEA sont de nouveau trouvés de façon fiable, et les demandes d'ami affichent un badge rouge sur la bulle de chat jusqu'à acceptation ou refus.
+- Signaler un bug peut maintenant envoyer ton log directement au développeur avec une courte note. L'envoi automatique après un crash est optionnel et désactivé par défaut, et le partage du fichier log enregistre toujours un zip avec le log actuel et le précédent dans Download.
+
 ## 1.0.7
 
 - Nouvel éditeur d'Ajustement dans Outils : portée, dégâts, PV, vitesse et coût de 140 unités et bâtiments, jusqu'à 10x, avec valeurs d'origine et résultat, recherche, filtres de clan et profils nommés. Solo uniquement.

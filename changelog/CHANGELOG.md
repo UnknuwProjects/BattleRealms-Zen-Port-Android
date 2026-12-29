@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- New Random Spawn in the System panel: starting dots are hidden and positions are shuffled when the match begins. Allies stay near each other, and in multiplayer the room owner controls it while guests follow automatically.
+- Multiplayer starting positions now stay in sync for everyone, including players who join a room manually. Spawn points, player colours, and teams match on every device, with a sync indicator in the lobby.
+- Room discovery fixed: rooms on Server SEA are found reliably again, and friend requests now show a red badge on the chat bubble until you accept or decline.
+- Report Bug can now send your log straight to the developer with a short note. Automatic sending after a crash is optional and off by default, and sharing the log file still saves one zip with the current and previous log in Download.
+
 ## 1.0.7
 
 - New Adjustment editor in Tools: tune range, damage, HP, speed, and cost for 140 units and buildings, up to 10x, with the original and resulting values shown, search, clan filters, and named profiles. Single player only.

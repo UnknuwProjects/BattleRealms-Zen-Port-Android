@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Novo Spawn aleatório no painel Sistema: os pontos iniciais ficam ocultos e as posições são embaralhadas no início da partida. Aliados ficam perto um do outro e, no multiplayer, o dono da sala controla enquanto os convidados seguem automaticamente.
+- As posições iniciais no multiplayer agora ficam sincronizadas para todos, incluindo jogadores que entram numa sala manualmente. Pontos de spawn, cores dos jogadores e equipas coincidem em todos os dispositivos, com indicador de sincronização no lobby.
+- Busca de salas reparada: salas no Server SEA voltam a ser encontradas de forma fiável, e pedidos de amizade mostram um distintivo vermelho na bolha de chat até aceitares ou recusares.
+- Reportar bug agora pode enviar o teu log diretamente ao programador com uma nota curta. O envio automático após um crash é opcional e desligado por omissão, e partilhar o ficheiro de log continua a guardar um zip com o log atual e o anterior em Download.
+
 ## 1.0.7
 
 - Novo editor de Ajuste em Ferramentas: alcance, dano, HP, velocidade e custo de 140 unidades e edifícios, até 10x, com valores originais e resultantes, busca, filtros de clã e perfis com nome. Apenas um jogador.

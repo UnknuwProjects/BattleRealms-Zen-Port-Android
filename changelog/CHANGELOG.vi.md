@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Spawn ngẫu nhiên mới trong bảng Hệ thống: điểm bắt đầu bị ẩn và vị trí được xáo trộn khi trận đấu bắt đầu. Đồng minh ở gần nhau, và trong multiplayer chủ phòng điều khiển còn khách tự động theo.
+- Vị trí bắt đầu trong multiplayer giờ đồng bộ cho mọi người, kể cả người chơi vào phòng thủ công. Điểm spawn, màu người chơi và đội khớp trên mọi thiết bị, kèm chỉ báo đồng bộ trong sảnh.
+- Tìm phòng đã sửa: phòng trên Server SEA lại được tìm thấy đáng tin cậy, và lời mời kết bạn hiển thị huy hiệu đỏ trên bong bóng chat cho đến khi bạn chấp nhận hoặc từ chối.
+- Báo lỗi giờ có thể gửi log thẳng cho nhà phát triển kèm ghi chú ngắn. Gửi tự động sau khi crash là tùy chọn và mặc định tắt, còn chia sẻ file log vẫn lưu một zip chứa log hiện tại và log trước trong Download.
+
 ## 1.0.7
 
 - Trình chỉnh Điều chỉnh mới trong Công cụ: tầm, sát thương, HP, tốc độ và chi phí của 140 quân và nhà, tới 10x, kèm giá trị gốc và kết quả, tìm kiếm, lọc clan và hồ sơ có tên. Chỉ chơi đơn.

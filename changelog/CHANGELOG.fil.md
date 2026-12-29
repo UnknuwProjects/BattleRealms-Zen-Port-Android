@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Bagong Random Spawn sa System panel: nakatago ang mga starting dot at hinahalo ang mga posisyon pag nagsimula ang match. Magkakalapit ang mga kakampi, at sa multiplayer ang may-ari ng room ang kumokontrol habang awtomatikong sumusunod ang mga bisita.
+- Naka-sync na ngayon ang mga starting position sa multiplayer para sa lahat, pati mga manlalarong manual na sumali sa room. Tugma ang spawn points, kulay ng manlalaro, at team sa lahat ng device, may sync indicator sa lobby.
+- Naayos ang paghahanap ng room: maaasahan nang mahanap ulit ang mga room sa Server SEA, at may pulang badge ang friend request sa chat bubble hanggang tanggapin o tanggihan mo.
+- Maaari nang ipadala ng Report Bug ang log mo diretso sa developer na may maikling note. Opsiyonal ang awtomatikong pagpapadala pagkatapos ng crash at naka-off bilang default, at ang pag-share ng log file ay nagse-save pa rin ng isang zip na may kasalukuyan at nakaraang log sa Download.
+
 ## 1.0.7
 
 - Bagong Adjustment editor sa Tools: range, damage, HP, bilis, at gastos ng 140 unit at gusali, hanggang 10x, kasama ang orihinal at resultang halaga, search, clan filter, at named profile. Single player lang.

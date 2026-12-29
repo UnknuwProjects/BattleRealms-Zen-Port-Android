@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Spawn Acak baru di Panel Sistem: titik mulai disembunyikan dan posisi diacak saat pertandingan dimulai. Sekutu tetap berdekatan, dan di multiplayer pemilik room yang mengatur sementara tamu mengikuti otomatis.
+- Posisi mulai multiplayer sekarang sinkron untuk semua pemain, termasuk yang gabung room manual. Titik spawn, warna pemain, dan tim sama di semua perangkat, lengkap dengan penanda sinkron di lobi.
+- Pencarian room diperbaiki: room di Server SEA ditemukan lagi dengan andal, dan permintaan teman sekarang menampilkan badge merah di bubble chat sampai diterima atau ditolak.
+- Lapor Bug sekarang bisa mengirim log langsung ke developer dengan keterangan singkat. Kirim otomatis sesudah crash bersifat pilihan dan bawaan mati, dan bagikan file log tetap menyimpan satu zip berisi log baru dan sebelumnya di Download.
+
 ## 1.0.7
 
 - Editor Penyesuaian baru di Tools: atur jangkauan, damage, HP, kecepatan, dan biaya 140 unit dan bangunan sampai 10x, lengkap dengan nilai asli dan hasil, pencarian, filter klan, dan profil bernama. Hanya single player.

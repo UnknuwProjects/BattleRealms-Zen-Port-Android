@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Nuevo Spawn aleatorio en el panel Sistema: los puntos de inicio se ocultan y las posiciones se mezclan al empezar la partida. Los aliados se mantienen cerca, y en multijugador controla el dueño de la sala mientras los invitados siguen automáticamente.
+- Las posiciones iniciales en multijugador ahora se mantienen sincronizadas para todos, incluidos los jugadores que se unen a una sala manualmente. Puntos de spawn, colores de jugador y equipos coinciden en todos los dispositivos, con indicador de sincronización en el lobby.
+- Búsqueda de salas reparada: las salas en Server SEA se encuentran de nuevo de forma fiable, y las solicitudes de amistad muestran una insignia roja en la burbuja de chat hasta que aceptes o rechaces.
+- Reportar un error ahora puede enviar tu registro directamente al desarrollador con una nota corta. El envío automático tras un cierre es opcional y está desactivado por defecto, y compartir el archivo de registro sigue guardando un zip con el registro actual y el anterior en Download.
+
 ## 1.0.7
 
 - Nuevo editor de Ajuste en Herramientas: alcance, daño, HP, velocidad y coste de 140 unidades y edificios, hasta 10x, con valores originales y resultantes, búsqueda, filtros de clan y perfiles con nombre. Solo un jugador.

@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Nový Náhodný spawn v panelu Systém: startovní body jsou skryté a pozice se na začátku zápasu promíchají. Spojenci zůstávají blízko u sebe a ve hře více hráčů řídí majitel místnosti, hosté následují automaticky.
+- Startovní pozice ve hře více hráčů jsou nyní synchronizované pro všechny, včetně hráčů, kteří se do místnosti připojí ručně. Spawn body, barvy hráčů a týmy se shodují na všech zařízeních, s indikátorem synchronizace v lobby.
+- Hledání místností opraveno: místnosti na Server SEA se znovu spolehlivě najdou a žádosti o přátelství ukazují červený odznak na bublině chatu, dokud je nepřijmeš nebo neodmítneš.
+- Nahlásit chybu nyní může poslat log přímo vývojáři s krátkou poznámkou. Automatické odeslání po pádu je volitelné a ve výchozím stavu vypnuté a sdílení souboru logu stále ukládá jeden zip s aktuálním a předchozím logem do Download.
+
 ## 1.0.7
 
 - Nový editor Úprav v Nástrojích: dosah, poškození, HP, rychlost a cena 140 jednotek a budov až 10x, s původními a výslednými hodnotami, hledáním, filtry klanů a pojmenovanými profily. Jen jeden hráč.

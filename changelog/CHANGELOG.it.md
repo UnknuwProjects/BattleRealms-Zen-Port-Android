@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Nuovo Spawn casuale nel pannello Sistema: i punti di partenza sono nascosti e le posizioni mescolate all'inizio della partita. Gli alleati restano vicini e in multiplayer controlla il proprietario della stanza mentre gli ospiti seguono automaticamente.
+- Le posizioni di partenza in multiplayer restano ora sincronizzate per tutti, inclusi i giocatori che entrano in una stanza manualmente. Punti di spawn, colori dei giocatori e squadre coincidono su tutti i dispositivi, con indicatore di sincronizzazione nella lobby.
+- Ricerca stanze riparata: le stanze su Server SEA si trovano di nuovo in modo affidabile e le richieste di amicizia mostrano un badge rosso sulla bolla chat finché non accetti o rifiuti.
+- Segnala bug può ora inviare il log direttamente allo sviluppatore con una breve nota. L'invio automatico dopo un crash è facoltativo e disattivato di default, e la condivisione del file di log salva ancora uno zip con log attuale e precedente in Download.
+
 ## 1.0.7
 
 - Nuovo editor di Regolazione in Strumenti: portata, danni, HP, velocità e costo di 140 unità ed edifici, fino a 10x, con valori originali e risultanti, ricerca, filtri clan e profili con nome. Solo giocatore singolo.

@@ -2,6 +2,13 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.8
+
+- Nowy Losowy Spawn w panelu System: punkty startowe są ukryte, a pozycje mieszane na początku meczu. Sojusznicy zostają blisko siebie, a w trybie wieloosobowym steruje właściciel pokoju, goście podążają automatycznie.
+- Pozycje startowe w trybie wieloosobowym są teraz zsynchronizowane dla wszystkich, także graczy dołączających do pokoju ręcznie. Punkty spawnu, kolory graczy i drużyny zgadzają się na wszystkich urządzeniach, z wskaźnikiem synchronizacji w lobby.
+- Wyszukiwanie pokoi naprawione: pokoje na Server SEA znów są niezawodnie znajdowane, a zaproszenia do znajomych pokazują czerwony znacznik na dymku czatu, dopóki nie zaakceptujesz lub nie odrzucisz.
+- Zgłoś błąd może teraz wysłać log prosto do dewelopera z krótką notatką. Automatyczne wysyłanie po awarii jest opcjonalne i domyślnie wyłączone, a udostępnianie pliku loga nadal zapisuje jeden zip z bieżącym i poprzednim logiem w Download.
+
 ## 1.0.7
 
 - Nowy edytor Dostosowania w Narzędziach: zasięg, obrażenia, HP, prędkość i koszt 140 jednostek i budynków do 10x, z wartościami oryginalnymi i wynikowymi, wyszukiwaniem, filtrami klanów i nazwanymi profilami. Tylko gra jednoosobowa.
