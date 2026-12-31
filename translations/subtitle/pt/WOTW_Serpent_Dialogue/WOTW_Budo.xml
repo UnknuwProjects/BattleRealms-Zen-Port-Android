@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Quem deixou vocês, cães preguiçosos, entrarem nas minhas minas?</string>
+    <string name="e0001" id="1015" flag="0">De volta ao trabalho!</string>
+    <string name="e0002" id="1020" flag="0">Ah, então os cães finalmente estão com fome o bastante para acordar?</string>
+    <string name="e0003" id="1030" flag="0">Você, com a picareta, siga pelo túnel à sua direita.</string>
+    <string name="e0004" id="1040" flag="0">Há uma pilha de xisto lá embaixo, só esperando para ser quebrada.</string>
+    <string name="e0005" id="1050" flag="0">Termine essa tarefa, volte para mim, e eu darei a vocês dois arroz para dividirem.</string>
+    <string name="e0006" id="1060" flag="0">Ganancioso, ganancioso…mandarei buscar em breve.</string>
+    <string name="e0007" id="1070" flag="0">Eh? Quem está aí?</string>
+    <string name="e0008" id="1080" flag="0">Claro! Os escravos de Yvaine vivem apenas para obedecer aos comandos dela.</string>
+    <string name="e0009" id="1090" flag="0">Você não terá nada. Os desejos de Yvaine são lei em terra Lotus.</string>
+    <string name="e0010" id="1100" flag="0">Nem sua choradeira interminável!</string>
+    <string name="e0011" id="1110" flag="0">Uma pilha de xisto a sudoeste foi bloqueada por um desmoronamento.</string>
+    <string name="e0012" id="1120" flag="0">Leve seu amigo com o martelo -- ele conseguirá romper aquele desabamento.</string>
+    <string name="e0013" id="1125" flag="0">Então quebre a pilha de xisto e volte depressa.</string>
+    <string name="e0014" id="1130" flag="0">Se você produzir mais xisto, talvez eu consiga convencer os Lotus a lhe darem mais arroz.</string>
+    <string name="e0015" id="1140" flag="0">Agora volte ao trabalho -- a menos que esteja com fome do meu chicote!</string>
+    <string name="e0016" id="1150" flag="0">Impressionante...esperava que isso demorasse mais.</string>
+    <string name="e0017" id="1160" flag="0">Parece que você não está tão fraco de fome, afinal.</string>
+    <string name="e0018" id="1170" flag="0">Onde está seguro. Eu cumpro meus acordos, escravo.</string>
+    <string name="e0019" id="1180" flag="0">Outro mensageiro? O que você quer?</string>
+    <string name="e0020" id="1190" flag="0">Minhas desculpas! Como esses escravos ousam oferecer comida tão horrível à nossa Senhora!</string>
+    <string name="e0021" id="1200" flag="0">Por favor, aceite o resto do meu arroz e minhas humildes desculpas.</string>
+    <string name="e0022" id="1210" flag="0">Temo que esses selvagens imundos comam qualquer coisa.</string>
+    <string name="e0023" id="1220" flag="0">Que erro infeliz você cometeu, dando aquele arroz podre a Yvaine.</string>
+    <string name="e0024" id="1230" flag="0">Você terá que trabalhar o dobro para ganhar seu jantar agora.</string>
+    <string name="e0025" id="1240" flag="0">Desobediência, de um filhote Wolf sujo? Meu chicote pode lhe ensinar boas maneiras!</string>
+    <string name="e0026" id="1250" flag="0">Desobediência E ameaças? Intolerável!</string>
+    <string name="e0027" id="1260" flag="0">Seu amigo receberá trinta chicotadas pela sua língua solta!</string>
+    <string name="e0028" id="1270" flag="0">A menos que, talvez, você esteja disposto a compensar isso comigo?</string>
+    <string name="e0029" id="1280" flag="0">Yvaine me proibiu de enviar trabalhadores aos túneis profundos.</string>
+    <string name="e0030" id="1290" flag="0">Ela está escondendo algo lá embaixo, e eu não gosto de segredos nem de surpresas.</string>
+    <string name="e0031" id="1300" flag="0">Esgueire-se lá para baixo, dê uma olhada para mim, e talvez eu me esqueça de puni-lo.</string>
+    <string name="e0032" id="1310" flag="0">Agora ande antes que eu mude de ideia!</string>
+    <string name="e0033" id="1320" flag="0">Afastem-se, cães!</string>
+    <string name="e0034" id="3000" flag="0">Ora, ora… meus pequenos espiões se tornaram rebeldes. Que gracinha.</string>
+    <string name="e0035" id="3010" flag="0">Se esses fracotes Lotus conseguissem controlar os próprios escravos, eu não estaria aqui.</string>
+    <string name="e0036" id="3020" flag="0">De joelhos! Ninguém desafia Budo!</string>
+    <string name="e0037" id="3030" flag="0">É meu trabalho manter você sob controle. Seu assunto é comigo…</string>
+    <string name="e0038" id="3040" flag="0">…e o Exército Serpent!</string>
+    <string name="e0039" id="3050" flag="0">O Príncipe Taro enviou um esquadrão de seus Executores de elite para ajudar a manter a paz.</string>
+    <string name="e0040" id="3060" flag="0">Vamos ver se uma matilha de escravos famintos consegue lidar com guerreiros de verdade!</string>
+    <string name="e0041" id="3070" flag="0">Subestimei você, escravo. Você não é tão burro quanto parece.</string>
+    <string name="e0042" id="3080" flag="0">Não esperava que você derrotasse os capangas favoritos do Príncipe Taro.</string>
+    <string name="e0043" id="3090" flag="0">Ele não vai ficar feliz com isso.</string>
+    <string name="e0044" id="3100" flag="0">Já que você não tem medo de matar Serpent, vamos ver se gosta de matar seu próprio povo!</string>
+    <string name="e0045" id="3110" flag="0">Incrível o que alguns grãos de arroz podem comprar, não é?</string>
+    <string name="e0046" id="11010" flag="0">Você tem certeza de que eles chegaram até aqui?</string>
+    <string name="e0047" id="11020" flag="0">Pensei que nosso exército deteria os Lobos lá embaixo.</string>
+    <string name="e0048" id="11030" flag="0">Esta rebelião ameaça tudo o que o Clã Serpent se tornou.</string>
+    <string name="e0049" id="11040" flag="0">Se Taro não matar Grayback, eu mesmo matarei!</string>
+    <string name="e0050" id="11050" flag="0">Oja pode me dar de comer aos cães dele, desde que Grayback morra sob meu chicote.</string>
+    <string name="e0051" id="11060" flag="0">Guarde isso para Grayback, minha encantadora assassina.</string>
+    <string name="e0052" id="11070" flag="0">Agora é hora de capturarmos um Wolf.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Envie os golems, Soban!</string>
+    <string name="e0001" id="220" flag="0">Detone-os, ou eu vou...</string>
+    <string name="e0002" id="230" flag="0">Eu sou o segundo de Zymeth, e você fará o que eu digo!</string>
+    <string name="e0003" id="240" flag="0">Acalme-se.  Estou sozinho.</string>
+    <string name="e0004" id="250" flag="0">Não vou, mas temo não poder falar pelos meus amigos.</string>
+    <string name="e0005" id="260" flag="0">Outro tempo, outro lugar!</string>
+    <string name="e0006" id="270" flag="0">Varram esta ralé e encontrem o Orbe!</string>
+    <string name="e0007" id="280" flag="0">Outro tempo, outro lugar!</string>
+    <string name="e0008" id="290" flag="0">Por favor... por favor, pare!</string>
+    <string name="e0009" id="300" flag="0">Isso é loucura - o clã Lotus não vale nada.</string>
+    <string name="e0010" id="310" flag="0">Está claro que seu destino é governar.</string>
+    <string name="e0011" id="320" flag="0">Deixe-me servir ao clã Serpent!</string>
+</resources>

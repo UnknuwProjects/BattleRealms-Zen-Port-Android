@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Corram!  Os homens de Shinja estão vindo!</string>
+    <string name="e0001" id="220" flag="0">Faça o que quiser.</string>
+    <string name="e0002" id="230" flag="0">Ele vai tomar a fortaleza ancestral da falsa Serpent.</string>
+    <string name="e0003" id="240" flag="0">O clã Wolf marcha para se juntar a ele.</string>
+    <string name="e0004" id="250" flag="0">Eu morreria cem mortes por Otomo!</string>
+    <string name="e0005" id="260" flag="0">Por favor, ajude-nos!</string>
+    <string name="e0006" id="270" flag="0">O Lorde Shinja levou todos os nossos cavalos!</string>
+    <string name="e0007" id="280" flag="0">Sem eles, morreremos de fome quando o inverno chegar!</string>
+    <string name="e0008" id="290" flag="0">O mercado fica mais ao norte.</string>
+    <string name="e0009" id="300" flag="0">Claro.  Garrin sempre favoreceu aqueles estrangeiros em vez do seu próprio povo.</string>
+    <string name="e0010" id="310" flag="0">Ele mudou.</string>
+    <string name="e0011" id="320" flag="0">Ele fica trancado naquela casa dele e manda Vetkin fazer o trabalho sujo.</string>
+    <string name="e0012" id="330" flag="0">Olhe!  Eles estão atacando os Lotus!</string>
+    <string name="e0013" id="340" flag="0">Olhe ali!  Vetkin cavalga pelo clã Wolf!</string>
+    <string name="e0014" id="350" flag="0">Olhe!  É Kenji!</string>
+    <string name="e0015" id="360" flag="0">Estamos às suas ordens, Senhor!</string>
+    <string name="e0016" id="370" flag="0">Corram!  É o Açougueiro!</string>
+    <string name="e0017" id="380" flag="0">Corram - O Açougueiro está atacando!</string>
+    <string name="e0018" id="390" flag="0">Espere... não ataquem!</string>
+    <string name="e0019" id="400" flag="0">Faremos o que você mandar se nos proteger!</string>
+</resources>

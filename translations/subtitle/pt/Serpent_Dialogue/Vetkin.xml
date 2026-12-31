@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">O que você fez com a cidade do Senhor Garrin?</string>
+    <string name="e0001" id="220" flag="0">Você está em apuros maiores do que pode lidar, estranho.</string>
+    <string name="e0002" id="230" flag="0">Verei você morto por isso.</string>
+    <string name="e0003" id="240" flag="0">Dia de alegria!  A Serpent retornou!</string>
+    <string name="e0004" id="250" flag="0">Eu sou Vetkin, chanceler de Garrin.</string>
+    <string name="e0005" id="260" flag="0">O Mestre Garrin cavalga da colina enquanto falamos, e estará sobre nós em breve.</string>
+    <string name="e0006" id="270" flag="0">Proteja-me, e emprestarei minha espada à sua causa.</string>
+    <string name="e0007" id="280" flag="0">Quem é o mestre agora, velho tolo?</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Estou com tanta fome…</string>
+    <string name="e0001" id="1020" flag="0">Desde que Budo começou a nos dar ordens, mal comi alguma coisa!</string>
+    <string name="e0002" id="1030" flag="0">Você acha que a Senhora Yvaine está começando a confiar em nós, Grayback?</string>
+    <string name="e0003" id="1040" flag="0">Ha! Lutar é a coisa mais fácil do mundo!</string>
+    <string name="e0004" id="1050" flag="0">É fingir ser fraco que está me deixando louco!</string>
+    <string name="e0005" id="1060" flag="0">É, mas e o nosso jantar?</string>
+    <string name="e0006" id="1070" flag="0">Estou faminto!</string>
+    <string name="e0007" id="1080" flag="0">E o meu jantar?</string>
+    <string name="e0008" id="1090" flag="0">Não consigo! Estou com tanta fome que vou cair!</string>
+    <string name="e0009" id="1100" flag="0">Olhe isto, Grayback! É incrível!</string>
+    <string name="e0010" id="1110" flag="0">O que foi?</string>
+    <string name="e0011" id="1115" flag="0">É a Senhora Yvaine!</string>
+    <string name="e0012" id="1120" flag="0">Não nos machuque! Budo nos disse que havia xisto aqui embaixo!</string>
+    <string name="e0013" id="1125" flag="0">Não tocamos nas suas coisas mágicas... prometo!</string>
+    <string name="e0014" id="2000" flag="0">Este não é um castigo comum, Grayback!</string>
+    <string name="e0015" id="2010" flag="0">Tenho um mau pressentimento sobre isso…</string>
+    <string name="e0016" id="2030" flag="0">Grayback, é uma armadilha!</string>
+    <string name="e0017" id="2040" flag="0">Logo atrás de você, chefe!</string>
+    <string name="e0018" id="4000" flag="0">Grayback veio por nós! Viva!</string>
+    <string name="e0019" id="4005" flag="0">Ouvimos luta, mas não conseguimos abrir o portão!</string>
+    <string name="e0020" id="4010" flag="0">Os Lotus têm um monte destes depósitos de arroz escondidos aqui embaixo.</string>
+    <string name="e0021" id="4020" flag="0">Liberte-nos, e nós arrebentaremos elas para você!</string>
+</resources>

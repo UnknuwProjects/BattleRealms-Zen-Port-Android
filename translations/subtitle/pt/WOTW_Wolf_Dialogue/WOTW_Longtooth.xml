@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="2000" flag="0">Alguém pode me ouvir? Socorro!</string>
+    <string name="e0001" id="2010" flag="0">Yvaine me manteve trancado nesta cela fedida por dias.</string>
+    <string name="e0002" id="2020" flag="0">Mais alguns segundos e eu teria sido despedaçado!</string>
+    <string name="e0003" id="2030" flag="0">Pode contar comigo sempre, meu Senhor!</string>
+    <string name="e0004" id="2040" flag="0">Nós a derrotamos, Senhor!</string>
+    <string name="e0005" id="3000" flag="0">Quase alcançamos os túneis principais, Grayback.</string>
+    <string name="e0006" id="3010" flag="0">Cuidado -- já vi esse gás antes.</string>
+    <string name="e0007" id="3020" flag="0">Ele vaza das pedras, e pode matar um homem em segundos.</string>
+    <string name="e0008" id="3030" flag="0">E o pior, é explosivo.</string>
+    <string name="e0009" id="3040" flag="0">Por aqui, Grayback!</string>
+    <string name="e0010" id="3050" flag="0">O que há atrás desta barreira?</string>
+    <string name="e0011" id="3070" flag="0">Não podemos desistir… deve haver um caminho ao redor desta barreira.</string>
+    <string name="e0012" id="3080" flag="0">Luz do dia! Faz tanto tempo…</string>
+    <string name="e0013" id="3090" flag="0">Mas isso é suicídio!</string>
+    <string name="e0014" id="3100" flag="0">Você nunca vencerá Yvaine sozinho!</string>
+    <string name="e0015" id="3110" flag="0">E se voltarmos e encontrarmos você morto…</string>
+    <string name="e0016" id="3120" flag="0">As outras minas estarão livres antes que os Lotus saibam o que os atingiu.</string>
+    <string name="e0017" id="3130" flag="0">Não vou decepcionar você!</string>
+    <string name="e0018" id="3140" flag="0">Lute como o Wolf!</string>
+    <string name="e0019" id="5300" flag="0">Parece que há algum tipo de confusão na cidade…</string>
+    <string name="e0020" id="6000" flag="0">As Bruxas Serpent são famosas praticantes de magia negra.</string>
+    <string name="e0021" id="6010" flag="0">Não me surpreende que estejam fazendo o trabalho sujo de Yvaine.</string>
+    <string name="e0022" id="11000" flag="0">Parece o fim da estrada.</string>
+    <string name="e0023" id="11010" flag="0">Parece que ela colocou muitas daquelas paredes mágicas para nos atrasar.</string>
+    <string name="e0024" id="11020" flag="0">Ela empunha os poderes de um deus… não acho que será tão fácil.</string>
+    <string name="e0025" id="11030" flag="0">Pensei que tinha acabado com cavernas imundas com cheiro de Lotus.</string>
+    <string name="e0026" id="11040" flag="0">Você está louco?</string>
+    <string name="e0027" id="11050" flag="0">Você quer que eu compartilhe um trono com este maníaco?</string>
+    <string name="e0028" id="11060" flag="0">É melhor você voltar vivo, Grayback.</string>
+    <string name="e0029" id="11200" flag="0">Espere… aqueles são soldados Serpent no sopé da montanha?</string>
+    <string name="e0030" id="11300" flag="0">Mais tropas Serpent estão subindo a montanha! Precisamos chegar a Yvaine!</string>
+    <string name="e0031" id="13010" flag="0">Estou lhe dizendo, Grayback está em apuros!</string>
+    <string name="e0032" id="13020" flag="0">Precisamos ir atrás dele!</string>
+    <string name="e0033" id="13030" flag="0">Mas ele não pode fazer isso sozinho! Ele precisa de nós!</string>
+    <string name="e0034" id="13040" flag="0">Não precisam ser as últimas ordens dele!</string>
+    <string name="e0035" id="13050" flag="0">Não vou esperar mais…</string>
+    <string name="e0036" id="13060" flag="0">Grayback! Nããããão…!</string>
+    <string name="e0037" id="13070" flag="0">…Acho que ele não precisava de nós, afinal…</string>
+    <string name="e0038" id="13080" flag="0">O nosso líder também.</string>
+    <string name="e0039" id="13090" flag="0">Eu deveria ter ido atrás dele…</string>
+    <string name="e0040" id="13100" flag="0">Ele está vivo! Grayback está vivo!</string>
+    <string name="e0041" id="13110" flag="0">Eu sabia que você conseguiria, Lorde!</string>
+    <string name="e0042" id="13120" flag="0">Ele não tentará tão cedo! Devemos ter matado metade do exército dele nesta montanha.</string>
+    <string name="e0043" id="13130" flag="0">Salve o Lorde Grayback!</string>
+    <string name="e0044" id="92000" flag="0">O Totem deve ser muito poderoso para criar uma tempestade assim.</string>
+    <string name="e0045" id="92010" flag="0">O que é isso, afinal?</string>
+    <string name="e0046" id="92020" flag="0">Você acha que Gaihla poderia nos ajudar, Wildeye?</string>
+    <string name="e0047" id="92030" flag="0">Se Gaihla não conseguir parar esta tempestade, logo nos juntaremos a ele.</string>
+    <string name="e0048" id="93000" flag="0">Sim, mas podemos confiar no que ele se tornou?</string>
+    <string name="e0049" id="93010" flag="0">O que você acha, Grayback?</string>
+    <string name="e0050" id="93020" flag="0">Gaihla, o tempo está piorando.</string>
+    <string name="e0051" id="93030" flag="0">Você pode nos ajudar a parar o inverno de Yvaine?</string>
+    <string name="e0052" id="93040" flag="0">Por que qualquer um de nós o abandonaria agora, Senhor Grayback?</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="205" flag="0">O que você fez?</string>
+    <string name="e0001" id="210" flag="0">Lorde Kenji!  Olhe!</string>
+    <string name="e0002" id="220" flag="0">Reforços vindos de baixo - estamos presos!</string>
+    <string name="e0003" id="230" flag="0">Saia daí, você!</string>
+    <string name="e0004" id="231" flag="0">Não se mexa!</string>
+    <string name="e0005" id="240" flag="0">Graças aos céus!  Você nos salvou!</string>
+    <string name="e0006" id="250" flag="0">Ajude-nos, por favor!</string>
+    <string name="e0007" id="260" flag="0">Olhe!  O clã Wolf!</string>
+    <string name="e0008" id="270" flag="0">A primeira chave para o portão de xisto...</string>
+    <string name="e0009" id="275" flag="0">São dois.</string>
+    <string name="e0010" id="280" flag="0">Ah!  Agora podemos abrir o portão!</string>
+</resources>

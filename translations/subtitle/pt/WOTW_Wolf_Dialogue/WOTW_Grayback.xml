@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">O que mais você esperaria de um ganancioso capataz Serpent?</string>
+    <string name="e0001" id="1020" flag="0">Mesmo assim, fico feliz que Yvaine e seus capangas Lotus tenham parado de nos vigiar tão de perto.</string>
+    <string name="e0002" id="1030" flag="0">Os Lotus são nossos verdadeiros inimigos.</string>
+    <string name="e0003" id="1040" flag="0">Não, mas ela parou de nos temer.</string>
+    <string name="e0004" id="1050" flag="0">Yvaine parece pensar que perdemos a força para lutar.</string>
+    <string name="e0005" id="1060" flag="0">Seja paciente…o dia da nossa rebelião está chegando.</string>
+    <string name="e0006" id="1070" flag="0">Silêncio -- ouço passos!</string>
+    <string name="e0007" id="1080" flag="0">Não podemos trabalhar sem comida, Budo.</string>
+    <string name="e0008" id="1090" flag="0">Parece simples o bastante.</string>
+    <string name="e0009" id="1100" flag="0">Melhor voltar para Budo e cobrar nosso arroz...</string>
+    <string name="e0010" id="1110" flag="0">O xisto está quebrado. Cadê nosso arroz?</string>
+    <string name="e0011" id="1120" flag="0">Mas leis sozinhas não nos impedirão de morrer de fome.</string>
+    <string name="e0012" id="1130" flag="0">As tarefas de Budo só ficam mais difíceis…vamos voltar.</string>
+    <string name="e0013" id="1140" flag="0">A fome de um Wolf lhe dá força, não fraqueza. Onde está o nosso arroz?</string>
+    <string name="e0014" id="1150" flag="0">Yvaine não ficará muito feliz se você espancar os escravos famintos dela até a morte.</string>
+    <string name="e0015" id="1160" flag="0">Budo nos ordenou vasculhar estes túneis em busca de novo xisto para minerar…</string>
+    <string name="e0016" id="1170" flag="0">Pensei que o Crânio do Lobo Branco tinha sido perdido para sempre!</string>
+    <string name="e0017" id="1180" flag="0">É o último resquício de um espírito esquecido, e o maior tesouro do nosso clã.</string>
+    <string name="e0018" id="1190" flag="0">O Totem da Caveira tem poderes incríveis, especialmente sobre o clima e a natureza.</string>
+    <string name="e0019" id="1200" flag="0">Há muito tempo, nossa Ordem das Druidesas usou sua magia para trazer nossos ancestrais a estas terras.</string>
+    <string name="e0020" id="1210" flag="0">O que Yvaine pode estar planejando usar isto para fazer…?</string>
+    <string name="e0021" id="1220" flag="0">Estou só seguindo as ordens de Budo…há algo errado?</string>
+    <string name="e0022" id="1230" flag="0">Não devo morrer...meu clã ainda precisa de mim…!</string>
+    <string name="e0023" id="1300" flag="0">Se não consigo proteger meus irmãos de clã, a rebelião está condenada…</string>
+    <string name="e0024" id="2000" flag="0">Ela provavelmente só está esperando uma chance de nos matar em silêncio.</string>
+    <string name="e0025" id="2010" flag="0">Precisamos avisar os outros mineiros que fomos capturados.</string>
+    <string name="e0026" id="2020" flag="0">Se não lutarmos contra Yvaine agora, talvez não vivamos para ver outra chance!</string>
+    <string name="e0027" id="2030" flag="0">Vamos quebrar esta pilha de xisto para que Yvaine não fique desconfiada.</string>
+    <string name="e0028" id="2040" flag="0">Contrabandearemos um aviso aos nossos aliados depois.</string>
+    <string name="e0029" id="2050" flag="0">Esperava que Yvaine fosse mais sutil do que isso.</string>
+    <string name="e0030" id="2060" flag="0">Obviamente, ela não está mais satisfeita em simplesmente nos fazer trabalhar até a morte.</string>
+    <string name="e0031" id="2070" flag="0">Precisamos libertar nossos companheiros prisioneiros e escapar para os níveis superiores!</string>
+    <string name="e0032" id="2080" flag="0">A hora de tomar nossa liberdade é agora!</string>
+    <string name="e0033" id="2085" flag="0">Parece que alguém está em apuros ao norte -- vamos!</string>
+    <string name="e0034" id="2090" flag="0">Longtooth! Não esperava encontrar você aqui!</string>
+    <string name="e0035" id="2100" flag="0">Você está livre agora -- e preciso da sua ajuda, velho amigo.</string>
+    <string name="e0036" id="2110" flag="0">É hora de mostrar aos Lotus do que somos feitos.</string>
+    <string name="e0037" id="2120" flag="0">Você está pronto para lutar ao meu lado?</string>
+    <string name="e0038" id="2130" flag="0">Eu sou Grayback, líder do clã Wolf. Chame-me de 'escravo' de novo, e você terá a morte como resposta!</string>
+    <string name="e0039" id="2140" flag="0">Ela vai buscar os guerreiros dela.</string>
+    <string name="e0040" id="2150" flag="0">Precisamos reunir nossos camaradas nas minas superiores. Sigam-me!</string>
+    <string name="e0041" id="2160" flag="0">O que você está fazendo aqui embaixo?</string>
+    <string name="e0042" id="2170" flag="0">Pare de balbuciar. Quantos escravos estão presos aqui embaixo?</string>
+    <string name="e0043" id="2180" flag="0">Você é patético demais para matar. Saia daqui.</string>
+    <string name="e0044" id="2190" flag="0">Você ouviu isso? Precisamos resgatar todos os dez escravos antes de escaparmos…</string>
+    <string name="e0045" id="2200" flag="0">Dois guerreiros libertados, faltam oito…</string>
+    <string name="e0046" id="2210" flag="0">É metade deles… precisamos continuar procurando!</string>
+    <string name="e0047" id="2220" flag="0">Só mais três membros do clã Wolf para encontrar, e podemos sair deste buraco…</string>
+    <string name="e0048" id="2230" flag="0">Só resta um prisioneiro -- agora, onde ele está?</string>
+    <string name="e0049" id="2240" flag="0">São os últimos dos nossos irmãos cativos -- vamos para as minas superiores.</string>
+    <string name="e0050" id="2250" flag="0">Fiquem alertas. Yvaine não nos deixará escapar destas profundezas sem lutar!</string>
+    <string name="e0051" id="2260" flag="0">Longtooth caiu! Nossa causa parece sem esperança agora...</string>
+    <string name="e0052" id="3000" flag="0">Para derrubar os Lotus, precisaremos da força de cada último membro do Clã Wolf.</string>
+    <string name="e0053" id="3010" flag="0">Precisamos quebrar as correntes deles antes que as tropas de Yvaine cheguem!</string>
+    <string name="e0054" id="3015" flag="0">Sim, precisaremos de um Lançador de Piche para queimá-lo de uma distância segura.</string>
+    <string name="e0055" id="3020" flag="0">Estou surpreso que não haja Arremessadores de Piche presos por perto...</string>
+    <string name="e0056" id="3030" flag="0">Acerte aquela alavanca, e descobriremos.</string>
+    <string name="e0057" id="3035" flag="0">Está trancado…talvez um Marretador consiga arrombar a porta.</string>
+    <string name="e0058" id="3038" flag="0">Nossos Lançadores de Piche devem conseguir queimar esse gás de longe.</string>
+    <string name="e0059" id="3040" flag="0">Saiam da frente. Nosso assunto é com os Lotus.</string>
+    <string name="e0060" id="3050" flag="0">Muitos do Clã Wolf ainda estão acorrentados.</string>
+    <string name="e0061" id="3060" flag="0">Enquanto eles permanecerem aqui, eu também devo permanecer.</string>
+    <string name="e0062" id="3070" flag="0">Mas há outras minas, e outros escravos. Vamos precisar da ajuda deles também.</string>
+    <string name="e0063" id="3080" flag="0">Você precisa alcançar as outras minas e reuni-las para a guerra, Longtooth.</string>
+    <string name="e0064" id="3090" flag="0">Ficarei para trás e libertarei os outros.</string>
+    <string name="e0065" id="3100" flag="0">É por isso que você deve espalhar a notícia da nossa rebelião.</string>
+    <string name="e0066" id="3110" flag="0">Precisaremos de toda a força do Clã Wolf para vencer.</string>
+    <string name="e0067" id="3120" flag="0">Então morrerei como um guerreiro.</string>
+    <string name="e0068" id="3130" flag="0">Sei que você não vai.</string>
+    <string name="e0069" id="3140" flag="0">E você está gordo como sempre.</string>
+    <string name="e0070" id="3150" flag="0">Joguem fora suas correntes, irmãos! Seu Clã está em guerra!</string>
+    <string name="e0071" id="3160" flag="0">Budo, seu porco! Você vai pagar por isso!</string>
+    <string name="e0072" id="3165" flag="0">Meus pobres e tolos irmãos…</string>
+    <string name="e0073" id="3167" flag="0">Sinto muito por não ter conseguido salvar você.</string>
+    <string name="e0074" id="3200" flag="0">Outra parede de magia -- mas não há alavanca!</string>
+    <string name="e0075" id="3210" flag="0">Deve estar do outro lado…</string>
+    <string name="e0076" id="3220" flag="0">Talvez um Escavador consiga cavar um túnel sob esta barreira e encontrar os controles.</string>
+    <string name="e0077" id="3300" flag="0">Resgatamos um Escavador! Poderemos escavar sob obstáculos agora…</string>
+    <string name="e0078" id="3400" flag="0">Um Marretador poderia arrombar esta cela num instante…</string>
+    <string name="e0079" id="4000" flag="0">Todos, corram para a saída! Não podemos deixar os Lotus nos prenderem aqui!</string>
+    <string name="e0080" id="4010" flag="0">Honra, de um Lotus? Isso seria a primeira vez.</string>
+    <string name="e0081" id="4020" flag="0">Meu clã me vingará!</string>
+    <string name="e0082" id="4040" flag="0">O quê…? Yvaine!</string>
+    <string name="e0083" id="4050" flag="0">Ela está planejando algo. Preciso encontrar outra saída!</string>
+    <string name="e0084" id="4060" flag="0">Parece que este velho poço de ventilação poderia ser aberto de novo.</string>
+    <string name="e0085" id="4070" flag="0">Se ao menos os Marretadores estivessem ao meu lado!</string>
+    <string name="e0086" id="4080" flag="0">Nunca vi esta parte da mina antes…</string>
+    <string name="e0087" id="4090" flag="0">É uma Mina de Xisto escondida e alguns trabalhadores! Salve, irmãos Wolf!</string>
+    <string name="e0088" id="4100" flag="0">Esta é uma descoberta maravilhosa -- poderei forjar armaduras com estas ferramentas.</string>
+    <string name="e0089" id="4110" flag="0">Excelente! Com uma proteção assim, eu poderia enfrentar todo o exército Lotus!</string>
+    <string name="e0090" id="4120" flag="0">Mas precisaremos encontrar mais comida para forjar mais armaduras.</string>
+    <string name="e0091" id="4130" flag="0">Droga, é mais daquele gás nocivo…precisaremos abrir caminho com fogo.</string>
+    <string name="e0092" id="4140" flag="0">Não vejo alavanca em lugar nenhum…precisaremos de um Escavador para cavar um túnel sob esta barreira.</string>
+    <string name="e0093" id="4170" flag="0">Passamos sete anos nestas minas.</string>
+    <string name="e0094" id="4180" flag="0">Não importa o que aconteça, nunca usaremos correntes de novo!</string>
+    <string name="e0095" id="4190" flag="0">Não devíamos dar Armadura de Xisto aos nossos Escavadores… eles ficarão volumosos demais para escavar!</string>
+    <string name="e0096" id="5000" flag="0">Ainda não, mas temos pouco tempo…</string>
+    <string name="e0097" id="5010" flag="0">Mesmo agora, Yvaine deve estar reunindo suas forças para nos exterminar.</string>
+    <string name="e0098" id="5020" flag="0">Longtooth trará reforços das outras minas de xisto.</string>
+    <string name="e0099" id="5030" flag="0">Precisamos alcançar a torre de sinalização acima de nós.</string>
+    <string name="e0100" id="5035" flag="0">Se nosso Arremessador de Piche subir naquela torre, Longtooth verá as chamas dele e virá direto para nós.</string>
+    <string name="e0101" id="5040" flag="0">Cuidado! Não temos outro jeito de acender os fogos de sinalização.</string>
+    <string name="e0102" id="5050" flag="0">Se você for morto pelos Lotus, Longtooth nunca chegará a nós a tempo!</string>
+    <string name="e0103" id="5055" flag="0">Aquela chama deve ser visível a milhas de distância. Algum sinal dos nossos aliados?</string>
+    <string name="e0104" id="5060" flag="0">Longtooth tem grande coragem...eu sabia que ele não nos decepcionaria.</string>
+    <string name="e0105" id="5070" flag="0">Você consegue ver mais alguma coisa? Precisamos saber o que Yvaine está planejando.</string>
+    <string name="e0106" id="5080" flag="0">É lá que Yvaine estará… e talvez nosso totem sagrado também.</string>
+    <string name="e0107" id="5090" flag="0">Primeiro iremos para sudoeste e libertaremos os escravos da cidade.</string>
+    <string name="e0108" id="5100" flag="0">Os Lotus buscarão vingança por nossas vitórias -- ninguém deve ser deixado para trás.</string>
+    <string name="e0109" id="5200" flag="0">Então invadiremos aquela fortaleza e arrancaremos respostas de Yvaine!</string>
+    <string name="e0110" id="5210" flag="0">Não vi você nas minas, irmão Wolf.</string>
+    <string name="e0111" id="5220" flag="0">Você esteve caçando os Lotus todo esse tempo? Incrível!</string>
+    <string name="e0112" id="5225" flag="0">Você lutará conosco e nos ajudará a restaurar a liberdade do Clã Wolf?</string>
+    <string name="e0113" id="5227" flag="0">Então você é bem-vindo ao meu lado, amigo Wildeye.</string>
+    <string name="e0114" id="5230" flag="0">Juntos, mostraremos a Yvaine a vingança dos Wolf!</string>
+    <string name="e0115" id="5240" flag="0">Consigo ver a alavanca de controle daqui, mas só Longtooth conseguiria acertá-la desta distância!</string>
+    <string name="e0116" id="5250" flag="0">Yvaine selou a passagem da montanha para nos atrasar… precisaremos de armas contundentes para atravessar.</string>
+    <string name="e0117" id="5260" flag="0">Com armas contundentes, poderíamos despedaçar este desabamento e pegar Yvaine de surpresa!</string>
+    <string name="e0118" id="5270" flag="0">Chega. Seu mal termina aqui.</string>
+    <string name="e0119" id="5280" flag="0">Chega de enigmas! O que você está fazendo com o Crânio?</string>
+    <string name="e0120" id="5300" flag="0">Bom arremesso, velho amigo!</string>
+    <string name="e0121" id="5400" flag="0">Nosso Lançador de Piche deveria subir nesta torre e sinalizar para Longtooth…</string>
+    <string name="e0122" id="5500" flag="0">Sem os fogos do Lançador de Piche, não podemos dar o sinal a Longtooth!</string>
+    <string name="e0123" id="6000" flag="0">O que está acontecendo aqui?</string>
+    <string name="e0124" id="6010" flag="0">Leve-nos até lá imediatamente.</string>
+    <string name="e0125" id="6020" flag="0">Derrotaremos estas Bruxas assassinas e resgataremos Gaihla!</string>
+    <string name="e0126" id="6030" flag="0">Você deve ser Utara.</string>
+    <string name="e0127" id="6040" flag="0">Gaihla ainda está viva? Onde você está mantendo ela?</string>
+    <string name="e0128" id="6050" flag="0">Vou perguntar mais uma vez -- onde Gaihla está presa?</string>
+    <string name="e0129" id="6060" flag="0">Se você nos ajudar a encontrá-la, deixarei você ir.</string>
+    <string name="e0130" id="6070" flag="0">Você me enoja. Saia da minha vista.</string>
+    <string name="e0131" id="6080" flag="0">Wildeye, você consegue encontrar este laboratório?</string>
+    <string name="e0132" id="6100" flag="0">O Templo da Floresta foi destruído… falhamos em proteger a Ordem das Druidesas.</string>
+    <string name="e0133" id="8000" flag="0">O quê? Não entendi uma palavra disso!</string>
+    <string name="e0134" id="8010" flag="0">Você acha que ela foi assassinada?</string>
+    <string name="e0135" id="8020" flag="0">Então teremos que continuar procurando.</string>
+    <string name="e0136" id="8030" flag="0">Vou por este caminho…vocês dois continuem explorando na outra direção.</string>
+    <string name="e0137" id="8040" flag="0">Cuidado!</string>
+    <string name="e0138" id="8050" flag="0">Precisa de uma mão, Wildeye?</string>
+    <string name="e0139" id="8060" flag="0">Desculpe fazê-lo esperar.</string>
+    <string name="e0140" id="8070" flag="0">Você não ia fugir daquelas coisas, ia?</string>
+    <string name="e0141" id="8080" flag="0">Vamos para um lugar mais seguro. Temos muito a discutir.</string>
+    <string name="e0142" id="8100" flag="0">Aquele monstro se sacrificou por nós…</string>
+    <string name="e0143" id="8110" flag="0">Levaremos ele à nossa Fortaleza e tentaremos reanimá-lo.</string>
+    <string name="e0144" id="9000" flag="0">A margem do lago é só um pouco mais adiante. Wildeye nos encontrará lá.</string>
+    <string name="e0145" id="9010" flag="0">Eu sei.</string>
+    <string name="e0146" id="9020" flag="0">A nevasca de Yvaine está matando a terra. À medida que a terra morre, Gaihla também morre.</string>
+    <string name="e0147" id="9030" flag="0">Você encontrou algum abrigo por perto?</string>
+    <string name="e0148" id="9040" flag="0">Em outras palavras, é uma armadilha.</string>
+    <string name="e0149" id="9050" flag="0">Não temos muita escolha… vamos investigar.</string>
+    <string name="e0150" id="9055" flag="0">Wildeye, leve Gaihla pelo lado sul do lago, onde é mais seguro.</string>
+    <string name="e0151" id="9060" flag="0">Vou explorar a estrada principal e encontrar você no Mosteiro.</string>
+    <string name="e0152" id="9070" flag="0">Então é você por trás desta emboscada boba.</string>
+    <string name="e0153" id="9080" flag="0">Quem é você? Você não está vestido como um Monge.</string>
+    <string name="e0154" id="9090" flag="0">Tao, você nos ajudará a destruir Yvaine?</string>
+    <string name="e0155" id="9100" flag="0">Abrimos os portões! Reúnam-se a mim, Wolves!</string>
+    <string name="e0156" id="9110" flag="0">Isso deve cuidar de uma das barreiras…</string>
+    <string name="e0157" id="9120" flag="0">A última barreira deve ter caído -- vamos!</string>
+    <string name="e0158" id="10000" flag="0">Taro, esta nevasca é feitiçaria de Yvaine -- nós também estamos aqui para detê-la.</string>
+    <string name="e0159" id="10010" flag="0">Ele é um pirralho pomposo, mas não deveríamos matá-lo -- o pai dele é poderoso demais.</string>
+    <string name="e0160" id="10020" flag="0">Suponho que não há outro jeito de contornar o tolo.</string>
+    <string name="e0161" id="10030" flag="0">Quando tivermos lidado com os Guardiões dele, o Príncipe ouvirá com mais atenção!</string>
+    <string name="e0162" id="10040" flag="0">Você ainda não está morto.</string>
+    <string name="e0163" id="10050" flag="0">Volte para casa, para seu pai. Diga a ele que o clã Wolf não causou esta nevasca.</string>
+    <string name="e0164" id="10060" flag="0">Deixe-me colocar assim: se eu quisesse guerra com o Império Serpent, eu mataria você agora.</string>
+    <string name="e0165" id="10070" flag="0">Tudo o que quero é resolver nosso assunto com Yvaine antes que todos congelemos até a morte.</string>
+    <string name="e0166" id="10080" flag="0">Por que não nos deixa passar e diz ao seu pai que você mesmo deteve a nevasca?</string>
+    <string name="e0167" id="10090" flag="0">Então você pode dizer ao Senhor Oja que matou os maus rebeldes Wolf sozinho.</string>
+    <string name="e0168" id="10100" flag="0">Se seu irmão tiver algum juízo, ele viverá mais que você, pequeno Príncipe.</string>
+    <string name="e0169" id="10200" flag="0">É um covil de cobras a menos para nos incomodar.</string>
+    <string name="e0170" id="10300" flag="0">É melhor encontrarmos a última Academia… Taro descobrirá nosso trabalho em breve.</string>
+    <string name="e0171" id="11000" flag="0">Tenho certeza de que Yvaine sabe que derrotamos Issyl, Koril e Taro.</string>
+    <string name="e0172" id="11010" flag="0">Ela estará reunindo seus poderes para a batalha final.</string>
+    <string name="e0173" id="11020" flag="0">Ou Yvaine ou o Lorde dos Lobos deve morrer hoje.</string>
+    <string name="e0174" id="11030" flag="0">Eles cairão quando as cidades dela forem destruídas. Ela não consegue alimentá-los sozinha.</string>
+    <string name="e0175" id="11040" flag="0">Não se ela pretende manter esta tempestade também.</string>
+    <string name="e0176" id="11050" flag="0">Até deuses podem morrer. Vamos, temos trabalho a fazer.</string>
+    <string name="e0177" id="11060" flag="0">Você é... vou descer lá sozinho.</string>
+    <string name="e0178" id="11065" flag="0">Não sei se conseguimos derrotar Yvaine -- não quando ela está usando aquele totem.</string>
+    <string name="e0179" id="11070" flag="0">Se eu puder vencer esta luta, vencerei.</string>
+    <string name="e0180" id="11080" flag="0">Se meu destino é morrer, vocês dois devem sobreviver para governar os Lobos.</string>
+    <string name="e0181" id="11090" flag="0">Entre seus instintos e a esperteza de Longtooth, tenho certeza de que nosso clã sobreviverá.</string>
+    <string name="e0182" id="11100" flag="0">Vou tentar.</string>
+    <string name="e0183" id="11200" flag="0">Desativamos o primeiro conjunto de barreiras…</string>
+    <string name="e0184" id="11205" flag="0">Precisamos pressionar nosso ataque às cidades acima!</string>
+    <string name="e0185" id="11210" flag="0">Outra das barreiras de Yvaine caiu.</string>
+    <string name="e0186" id="11220" flag="0">Isso deve cuidar de outra barreira.</string>
+    <string name="e0187" id="11300" flag="0">Abrimos um caminho para a fortaleza de Yvaine! Precisamos nos apressar!</string>
+    <string name="e0188" id="12000" flag="0">Muito bem, Yvaine…onde você está se escondendo?</string>
+    <string name="e0189" id="12010" flag="0">A escravidão, a guerra, o inverno… todos os seus males estão prestes a acabar.</string>
+    <string name="e0190" id="12015" flag="0">Segurança não é liberdade.</string>
+    <string name="e0191" id="12020" flag="0">O que aconteceu com você?</string>
+    <string name="e0192" id="12030" flag="0">A Caveira do Lobo Branco destruiu sua mente, Yvaine.</string>
+    <string name="e0193" id="12040" flag="0">Matar você será um ato de misericórdia.</string>
+    <string name="e0194" id="13010" flag="0">O quê, e desobedecer minhas ordens?</string>
+    <string name="e0195" id="13020" flag="0">Você ainda tem muito a aprender, meu amigo!</string>
+    <string name="e0196" id="13030" flag="0">Obrigado por acreditar em mim.</string>
+    <string name="e0197" id="13040" flag="0">Quando Yvaine morreu, ela liberou todo o poder da Caveira do Lobo Branco.</string>
+    <string name="e0198" id="13050" flag="0">Pensei que a explosão destruiria nós dois, mas não senti dor alguma.</string>
+    <string name="e0199" id="13055" flag="0">Yvaine e o totem corrompido não são nada além de cinzas agora.</string>
+    <string name="e0200" id="13060" flag="0">Não era meu destino morrer hoje.</string>
+    <string name="e0201" id="13070" flag="0">Quando ele fizer isso, os Wolves estarão prontos para ele.</string>
+    <string name="e0202" id="20000" flag="0">Mmm…arroz.</string>
+    <string name="e0203" id="91010" flag="0">Há muito tempo, a vida era melhor para o clã Wolf.</string>
+    <string name="e0204" id="91020" flag="0">Nossos ancestrais viviam numa ilha distante, em paz e harmonia.</string>
+    <string name="e0205" id="91030" flag="0">Eles cuidavam da terra, e a terra lhes dava tudo de que precisavam.</string>
+    <string name="e0206" id="91040" flag="0">Tudo era simples e bom…</string>
+    <string name="e0207" id="91050" flag="0">…até que as tempestades vieram e afogaram nosso paraíso.</string>
+    <string name="e0208" id="91060" flag="0">A magia simples dos nossos ancestrais foi impotente para deter a destruição.</string>
+    <string name="e0209" id="91070" flag="0">Eles só sabiam que tinham que fugir… ou perecer.</string>
+    <string name="e0210" id="91080" flag="0">Eles nunca entenderam o desastre que quase os destruiu.</string>
+    <string name="e0211" id="91090" flag="0">Do outro lado do mundo, o fundador do clã Serpent usou seu Orbe para remodelar o mundo.</string>
+    <string name="e0212" id="91100" flag="0">Aquele ato de desespero perturbou o equilíbrio da natureza e condenou nosso lar.</string>
+    <string name="e0213" id="91110" flag="0">Mas como nossos antepassados poderiam imaginar a origem de seus problemas?</string>
+    <string name="e0214" id="91120" flag="0">E como eles poderiam adivinhar aonde suas preces desesperadas os levariam?</string>
+    <string name="e0215" id="91130" flag="0">Usando o totem mais sagrado do nosso clã, a Caveira do Lobo Branco, nossa Ordem das Druidesas nos resgatou da morte.</string>
+    <string name="e0216" id="91140" flag="0">O totem nos trouxe aqui, às terras do Império Serpent.</string>
+    <string name="e0217" id="91150" flag="0">Grato por nossa salvação, reconstruímos nossas cidades e nossas vidas.</string>
+    <string name="e0218" id="91160" flag="0">Nossos novos vizinhos, os astutos Serpent e os Lotus de coração frio, nos receberam como aliados e prometeram segurança.</string>
+    <string name="e0219" id="91170" flag="0">Infelizmente, confiamos neles.</string>
+    <string name="e0220" id="91180" flag="0">Por gerações, nosso clã tentou voltar à vida simples que deixou para trás.</string>
+    <string name="e0221" id="91190" flag="0">Nossos números se recuperaram aos poucos, e nossas aldeias cresceram e prosperaram.</string>
+    <string name="e0222" id="91200" flag="0">Tudo parecia simples e bom de novo…</string>
+    <string name="e0223" id="91210" flag="0">Até um novo desastre cair sobre nosso povo -- um desastre de traição e fogo.</string>
+    <string name="e0224" id="91220" flag="0">O Lorde Zymeth, do clã Lotus, fez um acordo com o traidor imperador Serpent, e nos atacou de surpresa.</string>
+    <string name="e0225" id="91230" flag="0">O Serpent fez vista grossa enquanto os Lotus massacravam nossos fazendeiros e queimavam nossas casas.</string>
+    <string name="e0226" id="91240" flag="0">Como o resto dos meus irmãos, lutei para salvar nosso clã, e não consegui.</string>
+    <string name="e0227" id="91250" flag="0">Os sobreviventes daquela batalha são escravos nas minas de xisto dos Lotus desde então.</string>
+    <string name="e0228" id="91260" flag="0">Por sete anos, trabalhamos e morremos para enriquecer os Lotus.</string>
+    <string name="e0229" id="91270" flag="0">A escravagista Lotus, Senhora Yvaine, governa nosso Clã pelo medo.</string>
+    <string name="e0230" id="91280" flag="0">Ela acredita que perdemos a capacidade de sonhar com a liberdade.</string>
+    <string name="e0231" id="91290" flag="0">Ela está errada.</string>
+    <string name="e0232" id="91300" flag="0">Eu sou Grayback, último herdeiro do trono do clã Wolf.</string>
+    <string name="e0233" id="91310" flag="0">Por sete anos, treinei meus colegas mineradores nas artes da guerra.</string>
+    <string name="e0234" id="91320" flag="0">Martelos, picaretas e pedras são nossas armas…essas, e nossa raiva interminável.</string>
+    <string name="e0235" id="91330" flag="0">Um terceiro desastre está vindo -- um desastre para os assassinos que ousaram nos desafiar.</string>
+    <string name="e0236" id="91340" flag="0">Em breve, o Clã Wolf se erguerá novamente.</string>
+    <string name="e0237" id="92020" flag="0">É o Crânio do Lobo Branco -- uma relíquia do espírito guardião do nosso clã.</string>
+    <string name="e0238" id="92030" flag="0">Até nossa guerra contra os Lotus, era nosso maior tesouro.</string>
+    <string name="e0239" id="92040" flag="0">Só Gaihla e sua Ordem das Druidesas sabiam como aproveitar os poderes dele.</string>
+    <string name="e0240" id="92045" flag="0">Se estivessem vivos, talvez pudessem nos dizer como parar o Totem.</string>
+    <string name="e0241" id="92050" flag="0">Mas eles morreram na batalha final.</string>
+    <string name="e0242" id="92060" flag="0">Como pode ser?</string>
+    <string name="e0243" id="92070" flag="0">Então precisamos encontrá-la.</string>
+    <string name="e0244" id="92080" flag="0">Reúna as tropas -- estamos partindo imediatamente.</string>
+    <string name="e0245" id="92090" flag="0">Outro homem corajoso caiu.</string>
+    <string name="e0246" id="92095" flag="0">Espero que ele encontre liberdade.</string>
+    <string name="e0247" id="92100" flag="0">Você tem razão… é melhor continuarmos nos movendo.</string>
+    <string name="e0248" id="93000" flag="0">Qualquer inimigo dos Lotus é bem-vindo no meu acampamento.</string>
+    <string name="e0249" id="93010" flag="0">O Shale Lord luta conosco.</string>
+    <string name="e0250" id="93020" flag="0">Então arrancarei a Caveira do Lobo Branco dela.</string>
+    <string name="e0251" id="93030" flag="0">Yvaine estará me esperando… não pedirei a nenhum de vocês que me siga para as armadilhas dela.</string>
+    <string name="e0252" id="93040" flag="0">Você não precisa me chamar assim…</string>
+    <string name="e0253" id="93050" flag="0">Obrigado, meus amigos.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Procurando algo?</string>
+    <string name="e0001" id="220" flag="0">Ele não está aqui, e deixamos o serviço dele.</string>
+    <string name="e0002" id="230" flag="0">A fortaleza dele caiu e ele está em fuga.</string>
+    <string name="e0003" id="240" flag="0">Além disso, ele não nos paga há uma semana.</string>
+    <string name="e0004" id="250" flag="0">O quê?</string>
+    <string name="e0005" id="260" flag="0">Aquela cobra!</string>
+    <string name="e0006" id="270" flag="0">Isso é o dobro do que ele nos pagava!</string>
+    <string name="e0007" id="280" flag="0">Lidere o caminho, então.</string>
+</resources>

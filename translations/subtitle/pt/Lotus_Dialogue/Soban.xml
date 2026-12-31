@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Não vou!</string>
+    <string name="e0001" id="210" flag="0">Os golems não são guerreiros, Koril!</string>
+    <string name="e0002" id="220" flag="0">Não, não, mil vezes não!</string>
+    <string name="e0003" id="230" flag="0">Não sacrificarei meus pequenos aos planos loucos de Zymeth!</string>
+    <string name="e0004" id="240" flag="0">Eu preferia me juntar à Serpent!</string>
+    <string name="e0005" id="250" flag="0">É isso!</string>
+    <string name="e0006" id="260" flag="0">Acabei com você e seu clã miserável!</string>
+</resources>

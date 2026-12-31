@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1000" flag="0">Agora nunca vingarei minha família assassinada…</string>
+    <string name="e0001" id="5000" flag="0">Dor, é? Eu poderia lhe ensinar uma ou duas coisas sobre isso…</string>
+    <string name="e0002" id="5004" flag="0">Sim, é bom ver um rosto amigo por aqui.</string>
+    <string name="e0003" id="5005" flag="0">Sou um Wolf, tudo bem, mas nunca estive naquelas minas fedorentas.</string>
+    <string name="e0004" id="5010" flag="0">Meus aliados na floresta me mantiveram bem escondido depois da guerra.</string>
+    <string name="e0005" id="5015" flag="0">Os Lotus destruíram minha família e meu lar, mas não conseguiram pegar Wildeye!</string>
+    <string name="e0006" id="5020" flag="0">Venho perseguindo e matando aqueles demônios desde então.</string>
+    <string name="e0007" id="5030" flag="0">Está brincando? Esperei sete anos para ouvir essas palavras!</string>
+    <string name="e0008" id="5040" flag="0">É você quem morre hoje, bruxa!</string>
+    <string name="e0009" id="5050" flag="0">Há sete anos, você assassinou minha companheira e meus filhotes.</string>
+    <string name="e0010" id="5060" flag="0">Mas você não se lembraria disso, não é?</string>
+    <string name="e0011" id="6000" flag="0">Chegamos tarde demais! Como os Lotus puderam chegar aqui antes de nós?</string>
+    <string name="e0012" id="6002" flag="0">O quê? O Santuário de Gaihla congelou?</string>
+    <string name="e0013" id="6004" flag="0">Mas a magia de Gaihla sempre protegeu suas terras do inverno…</string>
+    <string name="e0014" id="6010" flag="0">Ha! Que senhora!</string>
+    <string name="e0015" id="6020" flag="0">Matar você? Pensamos em entregar você às Dríades.</string>
+    <string name="e0016" id="6025" flag="0">Eles têm certeza de que podem convencê-lo a mudar seus maus caminhos.</string>
+    <string name="e0017" id="6030" flag="0">E eles estão dispostos a passar muito, muito tempo fazendo isso…</string>
+    <string name="e0018" id="6040" flag="0">Abrindo ela?</string>
+    <string name="e0019" id="6050" flag="0">Meus lobos conseguem encontrar qualquer coisa. Vamos!</string>
+    <string name="e0020" id="6060" flag="0">…Fico imaginando o que Utara quis dizer com 'abominações'…?</string>
+    <string name="e0021" id="8000" flag="0">Ele está dizendo a mesma coisa que meus lobos me dizem…que o rastro de Gaihla termina aqui.</string>
+    <string name="e0022" id="8010" flag="0">Não, os lobos sentiriam o cheiro do sangue dela.</string>
+    <string name="e0023" id="8020" flag="0">Alguém está vindo pela floresta!</string>
+    <string name="e0024" id="8030" flag="0">Hã? De onde veio esse membro do clã Wolf?</string>
+    <string name="e0025" id="8040" flag="0">Algo terrível está acontecendo aqui…</string>
+    <string name="e0026" id="8050" flag="0">Melhor eu seguir esses dois e ver se eles me levam até Gaihla.</string>
+    <string name="e0027" id="8060" flag="0">Não posso deixar que me vejam, ou nunca descobrirei para onde estão indo!</string>
+    <string name="e0028" id="8065" flag="0">Droga…nós os perdemos! Agora nunca encontraremos Gaihla!</string>
+    <string name="e0029" id="8070" flag="0">Não há nada aqui. Eles estão loucos?</string>
+    <string name="e0030" id="8080" flag="0">Inacreditável! Os Lotus construíram uma cidade invisível!</string>
+    <string name="e0031" id="8090" flag="0">Aposto meu bigode que Gaihla está lá embaixo em algum lugar.</string>
+    <string name="e0032" id="8100" flag="0">Você tem razão... e se este lugar desaparecer de novo?</string>
+    <string name="e0033" id="8110" flag="0">Aposto que aquela torre mágica é o que torna esta cidade invisível.</string>
+    <string name="e0034" id="8120" flag="0">Se ao menos pudéssemos destruí-lo antes que os Lotus possam usá-lo de novo…</string>
+    <string name="e0035" id="8130" flag="0">Boa ideia! Se rolarmos pedras sobre os prédios deles, eles vão entrar em pânico com certeza!</string>
+    <string name="e0036" id="8140" flag="0">Isso dará tempo suficiente para Grayback ouvir a confusão e nos encontrar.</string>
+    <string name="e0037" id="8150" flag="0">Ele saberá o que fazer.</string>
+    <string name="e0038" id="8151" flag="0">Hã? Qual é o problema?</string>
+    <string name="e0039" id="8152" flag="0">Mas o que é aquela coisa? É monstruosa!</string>
+    <string name="e0040" id="8153" flag="0">Gah! Fomos cercados por mais daqueles monstros repugnantes!</string>
+    <string name="e0041" id="8154" flag="0">Não podemos deixar que nos detenham… é hora de rolar algumas pedras!</string>
+    <string name="e0042" id="8155" flag="0">Ei, parece que está atacando aquela torre mágica!</string>
+    <string name="e0043" id="8160" flag="0">Que jeito de morrer… despedaçado por um bando de anões.</string>
+    <string name="e0044" id="8170" flag="0">Claro que não!</string>
+    <string name="e0045" id="8180" flag="0">Vamos resgatar Gaihla!</string>
+    <string name="e0046" id="8190" flag="0">Dama Gaihla? Você está bem?</string>
+    <string name="e0047" id="8200" flag="0">Perdemos eles… agora nunca encontraremos Gaihla!</string>
+    <string name="e0048" id="8300" flag="0">Uma batalha gloriosa, mas não restou ninguém para seguir… nunca encontraremos Gaihla agora!</string>
+    <string name="e0049" id="8400" flag="0">Estou morrendo…perdoe-me, Gaihla…</string>
+    <string name="e0050" id="8500" flag="0">A cidade desapareceu de novo! Perdemos nossa chance de salvar Gaihla!</string>
+    <string name="e0051" id="8600" flag="0">Não devo chegar muito perto até Grayback chegar… é melhor continuar empurrando pedras.</string>
+    <string name="e0052" id="9000" flag="0">Dama Gaihla! Você está péssima!</string>
+    <string name="e0053" id="9020" flag="0">Grayback, o que há de errado com ela?</string>
+    <string name="e0054" id="9030" flag="0">Há um mosteiro abandonado, mas tenho um mau pressentimento sobre isso…</string>
+    <string name="e0055" id="9040" flag="0">Não há uma alma à vista, mas os jardins são bem cuidados.</string>
+    <string name="e0056" id="9050" flag="0">É, e também é o único abrigo a milhas de distância.</string>
+    <string name="e0057" id="9060" flag="0">Siga-me, minha senhora…estamos quase em segurança.</string>
+    <string name="e0058" id="9065" flag="0">O que aconteceu com os monges que viviam aqui?</string>
+    <string name="e0059" id="9070" flag="0">Gaihla está descansando no Mosteiro -- os Monges prometeram curá-la.</string>
+    <string name="e0060" id="9080" flag="0">Mas esse sujeito estranho não me deixa em paz…</string>
+    <string name="e0061" id="9090" flag="0">Mas você nem conseguiu proteger os Monges dos mercenários de Utara!</string>
+    <string name="e0062" id="9100" flag="0">E eu acho que você está completamente louco!</string>
+    <string name="e0063" id="10000" flag="0">Nossa bruxaria? Isso é obra de Yvaine, seu imbecil!</string>
+    <string name="e0064" id="10010" flag="0">Aposto que aquele maricas fugiria gritando de uma luta de verdade.</string>
+    <string name="e0065" id="10020" flag="0">Vamos derrubar as Academias Reais dele…ele não será tão durão sem os guarda-costas.</string>
+    <string name="e0066" id="10030" flag="0">As Academias estarão pouco defendidas, desde que evitemos as forças principais de Taro.</string>
+    <string name="e0067" id="10040" flag="0">Se destruirmos todas as três Academias, Taro saberá que falamos sério.</string>
+    <string name="e0068" id="10050" flag="0">Você é idiota? Olhe para nós! Estamos congelando aqui fora!</string>
+    <string name="e0069" id="10060" flag="0">Você realmente acha que selvagens sujos como nós conhecem feitiços tão poderosos?</string>
+    <string name="e0070" id="10070" flag="0">Não somos mágicos, somos mineiros, seu imbecil!</string>
+    <string name="e0071" id="10080" flag="0">Vamos acabar com isso.</string>
+    <string name="e0072" id="11000" flag="0">Por todos os deuses, está frio! Nem consigo sentir meu bigode!</string>
+    <string name="e0073" id="11010" flag="0">O que acontece quando alcançarmos Yvaine? Simplesmente a matamos?</string>
+    <string name="e0074" id="11020" flag="0">Não vamos abandoná-lo agora!</string>
+    <string name="e0075" id="11030" flag="0">Nós? Governantes? Você está louco.</string>
+    <string name="e0076" id="11040" flag="0">Espero que ele saiba o que está fazendo…</string>
+    <string name="e0077" id="13010" flag="0">Gaihla tem razão, meu amigo.</string>
+    <string name="e0078" id="13020" flag="0">Não devemos desonrar as últimas ordens de Grayback.</string>
+    <string name="e0079" id="13030" flag="0">Olhe! A neve está parando!</string>
+    <string name="e0080" id="13040" flag="0">O que foi aquela explosão? Pensamos que você já era!</string>
+    <string name="e0081" id="13050" flag="0">E a outra metade pode esperar até a primavera!</string>
+    <string name="e0082" id="13060" flag="0">Salve o Lorde dos Lobos!</string>
+    <string name="e0083" id="92000" flag="0">Em todos os meus anos, nunca vi uma nevasca como esta.</string>
+    <string name="e0084" id="92005" flag="0">Não me importo com um pouco de neve, mas essa coisa é fria como a morte!</string>
+    <string name="e0085" id="92010" flag="0">Ha ha! Você não é o primeiro a pensar assim!</string>
+    <string name="e0086" id="92020" flag="0">Nem todos que desapareceram naquela batalha estavam perdidos, Grayback.</string>
+    <string name="e0087" id="92030" flag="0">Gaihla está viva, e suas Druidesas também!</string>
+    <string name="e0088" id="92040" flag="0">Os andarilhos da floresta têm maneiras de se esconder dos inimigos.</string>
+    <string name="e0089" id="92050" flag="0">Eles ainda vivem nos velhos pântanos, esperando nosso retorno.</string>
+    <string name="e0090" id="92060" flag="0">Ela conhece mais os caminhos antigos do que qualquer Wolf vivo.</string>
+    <string name="e0091" id="92070" flag="0">Se Gaihla não conseguir descobrir como parar esse tempo horrível, ninguém consegue.</string>
+    <string name="e0092" id="93000" flag="0">Ele luta como um colosso! Eu digo que temos sorte de ele estar do nosso lado.</string>
+    <string name="e0093" id="93010" flag="0">Aquela feiticeira de coração negro ainda me deve uma dívida de sangue. Estou indo.</string>
+    <string name="e0094" id="93020" flag="0">Gaihla tem razão. Somos sua matilha.</string>
+    <string name="e0095" id="93030" flag="0">E lutaremos ao seu lado até o fim.</string>
+</resources>

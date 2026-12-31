@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="6000" flag="0">Socorro! Por favor, alguém nos salve!</string>
+    <string name="e0001" id="6010" flag="0">A Alta Druidesa Gaihla foi sequestrada, e o Templo da Floresta está sob ataque!</string>
+    <string name="e0002" id="6020" flag="0">Os Lotus não estão nos atacando -- Utara e suas Bruxas estão por trás disso.</string>
+    <string name="e0003" id="6030" flag="0">Às vezes eles invadem nossas florestas em busca de ervas valiosas e componentes de feitiços.</string>
+    <string name="e0004" id="6040" flag="0">Mas eles nunca nos atacaram tão selvagemente antes!</string>
+    <string name="e0005" id="6050" flag="0">Repelimos o primeiro assalto deles, mas Gaihla desapareceu na confusão.</string>
+    <string name="e0006" id="6060" flag="0">Se eles conseguirem destruir o Templo da Floresta, tudo estará perdido!</string>
+</resources>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Claro.</string>
+    <string name="e0001" id="210" flag="0">Kenji, filho da Serpent.</string>
+    <string name="e0002" id="220" flag="0">Um dia conheci um menino assustado que fugiu de seus acusadores.</string>
+    <string name="e0003" id="230" flag="0">Eu precisava saber se ele ainda era aquele garoto.</string>
+    <string name="e0004" id="240" flag="0">Você voltou para governar o clã Serpent?</string>
+    <string name="e0005" id="250" flag="0">Vai quebrar o mundo, então?</string>
+    <string name="e0006" id="260" flag="0">Como quiser, Otomo.</string>
+    <string name="e0007" id="270" flag="0">Na Lagoa do Cisne.</string>
+    <string name="e0008" id="280" flag="0">O velho era mais perspicaz do que pensávamos.</string>
+    <string name="e0009" id="290" flag="0">Ele sabia que Serpentholm cairia.</string>
+    <string name="e0010" id="300" flag="0">As gueixas ainda são consideradas intocáveis.</string>
+    <string name="e0011" id="310" flag="0">Sete anos na sepultura enfraqueceram o domínio do seu pai, mas os Wolf e os Lotus ainda temem o nome dele.</string>
+    <string name="e0012" id="320" flag="0">Assim como servi ao pai, servirei ao filho.</string>
+    <string name="e0013" id="330" flag="0">O Swan's Pool fica aqui, ao longo da estrada do norte.</string>
+    <string name="e0014" id="340" flag="0">O clã Wolf se instalou aqui, expulsando os fazendeiros originais.</string>
+    <string name="e0015" id="350" flag="0">O fedor dos barracos deles sopra para o sul quando o tempo está limpo.</string>
+    <string name="e0016" id="360" flag="0">Como no tempo do seu pai, os bárbaros Wolf estão lamentavelmente despreparados para enfrentar um inimigo pronto para a batalha.</string>
+    <string name="e0017" id="370" flag="0">Mesmo assim, os Wolf estão sempre loucos por uma briga.</string>
+    <string name="e0018" id="380" flag="0">As terras do clã Lotus ficam bem a leste, mas eles construíram um posto avançado aqui.</string>
+    <string name="e0019" id="390" flag="0">Um dos vis magos deles escravizou os camponeses locais com suas magias sombrias.</string>
+    <string name="e0020" id="400" flag="0">Os aldeões conhecem bem a terra e seriam aliados valiosos.</string>
+    <string name="e0021" id="410" flag="0">A rota mais direta leva pelo centro da Cidade de Riverside.</string>
+    <string name="e0022" id="415" flag="0">Os moradores sobrevivem comerciando tanto com os Lotus quanto com os Wolf, então certamente seremos notados.</string>
+    <string name="e0023" id="420" flag="0">Hah!   Todos nós lutando juntos - é como nos velhos tempos, né?</string>
+    <string name="e0024" id="430" flag="0">Nossos batedores relatam que os invasores do clã Wolf abandonaram seus barracos e fugiram em vez de enfrentá-lo.</string>
+    <string name="e0025" id="440" flag="0">Nossos batedores relatam que os comerciantes abandonaram Riverside em vez de enfrentá-lo.</string>
+    <string name="e0026" id="450" flag="0">Tomei a liberdade de enviar alguns homens para ocupar a cidade.</string>
+    <string name="e0027" id="460" flag="0">Nossos batedores relatam que o clã Lotus abandonou seu posto avançado em vez de enfrentá-lo.</string>
+    <string name="e0028" id="470" flag="0">Os invasores Wolf a oeste estão ficando, mas um pouco de aço e fogo deve acabar com...</string>
+    <string name="e0029" id="480" flag="0">Os magos Lotus a leste ainda não se moveram, mas se colocarmos fogo naquela torre deles....</string>
+    <string name="e0030" id="490" flag="0">Mas nós os temos pela garganta.</string>
+    <string name="e0031" id="500" flag="0">Maldito seja ele!  Com o exército que ele reuniu, poderíamos garantir as terras baixas e reconstruir o clã Serpent!</string>
+    <string name="e0032" id="510" flag="0">O que ele quer com o Orbe, afinal?</string>
+    <string name="e0033" id="520" flag="0">Rumores - fofocas.</string>
+    <string name="e0034" id="530" flag="0">Eu costumava encarar aquela coisa por horas, procurando alguma faísca de poder.</string>
+    <string name="e0035" id="540" flag="0">É só uma pedra bonita.</string>
+    <string name="e0036" id="550" flag="0">Ele está louco.</string>
+    <string name="e0037" id="560" flag="0">Kenji!</string>
+    <string name="e0038" id="570" flag="0">Uma mensagem de Riverside!</string>
+    <string name="e0039" id="580" flag="0">O clã Wolf está reunindo seu exército a sudoeste!</string>
+    <string name="e0040" id="590" flag="0">Eles estão se reunindo no acampamento deles!</string>
+    <string name="e0041" id="595" flag="0">Precisamos atacar, ou eles varrerão as terras baixas!</string>
+    <string name="e0042" id="600" flag="0">O clã Lotus está massacrando os aldeões a leste!</string>
+    <string name="e0043" id="610" flag="0">Um grande exército de espadachins está acampado na encosta abaixo da torre do bruxo.</string>
+    <string name="e0044" id="615" flag="0">Precisamos atacar antes que eles se movam para o sul!</string>
+    <string name="e0045" id="620" flag="0">Se o inimigo não consegue machucar você, machucará seu povo.</string>
+    <string name="e0046" id="630" flag="0">É uma pedra, Kenji!</string>
+    <string name="e0047" id="640" flag="0">Os camponeses lutaram por você, não pelo Orbe!</string>
+    <string name="e0048" id="650" flag="0">Já era hora de decidirem ficar e lutar.</string>
+    <string name="e0049" id="660" flag="0">O que você faria?</string>
+    <string name="e0050" id="670" flag="0">Se encolher por mais sete anos numa cabana caindo aos pedaços, tomando chá e esperando para morrer?</string>
+    <string name="e0051" id="680" flag="0">Miserável!  Vou estripá-lo como um peixe...</string>
+    <string name="e0052" id="690" flag="0">Serpentholm é nossa.</string>
+    <string name="e0053" id="700" flag="0">Não é humano.  Você viu como ele se moveu.</string>
+    <string name="e0054" id="710" flag="0">Esqueça o Orbe!</string>
+    <string name="e0055" id="715" flag="0">É só uma pedra sem valor!</string>
+    <string name="e0056" id="720" flag="0">Olhe ao seu redor!</string>
+    <string name="e0057" id="730" flag="0">Tomamos Serpentholm - isso não importa?</string>
+    <string name="e0058" id="740" flag="0">Não tem significado.</string>
+    <string name="e0059" id="750" flag="0">Isso é loucura!</string>
+    <string name="e0060" id="760" flag="0">Não temos tempo para estas fantasias sobre magia e dragões!</string>
+    <string name="e0061" id="770" flag="0">Você precisa restaurar o clã Serpent!</string>
+    <string name="e0062" id="780" flag="0">Então eu farei.</string>
+    <string name="e0063" id="790" flag="0">Precisamos agir rápido, enquanto os outros clãs estão fracos.</string>
+    <string name="e0064" id="800" flag="0">Kenji se foi, e eu tenho um império para construir.</string>
+    <string name="e0065" id="810" flag="0">Aqui, olhe.</string>
+    <string name="e0066" id="820" flag="0">Serpentholm está segura por enquanto.</string>
+    <string name="e0067" id="830" flag="0">Colocaremos os engenheiros para reconstruir os muros caso nossos inimigos voltem.</string>
+    <string name="e0068" id="840" flag="0">O exército do clã Wolf recuou para as colinas.</string>
+    <string name="e0069" id="850" flag="0">A essa altura, eles estão se preparando para resistir nas minas.</string>
+    <string name="e0070" id="860" flag="0">Se nos apressarmos, talvez os peguemos despreparados.</string>
+    <string name="e0071" id="870" flag="0">Talvez, em vez de tentarmos um assalto frontal, devêssemos pressioná-los pelo flanco.</string>
+    <string name="e0072" id="880" flag="0">Os vales e pântanos nesta província poderiam esconder nosso exército até estarmos prontos para atacar.</string>
+    <string name="e0073" id="890" flag="0">Você está ferido.</string>
+    <string name="e0074" id="900" flag="0">Não muita dor para você, espero.</string>
+    <string name="e0075" id="910" flag="0">Nossos inimigos entendem dor e sacrifício.</string>
+    <string name="e0076" id="915" flag="0">Eles estão condenados, é claro, mas pelo menos não se encolhem em suas aldeias.</string>
+    <string name="e0077" id="920" flag="0">Como?</string>
+    <string name="e0078" id="930" flag="0">Não tenho nada a dizer.</string>
+    <string name="e0079" id="940" flag="0">Kenji se foi.</string>
+    <string name="e0080" id="950" flag="0">O clã Serpent precisa de líderes fortes, não de fracotes.</string>
+    <string name="e0081" id="960" flag="0">Peguem-no.</string>
+    <string name="e0082" id="970" flag="0">Como quiser.</string>
+    <string name="e0083" id="980" flag="0">Você acolhe fracotes sob sua asa.</string>
+    <string name="e0084" id="990" flag="0">Para você?  Nunca.</string>
+    <string name="e0085" id="1000" flag="0">Assim como servi ao pai, assim servirei ao filho.</string>
+    <string name="e0086" id="1010" flag="0">Na Lagoa do Cisne.</string>
+    <string name="e0087" id="1020" flag="0">Não eu...a Serpent.</string>
+    <string name="e0088" id="1030" flag="0">Você não pode confiar nos moradores da cidade.</string>
+    <string name="e0089" id="1040" flag="0">São escória mercenária que serve a quem pagar mais.</string>
+    <string name="e0090" id="1050" flag="0">Seria melhor irmos para oeste, atravessando o rio aqui.</string>
+    <string name="e0091" id="1060" flag="0">Há uma favela do clã Wolf do outro lado, mas alguns soldados bem treinados poderiam facilmente limpar aquela ralé.</string>
+    <string name="e0092" id="1070" flag="0">É como nos velhos tempos - o clã Serpent lutando como um só de novo.</string>
+    <string name="e0093" id="1080" flag="0">Kenji!</string>
+    <string name="e0094" id="1090" flag="0">Uma mensagem de Riverside!</string>
+    <string name="e0095" id="1100" flag="0">O clã Wolf está se preparando para contra-atacar.</string>
+    <string name="e0096" id="1110" flag="0">Precisamos interceptá-los, ou eles varrerão as terras baixas!</string>
+    <string name="e0097" id="1120" flag="0">Um grande exército de guerreiros Lotus está acampado na encosta abaixo da torre do bruxo.</string>
+    <string name="e0098" id="1130" flag="0">Precisamos atacar, ou eles invadirão a costa sul!</string>
+    <string name="e0099" id="1140" flag="0">Eu faço.</string>
+    <string name="e0100" id="1150" flag="0">Os outros clãs vieram.</string>
+    <string name="e0101" id="1160" flag="0">O que é aquilo?</string>
+    <string name="e0102" id="1170" flag="0">Nossos inimigos estão fugindo.</string>
+    <string name="e0103" id="1180" flag="0">Chega!</string>
+    <string name="e0104" id="1190" flag="0">Sempre tive.</string>
+    <string name="e0105" id="1195" flag="0">Qual é o seu plano de ataque?</string>
+    <string name="e0106" id="1200" flag="0">Este lugar fede a morte.</string>
+    <string name="e0107" id="1210" flag="0">Fiquem alertas.</string>
+    <string name="e0108" id="1220" flag="0">Algo os pegou.</string>
+    <string name="e0109" id="1230" flag="0">Você - você pegou os aldeões.</string>
+    <string name="e0110" id="1240" flag="0">Quem pergunta?</string>
+    <string name="e0111" id="1250" flag="0">Como?</string>
+    <string name="e0112" id="1260" flag="0">Matando os soldados dele?</string>
+    <string name="e0113" id="1270" flag="0">Não precisamos das suas magias da morte.</string>
+    <string name="e0114" id="1280" flag="0">Como você poderia saber disso?</string>
+    <string name="e0115" id="1290" flag="0">O que você quer com Kenji?</string>
+    <string name="e0116" id="1300" flag="0">Se você estiver certo sobre o Orbe, Kenji precisará de todos os soldados que conseguir - até os mortos.</string>
+    <string name="e0117" id="1310" flag="0">Algo está errado.</string>
+    <string name="e0118" id="1320" flag="0">Otomo já devia ter chegado a esta altura.</string>
+    <string name="e0119" id="1330" flag="0">Onde está o exército dele?</string>
+    <string name="e0120" id="1340" flag="0">Rebeldes.</string>
+    <string name="e0121" id="1350" flag="0">Eles me conhecem.</string>
+    <string name="e0122" id="1360" flag="0">São os homens de Otomo.</string>
+    <string name="e0123" id="1370" flag="0">Fomos traídos.</string>
+    <string name="e0124" id="1380" flag="0">Onde está Otomo?</string>
+    <string name="e0125" id="1390" flag="0">Ele abandonou você.</string>
+    <string name="e0126" id="1400" flag="0">Ele deixou você aqui para morrer.</string>
+    <string name="e0127" id="1410" flag="0">Um basta.</string>
+    <string name="e0128" id="1420" flag="0">Deixe os cadáveres deles apodrecerem.</string>
+    <string name="e0129" id="1430" flag="0">Precisamos nos mover.</string>
+    <string name="e0130" id="1440" flag="0">Servimos ao Serpent.</string>
+    <string name="e0131" id="1450" flag="0">Pendurada sobre o portão, como ordenado.</string>
+    <string name="e0132" id="1460" flag="0">Enquanto continuarmos matando.</string>
+    <string name="e0133" id="1470" flag="0">Mesmo assim, estas províncias ainda não foram reivindicadas.</string>
+    <string name="e0134" id="1480" flag="0">Mesmo assim... os irmãos sagrados seriam boa bucha de canhão para a linha de frente.</string>
+    <string name="e0135" id="1490" flag="0">Se permitirmos que permaneçam livres, eles podem ficar do lado dos Wolf.</string>
+    <string name="e0136" id="1500" flag="0">Uma bandeira de trégua.</string>
+    <string name="e0137" id="1510" flag="0">Talvez devêssemos ter esperado...</string>
+    <string name="e0138" id="1520" flag="0">Olhe - a avalanche represou o rio.</string>
+    <string name="e0139" id="1530" flag="0">Podemos atravessar ali e pegá-los por trás.</string>
+    <string name="e0140" id="1540" flag="0">As pontes e vaus são bem guardados.</string>
+    <string name="e0141" id="1550" flag="0">Tolos.</string>
+    <string name="e0142" id="1560" flag="0">O que eles estão pensando?</string>
+    <string name="e0143" id="1570" flag="0">Esta província já foi reivindicada.</string>
+    <string name="e0144" id="1580" flag="0">Vá antes que eu mate você!</string>
+    <string name="e0145" id="1590" flag="0">Trabalhadores, não são?</string>
+    <string name="e0146" id="1600" flag="0">Eles nos avistaram!</string>
+    <string name="e0147" id="1610" flag="0">Estamos perto das minas.</string>
+    <string name="e0148" id="1620" flag="0">Os mineiros Wolf queimaram a floresta para abrir trilhas para suas carroças.</string>
+    <string name="e0149" id="1630" flag="0">Reúnam-se a mim!</string>
+    <string name="e0150" id="1640" flag="0">Matem o pretendente!</string>
+    <string name="e0151" id="1650" flag="0">Vingue a Serpent!</string>
+    <string name="e0152" id="1660" flag="0">Esta província já foi reivindicada.</string>
+    <string name="e0153" id="1670" flag="0">Se você tem uma rixa comigo, envie seu líder.</string>
+    <string name="e0154" id="1680" flag="0">Eles têm estado ocupados.</string>
+    <string name="e0155" id="1690" flag="0">Abra caminho até Serpentholm!</string>
+    <string name="e0156" id="1700" flag="0">Um prêmio para o homem que arrancar a cabeça de Otomo!</string>
+</resources>

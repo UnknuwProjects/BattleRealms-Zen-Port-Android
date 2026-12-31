@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Estes túneis são proibidos a todos, exceto à Senhora Yvaine!</string>
+    <string name="e0001" id="1020" flag="0">Você de novo? Pensei ter dito para ficar de fora!</string>
+    <string name="e0002" id="1030" flag="0">As ordens do Lorde Budo não significam nada para mim! Nossa Senhora saberá disso!</string>
+    <string name="e0003" id="2010" flag="0">Você... você matou todas as minhas adoráveis aranhas!</string>
+    <string name="e0004" id="2020" flag="0">Seu bruto sem coração!</string>
+    <string name="e0005" id="2030" flag="0">Dez… o bastante para manter meus bebês alimentados por um mês.</string>
+    <string name="e0006" id="2040" flag="0">Mas você matou todos os meus bebês, e agora vai me matar também!</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Cuidado onde pisa, nobre.</string>
+    <string name="e0001" id="220" flag="0">Enquanto a Chama da Alma queimar, os ninja estão livres para fazer o que quiserem.</string>
+    <string name="e0002" id="230" flag="0">Quem sou eu para perturbar o equilíbrio?</string>
+    <string name="e0003" id="240" flag="0">As almas das vítimas deles queimam fundo no pântano.</string>
+    <string name="e0004" id="250" flag="0">Aquele que governar os ninja deve extinguir a chama.</string>
+    <string name="e0005" id="260" flag="0">Eu sou Tao.</string>
+    <string name="e0006" id="270" flag="0">Sou tanto sombrio quanto luminoso.</string>
+    <string name="e0007" id="280" flag="0">Se eu for pago.</string>
+    <string name="e0008" id="290" flag="0">Lá - a Chama da Alma.</string>
+    <string name="e0009" id="300" flag="0">Sim, juntar-me-ei a você.</string>
+    <string name="e0010" id="310" flag="0">O que você quer que eu faça?</string>
+</resources>

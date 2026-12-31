@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Assassino!</string>
+    <string name="e0001" id="220" flag="0">Ele matou o próprio pai!</string>
+    <string name="e0002" id="230" flag="0">Olhe - ele ainda carrega a faca preta!</string>
+    <string name="e0003" id="240" flag="0">Nós... nós trabalhamos para Shinja.</string>
+    <string name="e0004" id="250" flag="0">Os homens dele nos vigiam o tempo todo do dojo e da torre de vigia.</string>
+    <string name="e0005" id="260" flag="0">O Açougueiro está vindo!  Corram!</string>
+    <string name="e0006" id="270" flag="0">Oh não - é The Butcher!</string>
+    <string name="e0007" id="280" flag="0">Somos leais ao Serpent!</string>
+    <string name="e0008" id="290" flag="0">Otomo nos expulsou de nossas casas!</string>
+</resources>

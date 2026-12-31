@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Silêncio! Trago um aviso da Senhora Yvaine!</string>
+    <string name="e0001" id="1020" flag="0">O arroz que você enviou para o banquete dela estava cheio de vermes nojentos.</string>
+    <string name="e0002" id="1030" flag="0">Insulte nossa Senhora de novo, e aqueles vermes se alimentarão de você!</string>
+    <string name="e0003" id="1040" flag="0">A Dama Yvaine não vai. Cuide-se, irmão Serpent.</string>
+</resources>

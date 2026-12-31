@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="8000" flag="0">Suas feras imundas, vocês sabem o que fizeram?</string>
+    <string name="e0001" id="8010" flag="0">Você destruiu uma pesquisa que nos custou centenas de escravos aptos!</string>
+    <string name="e0002" id="8020" flag="0">Daqui a pouco você tentará roubar aquela mulher Gaihla de mim.</string>
+    <string name="e0003" id="8030" flag="0">Nunca tive a chance de desmontar um dos andarilhos da mata…</string>
+    <string name="e0004" id="8040" flag="0">Yvaine está bem ansiosa para descobrir como ela funciona!</string>
+    <string name="e0005" id="8050" flag="0">Destrua-os, meus golems!</string>
+    <string name="e0006" id="8060" flag="0">Meu precioso laboratório…Zymeth ficará furioso!</string>
+</resources>

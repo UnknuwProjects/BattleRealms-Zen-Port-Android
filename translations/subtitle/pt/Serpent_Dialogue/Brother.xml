@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0">Reconheço isso nos mineradores Wolf - eles sabem correr.</string>
+    <string name="e0001" id="10" flag="0">Mm.  Temos que agradecer ao Pai por isso.</string>
+    <string name="e0002" id="20" flag="0">Eles servem aos Lotus, e os Lotus nos servem.</string>
+    <string name="e0003" id="30" flag="0">Os Oja são a única família apta a servir como senhores desta terra.</string>
+    <string name="e0004" id="40" flag="0">O clã Serpent governará muito depois que o pai se for.</string>
+    <string name="e0005" id="50" flag="0">Claro - sou o filho primogênito!</string>
+    <string name="e0006" id="60" flag="0">Além disso, você passa cada momento livre farreando com plebeus em tavernas de becos.</string>
+    <string name="e0007" id="70" flag="0">Você não tem estômago para a guerra.</string>
+    <string name="e0008" id="80" flag="0">Sim, vencer sempre é um fardo tão grande.</string>
+</resources>

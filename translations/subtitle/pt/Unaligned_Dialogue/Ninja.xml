@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">A Chama está em perigo!</string>
+    <string name="e0001" id="220" flag="0">Quais são suas ordens?</string>
+    <string name="e0002" id="230" flag="0">Não tenho tempo para conversar.</string>
+    <string name="e0003" id="240" flag="0">Precisamos de cada homem para proteger a Chama da Alma.</string>
+    <string name="e0004" id="250" flag="0">Se os Wolf extinguirem a Chama, estaremos ligados a eles.</string>
+    <string name="e0005" id="260" flag="0">Siga-me, então, mas tenha cuidado.</string>
+    <string name="e0006" id="270" flag="0">Há alguns ninja que já servem aos Wolf.</string>
+    <string name="e0007" id="280" flag="0">Pertencemos aos Wolf agora.</string>
+    <string name="e0008" id="290" flag="0">Matem a Serpent!</string>
+    <string name="e0009" id="300" flag="0">O que é isto?</string>
+    <string name="e0010" id="310" flag="0">Fomos traídos - matem o Serpent!</string>
+    <string name="e0011" id="320" flag="0">Quais são suas ordens?</string>
+    <string name="e0012" id="330" flag="0">Estamos em dívida com você.</string>
+    <string name="e0013" id="340" flag="0">Você paga tão bem quanto seu pai pagava?</string>
+</resources>

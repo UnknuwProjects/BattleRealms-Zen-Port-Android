@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">E os Lotus?</string>
+    <string name="e0001" id="220" flag="0">Envie Longtooth e seu exército à fortaleza deles e derrube-a.</string>
+    <string name="e0002" id="230" flag="0">É hora de os Lotus aprenderem como é perder um lar.</string>
+    <string name="e0003" id="240" flag="0">E o Orbe?</string>
+    <string name="e0004" id="250" flag="0">Não negociamos com a sua espécie.</string>
+    <string name="e0005" id="260" flag="0">Queremos deixar esta terra, mas não ao seu preço.</string>
+    <string name="e0006" id="270" flag="0">Por que você nos daria isso?</string>
+    <string name="e0007" id="280" flag="0">Eu disse a você, nós não negociamos com...</string>
+    <string name="e0008" id="290" flag="0">O poder de voltar para casa...</string>
+    <string name="e0009" id="300" flag="0">Ainda não terminei com você!  Volte aqui!</string>
+    <string name="e0010" id="310" flag="0">Você chegou tarde demais!</string>
+    <string name="e0011" id="320" flag="0">Olhe!</string>
+    <string name="e0012" id="330" flag="0">Estamos voltando para casa!</string>
+    <string name="e0013" id="340" flag="0">Os Wolf jamais se curvarão ao Serpent!</string>
+</resources>
