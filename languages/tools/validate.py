@@ -46,7 +46,7 @@ def read_pack(path, errors):
                 errors.append(f"{path}:{n}: bad escape \\{m.group(1)}")
         if text != text.strip():
             errors.append(f"{path}:{n}: edge space must be written \\s")
-        if current == "meta":
+        if current in ("meta", "language"):
             meta[label] = text
         else:
             sections[current].append((label, text))
@@ -72,11 +72,11 @@ def main():
              for c in folders}
     for code, (meta, _s) in packs.items():
         if meta.get("code") != code:
-            errors.append(f"{code}: meta code is {meta.get('code')!r}")
+            errors.append(f"{code}: language code is {meta.get('code')!r}")
         want = index.get(code, [])
         got = [meta.get(a) for a in ("ui", "game", "subtitle")]
         if got != want:
-            errors.append(f"{code}: meta status {got} != index {want}")
+            errors.append(f"{code}: language status {got} != index {want}")
     # UI: every language carries the English labels, in order.
     ref_ui = packs["en"][1].get("ui", [])
     ref_labels = [r[0] for r in ref_ui]
