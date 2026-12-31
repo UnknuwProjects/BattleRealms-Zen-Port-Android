@@ -68,7 +68,7 @@ FPS z dziennika urządzenia (236 próbek; zakres bez skoków ładowania).
 Cały tekst portu znajduje się w [languages](../../languages/) — jeden plik na
 język, obejmujący launcher, panel, tekst w grze i napisy. Popraw
 tłumaczenie lub dodaj nowy język przez pull request; tłumacze są
-wymieniani w [przewodniku językowym](../../languages/README.md) i informacjach
+wymieniani w [przewodniku językowym](../../languages/readme/README.pl.md) i informacjach
 o wydaniu.
 
 ## Podziękowania

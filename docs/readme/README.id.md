@@ -74,7 +74,7 @@ FPS dari log perangkat (236 sampel; rentang dipangkas dari lonjakan loading).
 Semua teks port ada di [languages](../../languages/) — satu file per bahasa
 berisi launcher, panel, teks dalam game, dan subtitle. Perbaiki
 terjemahan atau tambah bahasa baru lewat pull request; penerjemah
-dikreditkan di [panduan bahasa](../../languages/README.md) dan catatan rilis.
+dikreditkan di [panduan bahasa](../../languages/readme/README.id.md) dan catatan rilis.
 
 ## Kredit
 

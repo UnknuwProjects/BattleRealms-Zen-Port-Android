@@ -67,7 +67,7 @@ FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 Veškerý text portu je v [languages](../../languages/) — jeden soubor pro každý
 jazyk, zahrnující launcher, panel, text ve hře i titulky. Opravte
 překlad nebo přidejte nový jazyk přes pull request; překladatelé
-jsou uvedeni v [jazykovém průvodci](../../languages/README.md) a v poznámkách
+jsou uvedeni v [jazykovém průvodci](../../languages/readme/README.cs.md) a v poznámkách
 k vydání.
 
 ## Poděkování

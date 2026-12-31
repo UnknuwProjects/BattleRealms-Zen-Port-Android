@@ -72,7 +72,7 @@ Nasa [languages](../../languages/) ang lahat ng teksto ng port — isang file
 bawat wika para sa launcher, panel, teksto sa laro, at subtitle.
 Ayusin ang salin o magdagdag ng bagong wika sa pamamagitan ng pull
 request; kinikilala ang mga tagasalin sa
-[gabay sa wika](../../languages/README.md) at sa release notes.
+[gabay sa wika](../../languages/readme/README.fil.md) at sa release notes.
 
 ## Mga Credit
 

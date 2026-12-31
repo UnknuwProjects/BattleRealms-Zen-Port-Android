@@ -72,7 +72,7 @@ Der gesamte Text des Ports liegt in [languages](../../languages/) — eine Datei
 pro Sprache für Launcher, Panel, Spieltext und Untertitel.
 Korrigiere eine Übersetzung oder füge per Pull Request eine neue
 Sprache hinzu; Übersetzer werden in der
-[Sprachanleitung](../../languages/README.md) und den Versionshinweisen genannt.
+[Sprachanleitung](../../languages/readme/README.de.md) und den Versionshinweisen genannt.
 
 ## Credits
 

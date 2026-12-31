@@ -73,7 +73,7 @@ Toàn bộ văn bản của bản port nằm trong [languages](../../languages/)
 cho mỗi ngôn ngữ, gồm launcher, bảng điều khiển, văn bản trong
 game và phụ đề. Sửa bản dịch hoặc thêm ngôn ngữ mới bằng pull
 request; người dịch được ghi công trong
-[hướng dẫn ngôn ngữ](../../languages/README.md) và ghi chú phát hành.
+[hướng dẫn ngôn ngữ](../../languages/readme/README.vi.md) và ghi chú phát hành.
 
 ## Ghi công
 

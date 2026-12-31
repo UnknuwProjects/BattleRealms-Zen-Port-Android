@@ -73,7 +73,7 @@ Tout le texte du port se trouve dans [languages](../../languages/) — un fichie
 par langue couvrant le lanceur, le panneau, le texte en jeu et les
 sous-titres. Corrigez une traduction ou ajoutez une langue via une
 pull request ; les traducteurs sont crédités dans le
-[guide des langues](../../languages/README.md) et les notes de version.
+[guide des langues](../../languages/readme/README.fr.md) et les notes de version.
 
 ## Crédits
 

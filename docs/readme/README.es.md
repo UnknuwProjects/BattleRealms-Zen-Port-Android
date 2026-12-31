@@ -73,7 +73,7 @@ Todo el texto del port vive en [languages](../../languages/): un archivo por
 idioma con el lanzador, el panel, el texto del juego y los
 subtítulos. Corrige una traducción o añade un idioma con un pull
 request; los traductores reciben crédito en la
-[guía de idiomas](../../languages/README.md) y en las notas de versión.
+[guía de idiomas](../../languages/readme/README.es.md) y en las notas de versión.
 
 ## Créditos
 

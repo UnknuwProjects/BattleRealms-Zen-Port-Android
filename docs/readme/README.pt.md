@@ -70,7 +70,7 @@ FPS do registo do dispositivo (236 amostras; intervalo sem picos de carregamento
 Todo o texto do port fica em [languages](../../languages/) — um arquivo por
 idioma com o launcher, o painel, o texto do jogo e as legendas.
 Corrija uma tradução ou adicione um idioma com um pull request;
-os tradutores são creditados no [guia de idiomas](../../languages/README.md) e
+os tradutores são creditados no [guia de idiomas](../../languages/readme/README.pt.md) e
 nas notas de lançamento.
 
 ## Créditos
