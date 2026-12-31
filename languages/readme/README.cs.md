@@ -93,7 +93,7 @@ Tyto termíny zůstávají v každém jazyce přesně tak, jak jsou napsané:
 
 - Názvy klanů, jednotek a osob: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback a všechna ostatní vlastní jména.
 - Herní termíny: Yin a Yang zůstávají beze změny; pro Rice a Water se používá znění tohoto packu, Rýže a Voda. Nevymýšlejte nové názvy surovin.
-- Termíny portu, přeložené jednou a pak v češtině stále stejné: panel Systém, Náhodné startovní pozice, Odeslat log nyní, Zap/Vyp, Nahlásit chybu.
+- Termíny portu, přeložené jednou a pak v češtině stále stejné: panel Systém, Náhodné startovní pozice, Odeslat log nyní, Zap/Vyp, Nahlásit chybu, Úprava.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision a UnknuwProjects se nikdy nepřekládají.
 
 Oslovení se řídí mluvčím: starší a vůdci klanů se oslovují s úctou (vykání) a indonéský referenční text ukazuje, kde na tom záleží.

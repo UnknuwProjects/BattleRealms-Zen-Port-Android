@@ -93,7 +93,7 @@ Mananatiling eksakto ang mga terminong ito sa bawat wika:
 
 - Pangalan ng mga clan, unit, at tao: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback, at lahat ng iba pang proper name.
 - Termino sa laro: mananatili ang Yin at Yang; para sa Rice at Water, gamitin ang salita ng pack na ito, Bigas at Tubig. Huwag mag-imbento ng bagong pangalan ng resource.
-- Termino ng port, isinalin nang minsan at panatilihing pareho sa Filipino: System panel, Random na panimulang posisyon, Ipadala ang Log Ngayon, Naka-on/Naka-off, Mag-ulat ng Bug.
+- Termino ng port, isinalin nang minsan at panatilihing pareho sa Filipino: System panel, Random na panimulang posisyon, Ipadala ang Log Ngayon, Naka-on/Naka-off, Mag-ulat ng Bug, Pagsasaayos.
 - Hindi kailanman isinasalin ang Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision, at UnknuwProjects.
 
 Sumusunod ang pananalita sa nagsasalita: magalang ang pakikipag-usap sa nakatatanda at pinuno ng clan (may po), at ipinapakita ng Indonesian reference text kung saan ito mahalaga.

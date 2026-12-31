@@ -93,7 +93,7 @@ Các thuật ngữ này giữ nguyên đúng như viết trong mọi ngôn ngữ
 
 - Tên clan, đơn vị và nhân vật: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback và mọi tên riêng khác.
 - Thuật ngữ game: Yin và Yang giữ nguyên; với Rice và Water, dùng cách gọi của pack này, Gạo và Nước. Không tự đặt tên tài nguyên mới.
-- Thuật ngữ của port, dịch một lần rồi giữ nhất quán trong tiếng Việt: panel Hệ thống, Vị trí xuất phát ngẫu nhiên, Gửi log ngay, Bật/Tắt, Báo lỗi.
+- Thuật ngữ của port, dịch một lần rồi giữ nhất quán trong tiếng Việt: panel Hệ thống, Vị trí xuất phát ngẫu nhiên, Gửi log ngay, Bật/Tắt, Báo lỗi, Điều chỉnh.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision và UnknuwProjects không bao giờ được dịch.
 
 Cách xưng hô theo người nói: nói với người lớn tuổi và thủ lĩnh clan bằng lời lẽ kính trọng, và văn bản tham chiếu tiếng Indonesia cho thấy chỗ nào điều đó quan trọng.
