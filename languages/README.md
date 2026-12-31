@@ -7,24 +7,39 @@ language reads awkwardly in the port, that file is the place to fix
 it. `index.txt` lists the languages and what each one covers.
 
 Nothing here is a game asset. There is no audio, no image and no
-original game file in this folder — only translated text. The
-English game text itself is not included; it stays in your own copy
-of the game. Indonesian is the reference translation for the game
-and subtitle text.
+original game file in this folder — only translated text. English is
+the default and the source for the launcher and panel text. The
+original English game and subtitle text is not published here; it
+stays in your own copy of the game, so the Indonesian pack is the
+reference for the structure and labels of that area, to translate
+against your own game copy.
 
 ## The pack format
 
+The default English pack (`en/strings.txt`) looks like this:
+
 ```ini
 [meta]
-code = id
-name = Indonesian
+code = en
+name = English
 ui = complete
-game = complete
-subtitle = complete
+game = fallback-stock
+subtitle = fallback-stock
 
 [ui]
-send_log_now = Kirim Log Sekarang
+send_log_now = Send Log Now
 
+[game]
+!untranslated fallback=stock-game
+
+[subtitle]
+!untranslated fallback=stock-game
+```
+
+A pack with its own game and subtitle text replaces those markers
+with labelled sections, as in the Indonesian pack:
+
+```ini
 [game:front_end]
 e0001@1:0 = Permainan Baru
 
