@@ -69,6 +69,13 @@ FPS dari log perangkat (236 sampel; rentang dipangkas dari lonjakan loading).
 
 [Bantu kami mengisi daftar performa perangkat](../../../../issues/new?template=upload-device-log.yml) — upload log-mu, kami baca model HP sampai FPS-nya dan menambahkannya ke daftar perangkat teruji.
 
+## Terjemahan
+
+Semua teks port ada di [languages](../../languages/) — satu file per bahasa
+berisi launcher, panel, teks dalam game, dan subtitle. Perbaiki
+terjemahan atau tambah bahasa baru lewat pull request; penerjemah
+dikreditkan di [panduan bahasa](../../languages/README.md) dan catatan rilis.
+
 ## Kredit
 
 - Basis recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)

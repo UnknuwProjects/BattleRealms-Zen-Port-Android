@@ -69,6 +69,14 @@ FPS from device log (236 samples; range trimmed of loading spikes).
 
 [Help us fill the device performance list](../../issues/new?template=upload-device-log.yml) — upload your log, we read everything from your phone model to its FPS and add it to the tested-device list.
 
+## Translations
+
+All of the port's text lives in [languages](languages/) — one file per
+language covering the launcher, panel, in-game text and subtitles.
+Fix a translation or add a new language with a pull request;
+translators are credited in the [language guide](languages/README.md) and
+the release notes.
+
 ## Credits
 
 - Recompilation base: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
