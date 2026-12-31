@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Lalu Lotus?</string>
+    <string name="e0001" id="220" flag="0">Kirim Longtooth dan pasukannya ke benteng mereka dan robohkan.</string>
+    <string name="e0002" id="230" flag="0">Saatnya Lotus belajar rasanya kehilangan rumah.</string>
+    <string name="e0003" id="240" flag="0">Bagaimana dengan Orb?</string>
+    <string name="e0004" id="250" flag="0">Kami tidak berurusan dengan kaummu.</string>
+    <string name="e0005" id="260" flag="0">Kami ingin meninggalkan tanah ini, tapi tidak dengan hargamu.</string>
+    <string name="e0006" id="270" flag="0">Kenapa kau akan memberikannya pada kami?</string>
+    <string name="e0007" id="280" flag="0">Sudah kubilang, kami tidak berurusan dengan...</string>
+    <string name="e0008" id="290" flag="0">Kekuatan untuk pulang...</string>
+    <string name="e0009" id="300" flag="0">Aku belum selesai denganmu!  Kembali!</string>
+    <string name="e0010" id="310" flag="0">Kau terlambat!</string>
+    <string name="e0011" id="320" flag="0">Lihat!</string>
+    <string name="e0012" id="330" flag="0">Kita pulang!</string>
+    <string name="e0013" id="340" flag="0">Wolf tidak akan pernah tunduk pada Serpent!</string>
+</resources>

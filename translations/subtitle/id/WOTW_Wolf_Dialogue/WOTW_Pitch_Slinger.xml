@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="3000" flag="0">Itu pemimpin kita! Terima kasih, Grayback!</string>
+    <string name="e0001" id="5000" flag="0">Grayback, kami kira kau sudah mati!</string>
+    <string name="e0002" id="5010" flag="0">Jumlah kita terlalu sedikit!</string>
+    <string name="e0003" id="5015" flag="0">Tidak masalah, bos!</string>
+    <string name="e0004" id="5020" flag="0">Tunggu…ada seseorang mendekat dari timur…</string>
+    <string name="e0005" id="5030" flag="0">Ya, itu Longtooth! Dan ada seluruh pasukan Wolf di belakangnya!</string>
+    <string name="e0006" id="5040" flag="0">Ada kota kecil di barat daya…aku melihat budak di ladang.</string>
+    <string name="e0007" id="5050" flag="0">Dan ada benteng besar di tenggara, menghalangi celah pegunungan.</string>
+</resources>

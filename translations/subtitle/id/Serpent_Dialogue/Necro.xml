@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Tajam juga pengamatanmu.</string>
+    <string name="e0001" id="210" flag="0">Aku yakin Kenji akan datang mencari dragon berharga klannya.</string>
+    <string name="e0002" id="220" flag="0">Di mana dia?</string>
+    <string name="e0003" id="230" flag="0">Aku, Necromancer.</string>
+    <string name="e0004" id="240" flag="0">Aku bisa membantunya.</string>
+    <string name="e0005" id="250" flag="0">Jangan berkhotbah padaku, manusia ular.</string>
+    <string name="e0006" id="260" flag="0">Apa kau menikmati jeritan geisha itu saat kau menusuknya?</string>
+    <string name="e0007" id="270" flag="0">Waktu terbuang percuma.</string>
+    <string name="e0008" id="280" flag="0">Wolf sudah memiliki Orb itu.</string>
+    <string name="e0009" id="290" flag="0">Orang mati berbicara padaku.</string>
+    <string name="e0010" id="300" flag="0">Jadi dia telah kembali ke Serpentholm.</string>
+    <string name="e0011" id="310" flag="0">Ke mana Kenji pergi, mayat-mayat segar berserakan di tanah.</string>
+    <string name="e0012" id="320" flag="0">Ini...sangat menyenangkan.</string>
+    <string name="e0013" id="330" flag="0">Pimpin jalan, kalau begitu.</string>
+    <string name="e0014" id="340" flag="0">Sangat menyenangkan...</string>
+    <string name="e0015" id="350" flag="0">Siapa itu?</string>
+    <string name="e0016" id="360" flag="0">Apa mereka mengenalmu?</string>
+    <string name="e0017" id="370" flag="0">Ah...bagus...</string>
+    <string name="e0018" id="380" flag="0">Lebih banyak teman untuk diajak bermain...</string>
+    <string name="e0019" id="390" flag="0">Sangat menyenangkan...</string>
+</resources>

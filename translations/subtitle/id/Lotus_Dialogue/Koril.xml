@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Kirim golem-golem itu, Soban!</string>
+    <string name="e0001" id="220" flag="0">Ledakkan mereka, atau aku akan...</string>
+    <string name="e0002" id="230" flag="0">Aku orang kedua Zymeth, dan kau akan melakukan apa yang kukatakan!</string>
+    <string name="e0003" id="240" flag="0">Tenanglah.  Aku sendirian.</string>
+    <string name="e0004" id="250" flag="0">Aku tidak akan, tapi sayangnya aku tidak bisa berbicara atas nama teman-temanku.</string>
+    <string name="e0005" id="260" flag="0">Lain waktu, lain tempat!</string>
+    <string name="e0006" id="270" flag="0">Sapu gerombolan ini dan temukan Orb itu!</string>
+    <string name="e0007" id="280" flag="0">Lain waktu, lain tempat!</string>
+    <string name="e0008" id="290" flag="0">Tolong...tolong, berhenti!</string>
+    <string name="e0009" id="300" flag="0">Ini gila - klan Lotus tidak ada harganya.</string>
+    <string name="e0010" id="310" flag="0">Jelas kau ditakdirkan untuk memerintah.</string>
+    <string name="e0011" id="320" flag="0">Biarkan aku melayani klan Serpent!</string>
+</resources>

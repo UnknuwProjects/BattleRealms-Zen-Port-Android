@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Aku sangat lapar…</string>
+    <string name="e0001" id="1020" flag="0">Sejak Budo mulai memerintah kami, aku hampir tidak makan apa-apa!</string>
+    <string name="e0002" id="1030" flag="0">Menurutmu Nyonya Yvaine mulai memercayai kita, Grayback?</string>
+    <string name="e0003" id="1040" flag="0">Ha! Bertempur adalah hal termudah di dunia!</string>
+    <string name="e0004" id="1050" flag="0">Berpura-pura lemahlah yang membuatku gila!</string>
+    <string name="e0005" id="1060" flag="0">Ya, tapi bagaimana dengan makan malam kami?</string>
+    <string name="e0006" id="1070" flag="0">Aku kelaparan!</string>
+    <string name="e0007" id="1080" flag="0">Bagaimana dengan makan malamku?</string>
+    <string name="e0008" id="1090" flag="0">Aku tidak bisa! Aku sangat lapar, aku hampir pingsan!</string>
+    <string name="e0009" id="1100" flag="0">Lihat ini, Grayback! Luar biasa!</string>
+    <string name="e0010" id="1110" flag="0">Ada apa?</string>
+    <string name="e0011" id="1115" flag="0">Itu Nyonya Yvaine!</string>
+    <string name="e0012" id="1120" flag="0">Jangan sakiti kami! Budo bilang ada shale di bawah sini!</string>
+    <string name="e0013" id="1125" flag="0">Kami tidak menyentuh barang sihirmu...janji!</string>
+    <string name="e0014" id="2000" flag="0">Ini bukan hukuman biasa, Grayback!</string>
+    <string name="e0015" id="2010" flag="0">Aku punya firasat buruk tentang ini…</string>
+    <string name="e0016" id="2030" flag="0">Grayback, ini jebakan!</string>
+    <string name="e0017" id="2040" flag="0">Tepat di belakangmu, bos!</string>
+    <string name="e0018" id="4000" flag="0">Grayback datang untuk kami! Hore!</string>
+    <string name="e0019" id="4005" flag="0">Kami mendengar pertempuran, tapi kami tidak bisa membuka gerbangnya!</string>
+    <string name="e0020" id="4010" flag="0">Lotus punya banyak peti beras ini disimpan di bawah sini.</string>
+    <string name="e0021" id="4020" flag="0">Bebaskan kami, dan kami akan mendobraknya untukmu!</string>
+</resources>

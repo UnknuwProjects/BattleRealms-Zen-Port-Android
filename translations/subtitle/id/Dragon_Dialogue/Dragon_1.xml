@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="205" flag="0">Apa yang telah kau lakukan?</string>
+    <string name="e0001" id="210" flag="0">Lord Kenji!  Lihat!</string>
+    <string name="e0002" id="220" flag="0">Bala bantuan dari bawah - kita terjebak!</string>
+    <string name="e0003" id="230" flag="0">Keluar dari sana, kau!</string>
+    <string name="e0004" id="231" flag="0">Jangan bergerak!</string>
+    <string name="e0005" id="240" flag="0">Syukurlah!  Kau telah menyelamatkan kami!</string>
+    <string name="e0006" id="250" flag="0">Tolong kami, kumohon!</string>
+    <string name="e0007" id="260" flag="0">Lihat!  Klan Wolf!</string>
+    <string name="e0008" id="270" flag="0">Kunci pertama gerbang shale...</string>
+    <string name="e0009" id="275" flag="0">Itu dua.</string>
+    <string name="e0010" id="280" flag="0">Ah!  Sekarang kita bisa membuka gerbangnya!</string>
+</resources>

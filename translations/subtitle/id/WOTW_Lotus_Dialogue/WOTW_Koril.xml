@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="9000" flag="0">Perampok, ya? Tidak cukup ruang di sini untuk kita semua!</string>
+    <string name="e0001" id="9010" flag="0">Augh! Tidak ada tempat lagi untuk lari!</string>
+</resources>

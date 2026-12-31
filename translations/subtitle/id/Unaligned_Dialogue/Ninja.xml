@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Api itu dalam bahaya!</string>
+    <string name="e0001" id="220" flag="0">Apa perintahmu?</string>
+    <string name="e0002" id="230" flag="0">Aku tidak punya waktu untuk bicara.</string>
+    <string name="e0003" id="240" flag="0">Kita membutuhkan setiap orang untuk melindungi Soul Flame.</string>
+    <string name="e0004" id="250" flag="0">Kalau Wolf memadamkan Flame itu, kita akan terikat pada mereka.</string>
+    <string name="e0005" id="260" flag="0">Ikuti aku, kalau begitu, tapi hati-hati.</string>
+    <string name="e0006" id="270" flag="0">Ada beberapa ninja yang sudah melayani Wolf.</string>
+    <string name="e0007" id="280" flag="0">Kita milik Wolf sekarang.</string>
+    <string name="e0008" id="290" flag="0">Bunuh Serpent!</string>
+    <string name="e0009" id="300" flag="0">Apa ini?</string>
+    <string name="e0010" id="310" flag="0">Kita dikhianati - bunuh Serpent itu!</string>
+    <string name="e0011" id="320" flag="0">Apa perintahmu?</string>
+    <string name="e0012" id="330" flag="0">Kami berutang budi padamu.</string>
+    <string name="e0013" id="340" flag="0">Apa kau membayar sebaik ayahmu dulu?</string>
+</resources>

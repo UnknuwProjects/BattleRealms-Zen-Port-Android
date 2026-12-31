@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Kau bukan penduduk desa.</string>
+    <string name="e0001" id="220" flag="0">Bunuh bagian peasant-mu dan akan kucarikan tempat untukmu di kelompok Shinja.</string>
+    <string name="e0002" id="230" flag="0">Hyah!</string>
+    <string name="e0003" id="240" flag="0">Kau bertarung seperti Serpent.</string>
+    <string name="e0004" id="250" flag="0">Kau Kenji, putra Serpent.</string>
+    <string name="e0005" id="260" flag="0">Tapi kau membawa pedang kegelapan itu.</string>
+    <string name="e0006" id="270" flag="0">Dan kaulah pewarisnya.</string>
+    <string name="e0007" id="280" flag="0">Aku tidak bermaksud menghina.</string>
+    <string name="e0008" id="290" flag="0">Kalau kau mengatakannya, kami milikmu.</string>
+    <string name="e0009" id="300" flag="0">Shinja bukan pemimpin.</string>
+    <string name="e0010" id="310" flag="0">Dia menyia-nyiakan orang-orangku melawan pemberontak peasant Otomo.</string>
+    <string name="e0011" id="320" flag="0">Klan ini telah jatuh jauh sejak zaman Serpent.</string>
+    <string name="e0012" id="330" flag="0">Mereka butuh tangan yang tegas untuk membimbing mereka.</string>
+    <string name="e0013" id="340" flag="0">Tolong, tuan...izinkan aku menunjukkan betapa mudahnya merebutnya kembali.</string>
+    <string name="e0014" id="350" flag="0">Shinja telah memerintah tiga provinsi ini sejak ayahmu meninggal.</string>
+    <string name="e0015" id="360" flag="0">Dengan pasukan berkudanya, dia menguasai Desa Hilltop.</string>
+    <string name="e0016" id="370" flag="0">Otomo dan kelompok pemanah bayarannya telah mendirikan kemah di sini.</string>
+    <string name="e0017" id="380" flag="0">Dia bersembunyi ketakutan jauh di dalam hutan, takut menyerang.</string>
+    <string name="e0018" id="390" flag="0">Serang sekarang, dan biarkan rakyat tahu Serpent telah kembali!</string>
+    <string name="e0019" id="400" flag="0">Di mana semua penduduk desa?</string>
+    <string name="e0020" id="410" flag="0">Lord Serpent!  Seorang penunggang kuda!</string>
+    <string name="e0021" id="420" flag="0">Siapa orang-orang rendahan itu?</string>
+    <string name="e0022" id="430" flag="0">J-Jangan bunuh aku...Dia di t-tenggara!</string>
+    <string name="e0023" id="440" flag="0">Shinja ada di timur, sampah.</string>
+    <string name="e0024" id="450" flag="0">K-ke utara, tuan!</string>
+</resources>

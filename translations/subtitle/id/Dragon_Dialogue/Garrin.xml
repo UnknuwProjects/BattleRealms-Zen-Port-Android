@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Di mana Vetkin terkutuk itu?</string>
+    <string name="e0001" id="220" flag="0">Selama enam bulan dia merantaiku di gudang bawah tanahku sendiri - tapi tidak lagi!</string>
+    <string name="e0002" id="230" flag="0">Lord Dragon?</string>
+    <string name="e0003" id="240" flag="0">Tentu saja!</string>
+    <string name="e0004" id="250" flag="0">Aku akan segera menyusulmu begitu kubersihkan kotaku dari para penyusup ini!</string>
+    <string name="e0005" id="260" flag="0">Apa ini?</string>
+    <string name="e0006" id="270" flag="0">Vetkin, kau cacing!</string>
+    <string name="e0007" id="280" flag="0">Berbalik melawanku setelah semua yang kulakukan untukmu!</string>
+</resources>

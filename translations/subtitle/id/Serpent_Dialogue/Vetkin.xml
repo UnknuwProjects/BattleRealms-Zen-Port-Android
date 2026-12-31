@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Apa yang telah kau lakukan pada kota Tuan Garrin?</string>
+    <string name="e0001" id="220" flag="0">Kau sudah kelewatan, orang asing.</string>
+    <string name="e0002" id="230" flag="0">Aku akan memastikan kau mati karena ini.</string>
+    <string name="e0003" id="240" flag="0">Hari yang menggembirakan!  Serpent telah kembali!</string>
+    <string name="e0004" id="250" flag="0">Aku Vetkin, kanselir Garrin.</string>
+    <string name="e0005" id="260" flag="0">Master Garrin sedang berkuda dari bukit saat kita bicara, dan akan segera sampai ke kita.</string>
+    <string name="e0006" id="270" flag="0">Lindungi aku, dan akan kupinjamkan pedangku untuk perjuanganmu.</string>
+    <string name="e0007" id="280" flag="0">Siapa tuan sekarang, orang tua bodoh?</string>
+</resources>

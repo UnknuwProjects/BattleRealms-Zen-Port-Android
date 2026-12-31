@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="10000" flag="0">Kulihat Budo dan Utara mengatakan yang sebenarnya…</string>
+    <string name="e0001" id="10010" flag="0">…Klan Wolf mengamuk di seluruh negeri.</string>
+    <string name="e0002" id="10020" flag="0">Aku Pangeran Taro, pewaris takhta Serpent.</string>
+    <string name="e0003" id="10030" flag="0">Ayahku mengutusku untuk memulihkan ketertiban dan mengakhiri musim dingin ini.</string>
+    <string name="e0004" id="10040" flag="0">Sihir biadabmu membuat petani kami kelaparan!</string>
+    <string name="e0005" id="10050" flag="0">Jangan coba membingungkanku dengan kebohongan konyolmu!</string>
+    <string name="e0006" id="10060" flag="0">Kau akan menyapaku dengan gelar yang pantas!</string>
+    <string name="e0007" id="10070" flag="0">Berani-beraninya kau mencoba membuatku melawan teman-temanku?</string>
+    <string name="e0008" id="10080" flag="0">Kuperingatkan kau -- pergi sekarang, atau hadapi kemarahanku!</string>
+    <string name="e0009" id="10090" flag="0">Kalian bandit kotor, kalian telah membunuh pengawalku!</string>
+    <string name="e0010" id="10095" flag="0">Jangan sentuh aku -- ayahku akan membalaskan kematianku!</string>
+    <string name="e0011" id="10100" flag="0">Aku tidak akan menyampaikan kebohonganmu kepada Lord Oja…kegagalanku akan dihukum cukup berat!</string>
+    <string name="e0012" id="10110" flag="0">Hmm…mungkin kau ada benarnya.</string>
+    <string name="e0013" id="10120" flag="0">Kau agak kotor.</string>
+    <string name="e0014" id="10130" flag="0">Lalu kalau Nyonya Yvaine membunuh kalian semua?</string>
+    <string name="e0015" id="10140" flag="0">Cerdas sekali…kau mengingatkanku pada saudaraku.</string>
+    <string name="e0016" id="10150" flag="0">Baiklah…Pangeran Kekaisaran Serpent mengizinkanmu lewat.</string>
+    <string name="e0017" id="10160" flag="0">Nikmati kehancuran kalian, budak-budak!</string>
+</resources>

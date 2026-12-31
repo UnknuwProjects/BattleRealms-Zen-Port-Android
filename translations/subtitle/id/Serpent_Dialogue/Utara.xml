@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Sesuai perintah tuanku.</string>
+    <string name="e0001" id="220" flag="0">Orang-orang lemah!</string>
+    <string name="e0002" id="230" flag="0">The Butcher lebih pantas mendapatkan bakatku daripada kau!</string>
+    <string name="e0003" id="240" flag="0">Aku menolak klanmu yang menyedihkan!</string>
+    <string name="e0004" id="250" flag="0">Kenji!  Aku milikmu!</string>
+    <string name="e0005" id="260" flag="0">Berani-beraninya kau!</string>
+</resources>

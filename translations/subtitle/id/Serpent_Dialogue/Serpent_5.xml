@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Mencari sesuatu?</string>
+    <string name="e0001" id="220" flag="0">Dia tidak di sini, dan kami sudah meninggalkan pengabdiannya.</string>
+    <string name="e0002" id="230" flag="0">Keep-nya telah jatuh dan dia sedang melarikan diri.</string>
+    <string name="e0003" id="240" flag="0">Lagipula, dia belum membayar kami selama seminggu.</string>
+    <string name="e0004" id="250" flag="0">Apa?</string>
+    <string name="e0005" id="260" flag="0">Ular itu!</string>
+    <string name="e0006" id="270" flag="0">Ini dua kali lipat dari yang dia bayarkan pada kami!</string>
+    <string name="e0007" id="280" flag="0">Pimpin jalan, kalau begitu.</string>
+</resources>

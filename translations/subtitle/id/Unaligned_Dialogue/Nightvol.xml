@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Mubazir.</string>
+    <string name="e0001" id="210" flag="0">Pasukannya melemah.</string>
+    <string name="e0002" id="220" flag="0">Kita gunakan pelayan melawan tuannya.</string>
+    <string name="e0003" id="230" flag="0">Sudah selesai.</string>
+    <string name="e0004" id="240" flag="0">Orang mati.</string>
+    <string name="e0005" id="250" flag="0">Semuanya.</string>
+    <string name="e0006" id="260" flag="0">Orb itu tidak penting.</string>
+    <string name="e0007" id="270" flag="0">Aku selalu di sini.</string>
+    <string name="e0008" id="280" flag="0">Dia berbeda.</string>
+    <string name="e0009" id="290" flag="0">Dia menyatu dengan Dragon.</string>
+    <string name="e0010" id="300" flag="0">Hentikan dia sekarang.</string>
+    <string name="e0011" id="310" flag="0">Ambil itu.</string>
+    <string name="e0012" id="320" flag="0">Kau ingin pulang.</string>
+    <string name="e0013" id="330" flag="0">Itulah Orb yang menjebakmu di sini.</string>
+    <string name="e0014" id="340" flag="0">Itulah Orb yang menghancurkan dunia.</string>
+    <string name="e0015" id="350" flag="0">Itulah Orb yang bisa membawamu pulang.</string>
+    <string name="e0016" id="360" flag="0">Ambil itu.</string>
+    <string name="e0017" id="370" flag="0">Kita berdua melawan Serpent - hanya itu yang penting.</string>
+    <string name="e0018" id="390" flag="0">Aku menawarkannya hanya tiga kali.</string>
+    <string name="e0019" id="400" flag="0">Tolak lagi, dan benda itu akan jatuh ke Lotus.</string>
+    <string name="e0020" id="410" flag="0">Ambil itu.</string>
+    <string name="e0021" id="420" flag="0">Itu milikmu.</string>
+    <string name="e0022" id="430" flag="0">Aku selalu di sini.</string>
+    <string name="e0023" id="440" flag="0">Aku tidak bisa mati.</string>
+    <string name="e0024" id="450" flag="0">Kami selalu di sini!</string>
+    <string name="e0025" id="460" flag="0">Zaman mereka sudah berakhir.</string>
+    <string name="e0026" id="470" flag="0">Pemimpinmu juga.</string>
+    <string name="e0027" id="480" flag="0">Lihat.</string>
+    <string name="e0028" id="490" flag="0">Akulah Nightvol.</string>
+    <string name="e0029" id="500" flag="0">Akulah kegelapan.</string>
+    <string name="e0030" id="510" flag="0">Aku selalu di sini.</string>
+    <string name="e0031" id="520" flag="0">Masanya sudah berakhir.</string>
+    <string name="e0032" id="530" flag="0">Pemimpinmu juga.</string>
+    <string name="e0033" id="540" flag="0">Lihat.</string>
+    <string name="e0034" id="550" flag="0">Akulah Nightvol.</string>
+    <string name="e0035" id="560" flag="0">Akulah kegelapan.</string>
+</resources>

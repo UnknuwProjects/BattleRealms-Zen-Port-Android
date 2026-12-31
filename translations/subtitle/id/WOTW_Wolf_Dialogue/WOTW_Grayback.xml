@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Apa lagi yang kau harapkan dari mandor Serpent yang serakah?</string>
+    <string name="e0001" id="1020" flag="0">Meski begitu, aku senang Yvaine dan preman Lotus-nya berhenti mengawasi kami begitu ketat.</string>
+    <string name="e0002" id="1030" flag="0">Lotus adalah musuh sejati kita.</string>
+    <string name="e0003" id="1040" flag="0">Tidak, tapi dia sudah berhenti takut pada kita.</string>
+    <string name="e0004" id="1050" flag="0">Yvaine sepertinya mengira kita telah kehilangan kekuatan untuk bertarung.</string>
+    <string name="e0005" id="1060" flag="0">Bersabarlah…hari pemberontakan kita akan tiba.</string>
+    <string name="e0006" id="1070" flag="0">Diam -- aku dengar langkah kaki!</string>
+    <string name="e0007" id="1080" flag="0">Kami tidak bisa bekerja tanpa makanan, Budo.</string>
+    <string name="e0008" id="1090" flag="0">Itu terdengar cukup sederhana.</string>
+    <string name="e0009" id="1100" flag="0">Lebih baik kembali ke Budo dan mengambil beras kita...</string>
+    <string name="e0010" id="1110" flag="0">Shale-nya sudah pecah. Di mana beras kami?</string>
+    <string name="e0011" id="1120" flag="0">Tapi hukum saja tidak akan mencegah kita kelaparan.</string>
+    <string name="e0012" id="1130" flag="0">Tugas-tugas Budo makin sulit saja…ayo kembali.</string>
+    <string name="e0013" id="1140" flag="0">Rasa lapar Wolf memberinya kekuatan, bukan kelemahan. Mana beras kami?</string>
+    <string name="e0014" id="1150" flag="0">Yvaine tidak akan terlalu senang jika kau memukuli budak kelaparannya sampai mati.</string>
+    <string name="e0015" id="1160" flag="0">Budo memerintahkan kami mencari shale baru untuk ditambang di terowongan ini…</string>
+    <string name="e0016" id="1170" flag="0">Kukira Skull of the White Wolf telah hilang selamanya!</string>
+    <string name="e0017" id="1180" flag="0">Itu sisa terakhir roh yang terlupakan, dan harta terbesar Klan kami.</string>
+    <string name="e0018" id="1190" flag="0">Skull Totem memiliki kekuatan luar biasa, terutama atas cuaca dan alam.</string>
+    <string name="e0019" id="1200" flag="0">Dahulu kala, Ordo Druidess kami menggunakan sihirnya untuk membawa leluhur kami ke tanah ini.</string>
+    <string name="e0020" id="1210" flag="0">Untuk apa Yvaine berencana menggunakan ini…?</string>
+    <string name="e0021" id="1220" flag="0">Aku hanya mengikuti perintah Budo…ada yang salah?</string>
+    <string name="e0022" id="1230" flag="0">Aku tidak boleh mati...Klanku masih membutuhkanku…!</string>
+    <string name="e0023" id="1300" flag="0">Kalau aku tidak bisa melindungi saudara-saudara Klanku, pemberontakan ini akan gagal…</string>
+    <string name="e0024" id="2000" flag="0">Dia mungkin hanya menunggu kesempatan untuk membunuh kita diam-diam.</string>
+    <string name="e0025" id="2010" flag="0">Kita harus memperingatkan penambang lain bahwa kita telah ditangkap.</string>
+    <string name="e0026" id="2020" flag="0">Kalau kita tidak melawan Yvaine sekarang, kita mungkin tidak hidup untuk melihat kesempatan lain!</string>
+    <string name="e0027" id="2030" flag="0">Ayo hancurkan tumpukan shale ini agar Yvaine tidak curiga.</string>
+    <string name="e0028" id="2040" flag="0">Kita akan menyelundupkan peringatan kepada sekutu kita setelahnya.</string>
+    <string name="e0029" id="2050" flag="0">Kukira Yvaine akan lebih halus dari ini.</string>
+    <string name="e0030" id="2060" flag="0">Jelas, dia tidak lagi puas hanya mempekerjakan kita sampai mati.</string>
+    <string name="e0031" id="2070" flag="0">Kita harus membebaskan sesama tahanan dan lolos ke tingkat atas!</string>
+    <string name="e0032" id="2080" flag="0">Saatnya merebut kebebasan kita adalah sekarang!</string>
+    <string name="e0033" id="2085" flag="0">Kedengarannya seseorang dalam kesulitan di utara -- ayo bergerak!</string>
+    <string name="e0034" id="2090" flag="0">Longtooth! Aku tidak menyangka menemukanmu di sini!</string>
+    <string name="e0035" id="2100" flag="0">Kau bebas sekarang -- dan aku butuh bantuanmu, kawan lama.</string>
+    <string name="e0036" id="2110" flag="0">Saatnya menunjukkan kepada Lotus kemampuan kita.</string>
+    <string name="e0037" id="2120" flag="0">Apa kau siap bertempur di sisiku?</string>
+    <string name="e0038" id="2130" flag="0">Aku Grayback, pemimpin Klan Wolf. Panggil aku 'budak' lagi, dan kematian akan jadi jawabanmu!</string>
+    <string name="e0039" id="2140" flag="0">Dia akan menjemput para prajuritnya.</string>
+    <string name="e0040" id="2150" flag="0">Kita harus mengumpulkan kawan-kawan kita di tambang atas. Ikuti aku!</string>
+    <string name="e0041" id="2160" flag="0">Apa yang kau lakukan di bawah sini?</string>
+    <string name="e0042" id="2170" flag="0">Berhenti mengoceh. Berapa banyak budak yang dipenjara di bawah sini?</string>
+    <string name="e0043" id="2180" flag="0">Kau terlalu menyedihkan untuk dibunuh. Pergi dari sini.</string>
+    <string name="e0044" id="2190" flag="0">Kau dengar itu? Kita harus menyelamatkan kesepuluh budak sebelum melarikan diri…</string>
+    <string name="e0045" id="2200" flag="0">Dua prajurit bebas, delapan lagi…</string>
+    <string name="e0046" id="2210" flag="0">Itu separuh dari mereka…kita harus terus mencari!</string>
+    <string name="e0047" id="2220" flag="0">Tinggal tiga anggota Klan Wolf lagi untuk ditemukan, dan kita bisa meninggalkan lubang ini…</string>
+    <string name="e0048" id="2230" flag="0">Hanya tersisa satu tahanan -- sekarang di mana dia?</string>
+    <string name="e0049" id="2240" flag="0">Itu saudara tawanan terakhir kita -- ayo menuju tambang atas.</string>
+    <string name="e0050" id="2250" flag="0">Tetap waspada. Yvaine tidak akan membiarkan kita lolos dari kedalaman ini tanpa perlawanan!</string>
+    <string name="e0051" id="2260" flag="0">Longtooth telah gugur! Perjuangan kita terasa tanpa harapan sekarang...</string>
+    <string name="e0052" id="3000" flag="0">Untuk menjatuhkan Lotus, kita akan membutuhkan kekuatan setiap anggota Klan Wolf.</string>
+    <string name="e0053" id="3010" flag="0">Kita harus memutus rantai mereka sebelum pasukan Yvaine tiba!</string>
+    <string name="e0054" id="3015" flag="0">Ya, kita akan membutuhkan Pitch Slinger untuk membakarnya dari jarak aman.</string>
+    <string name="e0055" id="3020" flag="0">Aku terkejut tidak ada Pitch Slinger yang dikurung di dekat sini...</string>
+    <string name="e0056" id="3030" flag="0">Pukul tuas itu, dan kita akan tahu.</string>
+    <string name="e0057" id="3035" flag="0">Terkunci…mungkin Sledger bisa mendobrak pintunya.</string>
+    <string name="e0058" id="3038" flag="0">Pitch Slinger kita seharusnya bisa membakar gas itu dari kejauhan.</string>
+    <string name="e0059" id="3040" flag="0">Minggir. Urusan kami dengan Lotus.</string>
+    <string name="e0060" id="3050" flag="0">Terlalu banyak Klan Wolf yang masih terbelenggu rantai.</string>
+    <string name="e0061" id="3060" flag="0">Selama mereka tetap di sini, aku pun harus tetap di sini.</string>
+    <string name="e0062" id="3070" flag="0">Tapi ada tambang lain, dan budak lain. Kita akan membutuhkan bantuan mereka juga.</string>
+    <string name="e0063" id="3080" flag="0">Kau harus mencapai tambang lain dan mengumpulkan mereka untuk berperang, Longtooth.</string>
+    <string name="e0064" id="3090" flag="0">Aku akan tinggal dan membebaskan yang lain.</string>
+    <string name="e0065" id="3100" flag="0">Itulah sebabnya kau harus menyebarkan kabar pemberontakan kita.</string>
+    <string name="e0066" id="3110" flag="0">Kita akan membutuhkan seluruh kekuatan Klan Wolf untuk menang.</string>
+    <string name="e0067" id="3120" flag="0">Kalau begitu aku akan mati sebagai prajurit.</string>
+    <string name="e0068" id="3130" flag="0">Aku tahu kau tidak akan melakukannya.</string>
+    <string name="e0069" id="3140" flag="0">Dan kau tetap segemuk dulu.</string>
+    <string name="e0070" id="3150" flag="0">Lepaskan rantaimu, saudara-saudara! Klanmu sedang berperang!</string>
+    <string name="e0071" id="3160" flag="0">Budo, kau babi! Kau akan membayar ini!</string>
+    <string name="e0072" id="3165" flag="0">Saudara-saudaraku yang malang dan bodoh…</string>
+    <string name="e0073" id="3167" flag="0">Maaf aku tidak bisa menyelamatkanmu.</string>
+    <string name="e0074" id="3200" flag="0">Dinding sihir lagi -- tapi tidak ada tuasnya!</string>
+    <string name="e0075" id="3210" flag="0">Pasti ada di sisi lain…</string>
+    <string name="e0076" id="3220" flag="0">Mungkin Digger bisa menggali terowongan di bawah penghalang ini dan menemukan pengendalinya.</string>
+    <string name="e0077" id="3300" flag="0">Kita telah menyelamatkan seorang Digger! Kita akan bisa menggali terowongan di bawah rintangan sekarang…</string>
+    <string name="e0078" id="3400" flag="0">Sledger bisa mendobrak sel ini dalam sekejap…</string>
+    <string name="e0079" id="4000" flag="0">Semuanya, lari ke pintu keluar! Kita tidak boleh membiarkan Lotus menjebak kita di sini!</string>
+    <string name="e0080" id="4010" flag="0">Kehormatan, dari seorang Lotus? Itu akan jadi yang pertama.</string>
+    <string name="e0081" id="4020" flag="0">Klanku akan membalaskan dendamku!</string>
+    <string name="e0082" id="4040" flag="0">Apa…? Yvaine!</string>
+    <string name="e0083" id="4050" flag="0">Dia merencanakan sesuatu. Aku harus menemukan jalan keluar lain!</string>
+    <string name="e0084" id="4060" flag="0">Sepertinya lubang udara tua ini bisa dibuka lagi.</string>
+    <string name="e0085" id="4070" flag="0">Andai saja para Sledger ada di sisiku!</string>
+    <string name="e0086" id="4080" flag="0">Aku belum pernah melihat bagian tambang ini sebelumnya…</string>
+    <string name="e0087" id="4090" flag="0">Itu Shalery tersembunyi dan beberapa pekerja! Salam, saudara-saudara Wolf!</string>
+    <string name="e0088" id="4100" flag="0">Ini penemuan yang luar biasa -- aku akan bisa menempa baju zirah dengan alat-alat ini.</string>
+    <string name="e0089" id="4110" flag="0">Luar biasa! Dengan perlindungan seperti ini, aku bisa menghadapi seluruh pasukan Lotus!</string>
+    <string name="e0090" id="4120" flag="0">Tapi kita perlu mencari lebih banyak makanan untuk menempa lebih banyak baju zirah.</string>
+    <string name="e0091" id="4130" flag="0">Sial, gas beracun itu lagi…kita perlu membuka jalan dengan api.</string>
+    <string name="e0092" id="4140" flag="0">Aku tidak melihat tuas di mana pun…kita akan butuh Digger untuk menggali terowongan di bawah penghalang ini.</string>
+    <string name="e0093" id="4170" flag="0">Kita telah menghabiskan tujuh tahun di tambang ini.</string>
+    <string name="e0094" id="4180" flag="0">Apa pun yang terjadi, kita takkan pernah memakai rantai lagi!</string>
+    <string name="e0095" id="4190" flag="0">Kita tidak seharusnya memberi Digger kita Shale Armor…mereka akan terlalu gemuk untuk menggali!</string>
+    <string name="e0096" id="5000" flag="0">Belum, tapi waktu kita sedikit…</string>
+    <string name="e0097" id="5010" flag="0">Bahkan sekarang, Yvaine pasti sedang mengumpulkan pasukannya untuk memusnahkan kita.</string>
+    <string name="e0098" id="5020" flag="0">Longtooth akan membawa bala bantuan dari tambang shale lainnya.</string>
+    <string name="e0099" id="5030" flag="0">Kita harus mencapai menara sinyal di atas kita.</string>
+    <string name="e0100" id="5035" flag="0">Kalau Pitch Slinger kita memanjat menara itu, Longtooth akan melihat apinya dan langsung menuju kita.</string>
+    <string name="e0101" id="5040" flag="0">Hati-hati! Kita tidak punya cara lain untuk menyalakan api sinyal.</string>
+    <string name="e0102" id="5050" flag="0">Kalau kau dibunuh Lotus, Longtooth takkan pernah sampai ke kita tepat waktu!</string>
+    <string name="e0103" id="5055" flag="0">Api itu seharusnya terlihat bermil-mil jauhnya. Ada tanda-tanda sekutu kita?</string>
+    <string name="e0104" id="5060" flag="0">Longtooth punya keberanian besar...aku tahu dia tidak akan mengecewakan kita.</string>
+    <string name="e0105" id="5070" flag="0">Apa kau melihat hal lain? Kita harus tahu apa yang direncanakan Yvaine.</string>
+    <string name="e0106" id="5080" flag="0">Di situlah Yvaine akan berada…dan mungkin totem suci kita juga.</string>
+    <string name="e0107" id="5090" flag="0">Pertama kita akan menuju barat daya dan membebaskan para budak di kota.</string>
+    <string name="e0108" id="5100" flag="0">Lotus akan membalas dendam atas kemenangan kita -- tidak boleh ada yang tertinggal.</string>
+    <string name="e0109" id="5200" flag="0">Kalau begitu kita akan menerobos benteng itu dan mendapat jawaban dari Yvaine!</string>
+    <string name="e0110" id="5210" flag="0">Aku belum pernah melihatmu di tambang, saudara Wolf.</string>
+    <string name="e0111" id="5220" flag="0">Kau telah memburu Lotus selama ini? Luar biasa!</string>
+    <string name="e0112" id="5225" flag="0">Maukah kau bertarung bersama kami, dan membantu kami memulihkan kebebasan Klan Wolf?</string>
+    <string name="e0113" id="5227" flag="0">Kalau begitu kau diterima di sisiku, kawan Wildeye.</string>
+    <string name="e0114" id="5230" flag="0">Bersama, kita akan menunjukkan pada Yvaine pembalasan Wolf!</string>
+    <string name="e0115" id="5240" flag="0">Aku bisa melihat tuas pengendalinya dari sini, tapi hanya Longtooth yang bisa mengenainya dari jarak ini!</string>
+    <string name="e0116" id="5250" flag="0">Yvaine telah menyegel celah gunung untuk memperlambat kita…kita akan membutuhkan senjata tumpul untuk menerobos.</string>
+    <string name="e0117" id="5260" flag="0">Dengan senjata tumpul, kita bisa menghancurkan runtuhan batu ini dan mengejutkan Yvaine!</string>
+    <string name="e0118" id="5270" flag="0">Cukup. Kejahatanmu berakhir di sini.</string>
+    <string name="e0119" id="5280" flag="0">Tidak ada teka-teki lagi! Apa yang kau lakukan dengan Skull itu?</string>
+    <string name="e0120" id="5300" flag="0">Lemparan bagus, kawan lama!</string>
+    <string name="e0121" id="5400" flag="0">Pitch Slinger kita harus memanjat menara ini dan memberi sinyal kepada Longtooth…</string>
+    <string name="e0122" id="5500" flag="0">Tanpa api Pitch Slinger, kita tidak bisa memberi Longtooth sinyal!</string>
+    <string name="e0123" id="6000" flag="0">Apa yang terjadi di sini?</string>
+    <string name="e0124" id="6010" flag="0">Bawa kami ke sana segera.</string>
+    <string name="e0125" id="6020" flag="0">Kita akan mengalahkan para Penyihir pembunuh ini dan menyelamatkan Gaihla!</string>
+    <string name="e0126" id="6030" flag="0">Kau pasti Utara.</string>
+    <string name="e0127" id="6040" flag="0">Gaihla masih hidup? Di mana kau menyembunyikannya?</string>
+    <string name="e0128" id="6050" flag="0">Akan kutanya sekali lagi -- di mana Gaihla dipenjara?</string>
+    <string name="e0129" id="6060" flag="0">Kalau kau membantu kami menemukannya, akan kubiarkan kau pergi.</string>
+    <string name="e0130" id="6070" flag="0">Kau membuatku jijik. Pergi dari hadapanku.</string>
+    <string name="e0131" id="6080" flag="0">Wildeye, bisakah kau menemukan laboratorium ini?</string>
+    <string name="e0132" id="6100" flag="0">Forest Temple telah hancur…kita gagal melindungi Orde Druidess.</string>
+    <string name="e0133" id="8000" flag="0">Apa? Aku tidak mengerti sepatah kata pun dari itu!</string>
+    <string name="e0134" id="8010" flag="0">Menurutmu dia telah dibunuh?</string>
+    <string name="e0135" id="8020" flag="0">Kalau begitu kita harus terus mencari.</string>
+    <string name="e0136" id="8030" flag="0">Aku akan ke arah ini…kalian berdua terus mengintai ke arah lain.</string>
+    <string name="e0137" id="8040" flag="0">Hati-hati!</string>
+    <string name="e0138" id="8050" flag="0">Butuh bantuan, Wildeye?</string>
+    <string name="e0139" id="8060" flag="0">Maaf membuatmu menunggu.</string>
+    <string name="e0140" id="8070" flag="0">Kau tidak akan lari dari benda-benda itu, kan?</string>
+    <string name="e0141" id="8080" flag="0">Ayo pergi ke tempat yang lebih aman. Kita punya banyak hal untuk dibahas.</string>
+    <string name="e0142" id="8100" flag="0">Monster itu mengorbankan dirinya untuk kami…</string>
+    <string name="e0143" id="8110" flag="0">Kita akan membawanya ke Keep kita, dan mencoba menyadarkannya.</string>
+    <string name="e0144" id="9000" flag="0">Tepi danau hanya sedikit lebih jauh. Wildeye menunggu kita di sana.</string>
+    <string name="e0145" id="9010" flag="0">Aku tahu.</string>
+    <string name="e0146" id="9020" flag="0">Badai salju Yvaine membunuh tanah ini. Saat tanah ini mati, begitu pula Gaihla.</string>
+    <string name="e0147" id="9030" flag="0">Apa kau menemukan tempat berlindung di dekat sini?</string>
+    <string name="e0148" id="9040" flag="0">Dengan kata lain, ini jebakan.</string>
+    <string name="e0149" id="9050" flag="0">Kita tidak punya banyak pilihan…ayo periksa.</string>
+    <string name="e0150" id="9055" flag="0">Wildeye, bawa Gaihla memutari sisi selatan danau, di mana lebih aman.</string>
+    <string name="e0151" id="9060" flag="0">Aku akan mengintai jalan utama dan menemuimu di Monastery.</string>
+    <string name="e0152" id="9070" flag="0">Jadi kau di balik penyergapan konyol ini.</string>
+    <string name="e0153" id="9080" flag="0">Siapa kau? Kau tidak berpakaian seperti Biksu.</string>
+    <string name="e0154" id="9090" flag="0">Tao, maukah kau membantu kami menghancurkan Yvaine?</string>
+    <string name="e0155" id="9100" flag="0">Kita telah membuka gerbangnya! Berkumpul padaku, para Wolf!</string>
+    <string name="e0156" id="9110" flag="0">Itu seharusnya membereskan salah satu penghalangnya…</string>
+    <string name="e0157" id="9120" flag="0">Penghalang terakhir seharusnya sudah runtuh -- ayo bergerak!</string>
+    <string name="e0158" id="10000" flag="0">Taro, badai salju ini adalah sihir Yvaine -- kami juga di sini untuk menghentikannya.</string>
+    <string name="e0159" id="10010" flag="0">Dia anak sombong, tapi kita tidak boleh membunuhnya -- ayahnya terlalu berkuasa.</string>
+    <string name="e0160" id="10020" flag="0">Kurasa tidak ada jalan lain melewati orang bodoh itu.</string>
+    <string name="e0161" id="10030" flag="0">Saat kita telah membereskan para Penjaganya, Pangeran akan mendengarkan lebih saksama!</string>
+    <string name="e0162" id="10040" flag="0">Kau belum mati.</string>
+    <string name="e0163" id="10050" flag="0">Pulanglah ke ayahmu. Katakan padanya Klan Wolf bukan penyebab badai salju ini.</string>
+    <string name="e0164" id="10060" flag="0">Biar kukatakan begini: kalau aku menginginkan perang dengan Kekaisaran Serpent, aku akan membunuhmu sekarang.</string>
+    <string name="e0165" id="10070" flag="0">Yang kuinginkan hanyalah menyelesaikan urusan kita dengan Yvaine sebelum kita semua membeku sampai mati.</string>
+    <string name="e0166" id="10080" flag="0">Kenapa tidak biarkan kami lewat, dan bilang pada ayahmu bahwa kau menghentikan badai salju itu sendiri?</string>
+    <string name="e0167" id="10090" flag="0">Kalau begitu kau bisa bilang pada Tuan Oja bahwa kau membunuh pemberontak Wolf yang jahat sendirian.</string>
+    <string name="e0168" id="10100" flag="0">Kalau saudaramu punya akal sedikit saja, dia akan hidup lebih lama darimu, Pangeran kecil.</string>
+    <string name="e0169" id="10200" flag="0">Itu satu sarang ular lagi yang berkurang untuk mengganggu kita.</string>
+    <string name="e0170" id="10300" flag="0">Kita sebaiknya menemukan Akademi terakhir…Taro akan segera menemukan hasil kerja kita.</string>
+    <string name="e0171" id="11000" flag="0">Aku yakin Yvaine tahu kita telah mengalahkan Issyl, Koril, dan Taro.</string>
+    <string name="e0172" id="11010" flag="0">Dia akan mengumpulkan kekuatannya untuk pertempuran terakhir.</string>
+    <string name="e0173" id="11020" flag="0">Entah Yvaine atau Lord of the Wolves harus mati hari ini.</string>
+    <string name="e0174" id="11030" flag="0">Mereka akan jatuh ketika kota-kotanya hancur. Dia tidak bisa memberi mereka tenaga sendirian.</string>
+    <string name="e0175" id="11040" flag="0">Tidak kalau dia berniat mempertahankan badai ini juga.</string>
+    <string name="e0176" id="11050" flag="0">Bahkan dewa pun bisa mati. Ayo, kita punya pekerjaan.</string>
+    <string name="e0177" id="11060" flag="0">Kau adalah...aku akan turun ke sana sendirian.</string>
+    <string name="e0178" id="11065" flag="0">Aku tidak tahu apakah kita bisa mengalahkan Yvaine -- tidak saat dia menggunakan totem itu.</string>
+    <string name="e0179" id="11070" flag="0">Kalau aku bisa memenangkan pertempuran ini, akan kulakukan.</string>
+    <string name="e0180" id="11080" flag="0">Kalau aku ditakdirkan mati, kalian berdua harus bertahan untuk memerintah para Wolf.</string>
+    <string name="e0181" id="11090" flag="0">Dengan nalurimu dan kecerdikan Longtooth, aku yakin Klan kita akan bertahan.</string>
+    <string name="e0182" id="11100" flag="0">Akan kucoba.</string>
+    <string name="e0183" id="11200" flag="0">Kita telah melumpuhkan rangkaian penghalang pertama…</string>
+    <string name="e0184" id="11205" flag="0">Kita harus menekan serangan kita ke kota-kota di atas!</string>
+    <string name="e0185" id="11210" flag="0">Satu lagi penghalang Yvaine telah runtuh.</string>
+    <string name="e0186" id="11220" flag="0">Itu seharusnya membereskan satu penghalang lagi.</string>
+    <string name="e0187" id="11300" flag="0">Kita telah membuka jalan ke benteng Yvaine! Kita harus bergegas!</string>
+    <string name="e0188" id="12000" flag="0">Baiklah, Yvaine…di mana kau bersembunyi?</string>
+    <string name="e0189" id="12010" flag="0">Perbudakan, perang, musim dingin…semua kejahatanmu akan segera berakhir.</string>
+    <string name="e0190" id="12015" flag="0">Keamanan bukanlah kebebasan.</string>
+    <string name="e0191" id="12020" flag="0">Apa yang terjadi padamu?</string>
+    <string name="e0192" id="12030" flag="0">Tengkorak White Wolf telah menghancurkan pikiranmu, Yvaine.</string>
+    <string name="e0193" id="12040" flag="0">Membunuhmu akan jadi tindakan belas kasihan.</string>
+    <string name="e0194" id="13010" flag="0">Apa, dan melanggar perintahku?</string>
+    <string name="e0195" id="13020" flag="0">Kau masih punya banyak yang harus dipelajari, kawanku!</string>
+    <string name="e0196" id="13030" flag="0">Terima kasih sudah percaya padaku.</string>
+    <string name="e0197" id="13040" flag="0">Saat Yvaine mati, dia melepaskan kekuatan penuh Tengkorak White Wolf.</string>
+    <string name="e0198" id="13050" flag="0">Kukira ledakan itu akan menghancurkan kita berdua, tapi aku tidak merasakan sakit sama sekali.</string>
+    <string name="e0199" id="13055" flag="0">Yvaine dan totem yang rusak itu kini tidak lain hanyalah abu.</string>
+    <string name="e0200" id="13060" flag="0">Bukan takdirku mati hari ini.</string>
+    <string name="e0201" id="13070" flag="0">Saat dia melakukannya, para Wolf akan siap menghadapinya.</string>
+    <string name="e0202" id="20000" flag="0">Mmm…beras.</string>
+    <string name="e0203" id="91010" flag="0">Dahulu kala, kehidupan Klan Wolf lebih baik.</string>
+    <string name="e0204" id="91020" flag="0">Nenek moyang kami hidup di pulau yang jauh, dalam damai dan harmoni.</string>
+    <string name="e0205" id="91030" flag="0">Mereka merawat tanah itu, dan tanah itu memberi mereka semua yang mereka butuhkan.</string>
+    <string name="e0206" id="91040" flag="0">Segalanya sederhana dan baik…</string>
+    <string name="e0207" id="91050" flag="0">…sampai badai datang, dan menenggelamkan surga kami.</string>
+    <string name="e0208" id="91060" flag="0">Sihir sederhana nenek moyang kami tak berdaya menghentikan kehancuran itu.</string>
+    <string name="e0209" id="91070" flag="0">Mereka hanya tahu bahwa mereka harus kabur…atau binasa.</string>
+    <string name="e0210" id="91080" flag="0">Mereka tidak pernah memahami bencana yang hampir menghancurkan mereka.</string>
+    <string name="e0211" id="91090" flag="0">Di belahan dunia lain, pendiri Klan Serpent menggunakan Orb-nya untuk membentuk ulang dunia.</string>
+    <string name="e0212" id="91100" flag="0">Tindakan putus asa itu mengganggu keseimbangan alam, dan menghancurkan rumah kami.</string>
+    <string name="e0213" id="91110" flag="0">Tapi bagaimana leluhur kita bisa membayangkan sumber masalah mereka?</string>
+    <string name="e0214" id="91120" flag="0">Dan bagaimana mereka bisa menebak ke mana doa putus asa mereka akan membawa mereka?</string>
+    <string name="e0215" id="91130" flag="0">Menggunakan totem paling suci klan kami, Tengkorak White Wolf, Orde Druidess kami menyelamatkan kami dari kematian.</string>
+    <string name="e0216" id="91140" flag="0">Totem itu membawa kami ke sini, ke tanah Kekaisaran Serpent.</string>
+    <string name="e0217" id="91150" flag="0">Bersyukur atas keselamatan kami, kami membangun kembali kota dan hidup kami.</string>
+    <string name="e0218" id="91160" flag="0">Tetangga baru kami, Serpent yang licik dan Lotus yang berhati dingin, menyambut kami sebagai sekutu dan menjanjikan keselamatan.</string>
+    <string name="e0219" id="91170" flag="0">Sayangnya, kami memercayai mereka.</string>
+    <string name="e0220" id="91180" flag="0">Selama bergenerasi, Klan kami berusaha kembali ke kehidupan sederhana yang ditinggalkannya.</string>
+    <string name="e0221" id="91190" flag="0">Jumlah kami perlahan pulih, dan desa-desa kami tumbuh dan berkembang.</string>
+    <string name="e0222" id="91200" flag="0">Segalanya terasa sederhana dan baik lagi…</string>
+    <string name="e0223" id="91210" flag="0">Sampai bencana baru menimpa rakyat kami -- bencana pengkhianatan dan api.</string>
+    <string name="e0224" id="91220" flag="0">Lord Zymeth dari Klan Lotus membuat kesepakatan dengan kaisar Serpent yang berkhianat, dan menyerang kami secara tiba-tiba.</string>
+    <string name="e0225" id="91230" flag="0">Serpent memalingkan muka selagi Lotus membantai petani kami dan membakar rumah kami.</string>
+    <string name="e0226" id="91240" flag="0">Seperti saudara-saudaraku yang lain, aku bertempur untuk menyelamatkan Klan kami, dan aku tidak bisa.</string>
+    <string name="e0227" id="91250" flag="0">Para penyintas pertempuran itu telah menjadi budak di tambang shale Lotus sejak saat itu.</string>
+    <string name="e0228" id="91260" flag="0">Selama tujuh tahun, kami bekerja dan mati untuk membuat Lotus kaya.</string>
+    <string name="e0229" id="91270" flag="0">Majikan budak Lotus, Nyonya Yvaine, memerintah Klan kami dengan ketakutan.</string>
+    <string name="e0230" id="91280" flag="0">Dia percaya kita telah kehilangan kemampuan bermimpi tentang kebebasan.</string>
+    <string name="e0231" id="91290" flag="0">Dia salah.</string>
+    <string name="e0232" id="91300" flag="0">Aku Grayback, pewaris terakhir takhta Klan Wolf.</string>
+    <string name="e0233" id="91310" flag="0">Selama tujuh tahun, aku telah melatih sesama penambang dalam seni berperang.</string>
+    <string name="e0234" id="91320" flag="0">Palu, beliung, dan batu adalah senjata kami…itu, dan kemarahan kami yang tak berujung.</string>
+    <string name="e0235" id="91330" flag="0">Bencana ketiga akan datang -- bencana bagi para pembunuh yang berani melawan kami.</string>
+    <string name="e0236" id="91340" flag="0">Sebentar lagi, Klan Wolf akan bangkit kembali.</string>
+    <string name="e0237" id="92020" flag="0">Itu Skull of the White Wolf -- peninggalan roh penjaga klan kami.</string>
+    <string name="e0238" id="92030" flag="0">Sampai perang kami melawan Lotus, itu adalah harta terbesar kami.</string>
+    <string name="e0239" id="92040" flag="0">Hanya Gaihla dan Orde Druidess-nya yang tahu cara memanfaatkan kekuatannya.</string>
+    <string name="e0240" id="92045" flag="0">Kalau mereka masih hidup, mungkin mereka bisa memberi tahu kita cara menghentikan Totem itu.</string>
+    <string name="e0241" id="92050" flag="0">Tapi mereka mati dalam pertempuran terakhir.</string>
+    <string name="e0242" id="92060" flag="0">Bagaimana bisa begitu?</string>
+    <string name="e0243" id="92070" flag="0">Kalau begitu kita harus menemukannya.</string>
+    <string name="e0244" id="92080" flag="0">Kumpulkan pasukan -- kita berangkat sekarang juga.</string>
+    <string name="e0245" id="92090" flag="0">Satu lagi orang pemberani telah gugur.</string>
+    <string name="e0246" id="92095" flag="0">Semoga dia menemukan kebebasan.</string>
+    <string name="e0247" id="92100" flag="0">Kau benar…kita sebaiknya terus bergerak.</string>
+    <string name="e0248" id="93000" flag="0">Musuh Lotus mana pun diterima di perkemahanku.</string>
+    <string name="e0249" id="93010" flag="0">Shale Lord bertarung bersama kami.</string>
+    <string name="e0250" id="93020" flag="0">Kalau begitu akan kuambil Tengkorak White Wolf darinya.</string>
+    <string name="e0251" id="93030" flag="0">Yvaine akan menungguku…aku tidak akan meminta siapa pun dari kalian mengikutiku ke dalam jebakannya.</string>
+    <string name="e0252" id="93040" flag="0">Kau tidak perlu memanggilku begitu…</string>
+    <string name="e0253" id="93050" flag="0">Terima kasih, teman-temanku.</string>
+</resources>

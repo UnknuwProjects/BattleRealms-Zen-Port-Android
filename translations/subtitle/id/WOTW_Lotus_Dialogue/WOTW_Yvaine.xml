@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Luar biasa! Lebih banyak mata-mata!</string>
+    <string name="e0001" id="1015" flag="0">Lalu yang berbulu itu? Apa yang mau kau katakan untuk membela dirimu?</string>
+    <string name="e0002" id="1020" flag="0">Bah! Seharusnya kubunuh kau hanya karena kebodohanmu!</string>
+    <string name="e0003" id="1030" flag="0">Di sisi lain, kalau kubunuh setiap Wolf bodoh, tambang ini jadi milikku sendiri.</string>
+    <string name="e0004" id="1040" flag="0">Lakukan persis seperti yang kukatakan, dan mungkin kubiarkan kau hidup.</string>
+    <string name="e0005" id="2000" flag="0">Selamat datang di tambang dalam. Kau akan makan, tidur, dan bekerja di sini sekarang.</string>
+    <string name="e0006" id="2010" flag="0">Hanya ada satu hukuman untuk perilaku buruk di bawah sini: Shale Spider.</string>
+    <string name="e0007" id="2020" flag="0">Mereka bertelur di daging hidup, dan selalu lapar akan teman baru.</string>
+    <string name="e0008" id="2030" flag="0">Kalau shale itu belum hancur saat aku kembali, kau akan bertemu mereka langsung!</string>
+    <string name="e0009" id="2040" flag="0">Apa ini? Berani-beraninya kau melanggar perintahku, budak?</string>
+    <string name="e0010" id="2050" flag="0">Dan kalau aku selesai denganmu, kau akan memohon kematian, anak serigala kecil!</string>
+    <string name="e0011" id="2060" flag="0">Singkirkan tangan kotormu dariku!</string>
+    <string name="e0012" id="2070" flag="0">Kau akan membayar pengkhianatan ini!</string>
+    <string name="e0013" id="4000" flag="0">Masih dengan permainanmu, sayang…Grayback, bukan?</string>
+    <string name="e0014" id="4010" flag="0">Ini pertama kalinya aku repot-repot mengingat salah satu nama primitifmu.</string>
+    <string name="e0015" id="4020" flag="0">Kau seharusnya merasa terhormat.</string>
+    <string name="e0016" id="4030" flag="0">Cukup!</string>
+    <string name="e0017" id="4040" flag="0">Aku punya kehormatan lain untukmu, anak serigala yang menyusahkan.</string>
+    <string name="e0018" id="4050" flag="0">Aku tadinya berencana memberi makan tubuhmu kepada laba-laba saja.</string>
+    <string name="e0019" id="4060" flag="0">Tapi jenazah Grayback pantas mendapat makam yang jauh lebih mulia!</string>
+    <string name="e0020" id="4070" flag="0">Kau tidak akan pernah meninggalkan tambang ini, budak!</string>
+    <string name="e0021" id="4090" flag="0">Klanmu akan membeku padat sebelum kau bahkan bisa mati kelaparan!</string>
+    <string name="e0022" id="5000" flag="0">Nah, Grayback, ini benar-benar tidak bisa ditoleransi.</string>
+    <string name="e0023" id="5005" flag="0">Aku menghargai lelucon yang bagus, tapi kau benar-benar harus mati sekarang.</string>
+    <string name="e0024" id="5010" flag="0">Oh, aku ingat…aku hanya tidak peduli.</string>
+    <string name="e0025" id="5020" flag="0">Badut yang berani sekali. Kau akan masuk ke jebakan apa pun, bukan, Grayback?</string>
+    <string name="e0026" id="5030" flag="0">Ngomong-ngomong, kau tidak akan menemukan totem Klanmu di sini.</string>
+    <string name="e0027" id="5040" flag="0">Tengkorak White Wolf beristirahat dengan aman di bentengku…</string>
+    <string name="e0028" id="5050" flag="0">…dan mantra korupsiku telah mulai mengubah kekuatannya.</string>
+    <string name="e0029" id="5060" flag="0">Tidakkah kau merasakan dinginnya udara, anak serigala kecil?</string>
+    <string name="e0030" id="5065" flag="0">Aku ingin sekali menjelaskan, tapi kau tidak akan hidup cukup lama untuk peduli.</string>
+    <string name="e0031" id="5070" flag="0">Kematian adalah satu-satunya kebebasan yang akan pernah kau temukan.</string>
+    <string name="e0032" id="5080" flag="0">Selamat tinggal, Grayback.</string>
+    <string name="e0033" id="12000" flag="0">Pertempuran yang panjang, ya, Grayback?</string>
+    <string name="e0034" id="12010" flag="0">Begitu banyak pembunuhan! Kurasa Klan Wolf-mu lebih aman di tambangku.</string>
+    <string name="e0035" id="12020" flag="0">Bagaimana dengan kematian? Apa itu yang kau sebut kebebasan?</string>
+    <string name="e0036" id="12030" flag="0">Totemmu lebih kuat daripada yang kuduga.</string>
+    <string name="e0037" id="12040" flag="0">Ia telah…mengubahku, sama seperti aku telah mengubahnya.</string>
+    <string name="e0038" id="12050" flag="0">Aku telah terlahir kembali, Grayback! Terlahir kembali sebagai dewi!</string>
+    <string name="e0039" id="12060" flag="0">Ya, aku marah sekarang.</string>
+    <string name="e0040" id="12070" flag="0">Tapi kegilaan bukan satu-satunya sumber kekuatanku!</string>
+    <string name="e0041" id="12080" flag="0">Seluruh sihir Klan Wolf terikat padaku oleh Orb of Corruption ini.</string>
+    <string name="e0042" id="12090" flag="0">Kau tidak akan pernah mengalahkanku selagi aku memegang kekuatan White Wolf!</string>
+    <string name="e0043" id="12100" flag="0">Aku tidak butuh kekuatan Totem-mu, Grayback!</string>
+    <string name="e0044" id="12110" flag="0">Kalau harus, akan kubunuh kau dengan tangan kosong!</string>
+    <string name="e0045" id="12120" flag="0">Tidak…!</string>
+</resources>

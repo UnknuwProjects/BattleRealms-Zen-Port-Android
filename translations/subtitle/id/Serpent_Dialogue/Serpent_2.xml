@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Lord Kenji...</string>
+    <string name="e0001" id="220" flag="0">Aku...harus memperingatkanmu, Tuan...</string>
+    <string name="e0002" id="230" flag="0">Kita dikhianati...</string>
+    <string name="e0003" id="240" flag="0">Bahkan sekarang, dia datang untukmu...</string>
+    <string name="e0004" id="250" flag="0">Wolf...dia telah bergabung dengan Wolf...</string>
+    <string name="e0005" id="260" flag="0">Sepertinya bandit yang disewa Lord Shinja.</string>
+    <string name="e0006" id="270" flag="0">Biarkan saja mereka - mereka tidak berbahaya.</string>
+    <string name="e0007" id="280" flag="0">...Barat.</string>
+    <string name="e0008" id="290" flag="0">Aku akan bicara!  Dia di selatan!</string>
+    <string name="e0009" id="300" flag="0">Hei...kemari.</string>
+    <string name="e0010" id="310" flag="0">Akan kuberitahu kau cara mulai membangun kekaisaranmu.</string>
+    <string name="e0011" id="320" flag="0">Ini Sperri, salah satu petani kurus yang kita tangkap dalam perjalanan ke sini.</string>
+    <string name="e0012" id="330" flag="0">Pilih dia.</string>
+    <string name="e0013" id="340" flag="0">Ikon-ikon di bagian bawah layar menunjukkan apa yang bisa Anda bangun.</string>
+    <string name="e0014" id="350" flag="0">Anda hanya bisa membangun gubuk petani sekarang - yang lain belum bisa dibangun.</string>
+    <string name="e0015" id="360" flag="0">Selain itu, ingatlah bahwa kau hanya bisa membangun di tanah yang datar.</string>
+    <string name="e0016" id="370" flag="0">Pilih gubuk petani, lalu klik kanan di tempat kau ingin petani membangunnya.</string>
+    <string name="e0017" id="380" flag="0">Ingat, klik kiri memilih, dan klik kanan melakukan tindakan.</string>
+    <string name="e0018" id="400" flag="0">Hei lihat!  Peasant baru!</string>
+    <string name="e0019" id="410" flag="0">Ayo suruh yang ini mengambilkan makanan untuk kita.</string>
+    <string name="e0020" id="420" flag="0">Ini sedikit beras.</string>
+    <string name="e0021" id="430" flag="0">Beras adalah mata uang negeri ini.</string>
+    <string name="e0022" id="440" flag="0">Anda menggunakannya setiap kali membangun sesuatu atau melatih seseorang.</string>
+    <string name="e0023" id="450" flag="0">Pilih petani itu, gerakkan pandangan ke ladang beras, dan klik kanan ladangnya.</string>
+    <string name="e0024" id="460" flag="0">Ini akan membuatnya bekerja.</string>
+    <string name="e0025" id="470" flag="0">Beras itu bagus, tapi kita juga akan butuh air!</string>
+    <string name="e0026" id="480" flag="0">Kolam ini cukup.</string>
+    <string name="e0027" id="490" flag="0">Kembali ke peasant itu, pilih dia, lalu klik kanan kolamnya.</string>
+    <string name="e0028" id="500" flag="0">Luar biasa - tanah ini akan jadi milikmu dalam sekejap!</string>
+    <string name="e0029" id="510" flag="0">Aku benar-benar butuh minum...dan kita juga akan butuh lebih banyak prajurit.</string>
+    <string name="e0030" id="520" flag="0">Sepertinya kita butuh kedai minuman.</string>
+    <string name="e0031" id="530" flag="0">Pilih seorang petani.</string>
+    <string name="e0032" id="540" flag="0">Anda bisa membangun kedai sekarang.</string>
+    <string name="e0033" id="550" flag="0">Pilih kedainya, lalu tempatkan.</string>
+    <string name="e0034" id="560" flag="0">Pilih seorang petani dan klik kanan pada kedai - ini akan mengirimnya masuk untuk berlatih.</string>
+    <string name="e0035" id="570" flag="0">Ingat, latihan membutuhkan beras dan air.</string>
+    <string name="e0036" id="580" flag="0">Lihat?  Mudah.</string>
+</resources>

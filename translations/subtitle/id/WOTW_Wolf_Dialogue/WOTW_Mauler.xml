@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="5000" flag="0">Tidak mungkin kita bisa melawan satu pasukan!</string>
+    <string name="e0001" id="5005" flag="0">Tapi bagaimana dia akan menemukan kita?</string>
+    <string name="e0002" id="5010" flag="0">(Sorakan liar)</string>
+    <string name="e0003" id="92000" flag="0">Dingin sekali…</string>
+</resources>
