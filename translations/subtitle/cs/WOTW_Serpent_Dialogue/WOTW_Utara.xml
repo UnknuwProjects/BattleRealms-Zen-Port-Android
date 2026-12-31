@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="6000" flag="0">Můj…ty jsi velký a silný, že?</string>
+    <string name="e0001" id="6010" flag="0">Nikdy jsem nevěděl, že špína může být tak módní doplněk!</string>
+    <string name="e0002" id="6020" flag="0">A ty musíš být ten nový náčelník Vlků, na kterého se Yvaine tak zlobí.</string>
+    <string name="e0003" id="6030" flag="0">Nenávidí tě stejně jako já tu nafoukanou malou Gaihlu!</string>
+    <string name="e0004" id="6040" flag="0">Za dost zlata zabiju kohokoli -- proto si s Yvaine tak dobře rozumíme.</string>
+    <string name="e0005" id="6050" flag="0">Nemohu uvěřit, že požadovala Gaihlu živou! Musel jsem zdvojnásobit svůj obvyklý poplatek!</string>
+    <string name="e0006" id="6060" flag="0">Kde ji nikdy, nikdy, nikdy nenajdeš.</string>
+    <string name="e0007" id="6070" flag="0">Víš, Yvaine mi znovu nabídla dvojnásobný honorář, když přinesu Graybackovu useknutou hlavu.</string>
+    <string name="e0008" id="6080" flag="0">Je čas, abychom si ty a já zahráli natvrdo!</string>
+    <string name="e0009" id="6090" flag="0">Oooh… Líbí se mi muž, který se nebojí zmlátit dámu.</string>
+    <string name="e0010" id="6100" flag="0">Pomoci ti? To je k smíchu.</string>
+    <string name="e0011" id="6110" flag="0">Pokud mě nezabiješ teď, bude to poslední chyba, kterou uděláš.</string>
+    <string name="e0012" id="6120" flag="0">Ugh… jaký nudný osud!</string>
+    <string name="e0013" id="6130" flag="0">Pokud chceš Gaihlu, najdeš to, co z ní zbylo, v laboratoři lorda Sobana.</string>
+    <string name="e0014" id="6140" flag="0">Vsadím se, že ji Soban už rozřezává, aby viděl, jak funguje!</string>
+    <string name="e0015" id="6150" flag="0">Nejspíš skončí jako jedna z jeho zrůd -- to by bylo rozkošné…</string>
+    <string name="e0016" id="6160" flag="0">Znovu si spolu zahrajeme, Graybacku -- a příště budu hrát naostro!</string>
+    <string name="e0017" id="9000" flag="0">Pořád se touláš v zimě, Graybacku?</string>
+    <string name="e0018" id="9010" flag="0">Měl bys mě nechat tě zahřát.</string>
+    <string name="e0019" id="9020" flag="0">Přepadení? Nevím, o čem to mluvíš.</string>
+    <string name="e0020" id="9030" flag="0">Mí přátelé a já ti chceme jen uspořádat oslavu.</string>
+    <string name="e0021" id="9040" flag="0">Oslava lorda Graybacka a jeho úžasných vítězství!</string>
+    <string name="e0022" id="9050" flag="0">Ach, všichni jsou zavření -- byla by škoda zabít tak slibné otroky.</string>
+    <string name="e0023" id="9060" flag="0">Nebudeš mít takové štěstí!</string>
+    <string name="e0024" id="11010" flag="0">Ten slabý princ Taro jim dovolil projít.</string>
+    <string name="e0025" id="11020" flag="0">Někdy si myslím, že je víc ženou než já…</string>
+    <string name="e0026" id="11030" flag="0">I když to znamená neposlechnout prvorozeného syna lorda Ojy?</string>
+    <string name="e0027" id="11040" flag="0">Mmm…ty a já máme stejné koníčky, Budo.</string>
+    <string name="e0028" id="11050" flag="0">Mohli bychom spolu hrát rozkošné hry, kdybys nebyl tak odporný…</string>
+</resources>

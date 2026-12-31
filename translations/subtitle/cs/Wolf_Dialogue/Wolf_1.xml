@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Syn Serpenta nás zatlačuje zpět, pane Graybacku.</string>
+    <string name="e0001" id="220" flag="0">Skončili.</string>
+    <string name="e0002" id="230" flag="0">Zymeth vrhl vše, co měl, proti Serpentholmu.</string>
+    <string name="e0003" id="240" flag="0">To, co zbylo z klanu, je rozptýleno.</string>
+    <string name="e0004" id="250" flag="0">Zvěsti jsou pravdivé.</string>
+    <string name="e0005" id="260" flag="0">Ten temný ho ukradl, než jsme se dostali k tvrzi.</string>
+    <string name="e0006" id="270" flag="0">...Orb Serpenta.</string>
+    <string name="e0007" id="280" flag="0">Mám tě.</string>
+    <string name="e0008" id="290" flag="0">Tam jsou!  Zabijte je!</string>
+    <string name="e0009" id="300" flag="0">Kdo pustil hady na svobodu?</string>
+    <string name="e0010" id="310" flag="0">(hlasitý smích)</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Dávej pozor, kam šlapeš, vznešený.</string>
+    <string name="e0001" id="220" flag="0">Dokud hoří Soul Flame, ninjové si mohou dělat, co chtějí.</string>
+    <string name="e0002" id="230" flag="0">Kdo jsem já, abych narušoval rovnováhu?</string>
+    <string name="e0003" id="240" flag="0">Duše jejich obětí hoří hluboko v bažině.</string>
+    <string name="e0004" id="250" flag="0">Ten, kdo by chtěl vládnout ninjům, musí uhasit plamen.</string>
+    <string name="e0005" id="260" flag="0">Jsem Tao.</string>
+    <string name="e0006" id="270" flag="0">Jsem temný i světlý.</string>
+    <string name="e0007" id="280" flag="0">Pokud mi zaplatí.</string>
+    <string name="e0008" id="290" flag="0">Tam - Soul Flame.</string>
+    <string name="e0009" id="300" flag="0">Ano, přidám se k vám.</string>
+    <string name="e0010" id="310" flag="0">Co chceš, abych udělal?</string>
+</resources>

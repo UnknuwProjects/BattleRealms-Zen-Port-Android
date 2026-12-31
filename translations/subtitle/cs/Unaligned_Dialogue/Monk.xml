@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Kenji!  Díky nebesům!</string>
+    <string name="e0001" id="220" flag="0">Jdeš právě včas.</string>
+    <string name="e0002" id="230" flag="0">Lotus jsou u mostů a přivedli s sebou ninju.</string>
+    <string name="e0003" id="240" flag="0">Dychtí po vyrovnání starých účtů.</string>
+    <string name="e0004" id="250" flag="0">Dlužíme vám své životy, pane Dragon.</string>
+    <string name="e0005" id="260" flag="0">Ne.</string>
+    <string name="e0006" id="270" flag="0">Budeme se muset vrátit dolů a jít přes hory, abychom se k nim dostali.</string>
+    <string name="e0007" id="280" flag="0">Stůj!</string>
+    <string name="e0008" id="290" flag="0">Nesmíte prolévat krev na posvátné půdě!</string>
+    <string name="e0009" id="300" flag="0">Pamatujeme si tvého otce a jeho otce před ním.</string>
+    <string name="e0010" id="310" flag="0">Jsi ještě temnější.</string>
+    <string name="e0011" id="320" flag="0">Vaše válka nás nezajímá.</string>
+    <string name="e0012" id="330" flag="0">Můžete zničit budovu, ale nemůžete zničit naši víru.</string>
+    <string name="e0013" id="340" flag="0">Slyším tě.</string>
+</resources>

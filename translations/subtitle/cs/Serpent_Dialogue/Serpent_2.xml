@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Lorde Kenji...</string>
+    <string name="e0001" id="220" flag="0">Já...musel jsem tě varovat, pane...</string>
+    <string name="e0002" id="230" flag="0">Jsme zrazeni...</string>
+    <string name="e0003" id="240" flag="0">I teď si pro tebe jde...</string>
+    <string name="e0004" id="250" flag="0">Wolf... spojil se s Wolf...</string>
+    <string name="e0005" id="260" flag="0">Vypadá to na bandity, které si najal lord Shinja.</string>
+    <string name="e0006" id="270" flag="0">Nech je být - jsou to neškodní lidé.</string>
+    <string name="e0007" id="280" flag="0">...Západ.</string>
+    <string name="e0008" id="290" flag="0">Budu mluvit!  Je na jihu!</string>
+    <string name="e0009" id="300" flag="0">Hej...pojď sem.</string>
+    <string name="e0010" id="310" flag="0">Řeknu ti, jak začít budovat svou říši.</string>
+    <string name="e0011" id="320" flag="0">Tohle je Sperri, jeden z těch ubohých rolníků, které jsme cestou sem sebrali.</string>
+    <string name="e0012" id="330" flag="0">Vyberte ho.</string>
+    <string name="e0013" id="340" flag="0">Ikony ve spodní části obrazovky vám ukazují, co můžete postavit.</string>
+    <string name="e0014" id="350" flag="0">Právě teď můžete postavit jen rolnickou chatrč - ostatní ještě postavit nelze.</string>
+    <string name="e0015" id="360" flag="0">Také měj na paměti, že stavět můžeš jen na rovném terénu.</string>
+    <string name="e0016" id="370" flag="0">Vyberte rolnickou chatrč a pak klikněte pravým tlačítkem tam, kde ji má rolník postavit.</string>
+    <string name="e0017" id="380" flag="0">Pamatujte, levé tlačítko vybírá a pravé tlačítko provádí akce.</string>
+    <string name="e0018" id="400" flag="0">Hej, podívej!  Nový rolník!</string>
+    <string name="e0019" id="410" flag="0">Ať nám tenhle sežene nějaké jídlo.</string>
+    <string name="e0020" id="420" flag="0">Tady je nějaká rýže.</string>
+    <string name="e0021" id="430" flag="0">Rýže je měnou země.</string>
+    <string name="e0022" id="440" flag="0">Utratíte ji pokaždé, když něco postavíte nebo někoho vycvičíte.</string>
+    <string name="e0023" id="450" flag="0">Vyberte rolníka, přesuňte pohled na rýžové pole a klikněte pravým tlačítkem na pole.</string>
+    <string name="e0024" id="460" flag="0">Tohle ho pošle do práce.</string>
+    <string name="e0025" id="470" flag="0">Rýže je dobrá, ale budeme potřebovat i vodu!</string>
+    <string name="e0026" id="480" flag="0">Tenhle rybník bude stačit.</string>
+    <string name="e0027" id="490" flag="0">Vrať se k rolníkovi, vyber ho a pak klikni pravým tlačítkem na rybník.</string>
+    <string name="e0028" id="500" flag="0">Výborně - tahle země bude brzy tvoje!</string>
+    <string name="e0029" id="510" flag="0">Opravdu bych si dal drink...a budeme potřebovat i další vojáky.</string>
+    <string name="e0030" id="520" flag="0">Vypadá to, že potřebujeme hospodu.</string>
+    <string name="e0031" id="530" flag="0">Vyberte rolníka.</string>
+    <string name="e0032" id="540" flag="0">Teď můžete postavit tavernu.</string>
+    <string name="e0033" id="550" flag="0">Vyberte tavernu a pak ji umístěte.</string>
+    <string name="e0034" id="560" flag="0">Vyberte rolníka a klikněte pravým tlačítkem na tavernu - tím ho pošlete dovnitř na výcvik.</string>
+    <string name="e0035" id="570" flag="0">Pamatujte, že výcvik stojí rýži a vodu.</string>
+    <string name="e0036" id="580" flag="0">Vidíš?  Snadné.</string>
+</resources>

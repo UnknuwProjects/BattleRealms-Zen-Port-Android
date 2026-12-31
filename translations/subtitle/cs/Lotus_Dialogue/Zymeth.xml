@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Pššt.</string>
+    <string name="e0001" id="205" flag="0">Podívej.</string>
+    <string name="e0002" id="210" flag="0">Už to nebude tak hezké, až s tím Diseased Ones skončí.</string>
+    <string name="e0003" id="215" flag="0">Máš zprávy.</string>
+    <string name="e0004" id="220" flag="0">Dobře.</string>
+    <string name="e0005" id="230" flag="0">Je jen otázkou času, než nám znovu budou sloužit.</string>
+    <string name="e0006" id="240" flag="0">A co to slyším o rolnících pochodujících pod praporem Serpenta?</string>
+    <string name="e0007" id="250" flag="0">To je nemožné.</string>
+    <string name="e0008" id="260" flag="0">Viděl jsem, jak jejich mrtvoly hoří.</string>
+    <string name="e0009" id="270" flag="0">A kde je jeho hlava?</string>
+    <string name="e0010" id="280" flag="0">Rozzlobil mě.</string>
+    <string name="e0011" id="290" flag="0">Neřekl jsi mi, že jsi nechal jednoho z Ojových synů naživu.</string>
+    <string name="e0012" id="300" flag="0">Ty tohle děláš?</string>
+    <string name="e0013" id="310" flag="0">Někteří z mých lidí tě nemají v lásce.</string>
+    <string name="e0014" id="320" flag="0">Někteří...</string>
+    <string name="e0015" id="330" flag="0">Stejně tě mám rád.</string>
+    <string name="e0016" id="340" flag="0">Přinesl jsi mi Orb Serpenta.</string>
+    <string name="e0017" id="350" flag="0">Samozřejmě, že ano.</string>
+    <string name="e0018" id="360" flag="0">Hodně vám dlužíme...</string>
+    <string name="e0019" id="370" flag="0">Už odcházíš?</string>
+    <string name="e0020" id="380" flag="0">Vyrostl jsi.</string>
+    <string name="e0021" id="390" flag="0">Kde je to mladé štěně, které jsem kdysi přistihl, jak se mračí za závěsy v trůnním sále Serpenta?</string>
+    <string name="e0022" id="400" flag="0">Také pryč.</string>
+    <string name="e0023" id="410" flag="0">Možná jsme oba dospěli, Kenji.</string>
+    <string name="e0024" id="420" flag="0">Pokud chceš žít, válka tady končí.</string>
+    <string name="e0025" id="430" flag="0">Orb je náš.</string>
+    <string name="e0026" id="440" flag="0">Znáš ho?</string>
+    <string name="e0027" id="450" flag="0">Dávám ti šanci odejít, chlapče.</string>
+    <string name="e0028" id="460" flag="0">Tvůj klan zemřel s tvým otcem.</string>
+    <string name="e0029" id="470" flag="0">Tohle je teď země Lotus.</string>
+    <string name="e0030" id="480" flag="0">Konečně - zbaven zkázy!</string>
+    <string name="e0031" id="490" flag="0">Teď jsem celý!</string>
+    <string name="e0032" id="500" flag="0">Jdeš příliš pozdě, Serpente!</string>
+    <string name="e0033" id="510" flag="0">Lotus by raději zemřeli, než aby se znovu sklonili před vaším druhem!</string>
+</resources>

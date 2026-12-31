@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="3010" flag="0">(nadšené žvatlání)</string>
+    <string name="e0001" id="8000" flag="0">(žvatlání)</string>
+    <string name="e0002" id="8005" flag="0">(žvatlání)</string>
+    <string name="e0003" id="8010" flag="0">(žvatlání)</string>
+    <string name="e0004" id="8012" flag="0">(panické žvatlání)</string>
+    <string name="e0005" id="8020" flag="0">(žvatlání)</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Neudělám to!</string>
+    <string name="e0001" id="210" flag="0">Golemové nejsou válečníci, Korile!</string>
+    <string name="e0002" id="220" flag="0">Ne, ne, tisíckrát ne!</string>
+    <string name="e0003" id="230" flag="0">Neobětuji své malé Zymethovým šíleným plánům!</string>
+    <string name="e0004" id="240" flag="0">Radši bych se přidal k Serpentovi!</string>
+    <string name="e0005" id="250" flag="0">To je ono!</string>
+    <string name="e0006" id="260" flag="0">Skončil jsem s tebou i tvým ubohým klanem!</string>
+</resources>

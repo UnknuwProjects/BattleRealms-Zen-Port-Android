@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Neuvěřitelné! Další špehové!</string>
+    <string name="e0001" id="1015" flag="0">A ten chlupatý? Co máš na svou obhajobu?</string>
+    <string name="e0002" id="1020" flag="0">Bah! Měl bych tě zabít už jen za tvou hloupost!</string>
+    <string name="e0003" id="1030" flag="0">Na druhou stranu, kdybych zabil každého hloupého Wolf, měl bych tyhle doly pro sebe.</string>
+    <string name="e0004" id="1040" flag="0">Udělej přesně, co řeknu, a možná tě nechám žít.</string>
+    <string name="e0005" id="2000" flag="0">Vítejte v hlubokých dolech. Teď tady budete jíst, spát a pracovat.</string>
+    <string name="e0006" id="2010" flag="0">Za špatné chování tady dole je jen jeden trest: Shale Spiders.</string>
+    <string name="e0007" id="2020" flag="0">Kladou vajíčka do živého masa a vždy touží po nových přátelích.</string>
+    <string name="e0008" id="2030" flag="0">Pokud ta břidlice nebude rozbitá, až se vrátím, setkáš se s nimi osobně!</string>
+    <string name="e0009" id="2040" flag="0">Co je tohle? Jak se opovažuješ neposlechnout mé rozkazy, otroku?</string>
+    <string name="e0010" id="2050" flag="0">A až s tebou skončím, budeš prosit o smrt, malý vlčku!</string>
+    <string name="e0011" id="2060" flag="0">Dej ze mě pryč ty svoje špinavé ruce!</string>
+    <string name="e0012" id="2070" flag="0">Za tuhle zradu zaplatíš!</string>
+    <string name="e0013" id="4000" flag="0">Pořád ty své hry, drahoušku… Grayback, že?</string>
+    <string name="e0014" id="4010" flag="0">Tohle je poprvé, co jsem se obtěžoval zapamatovat si jedno z vašich primitivních jmen.</string>
+    <string name="e0015" id="4020" flag="0">Měl bys být poctěn.</string>
+    <string name="e0016" id="4030" flag="0">Dost!</string>
+    <string name="e0017" id="4040" flag="0">Mám pro tebe na mysli jinou poctu, problémový vlčku.</string>
+    <string name="e0018" id="4050" flag="0">Plánoval jsem prostě nakrmit pavouky tvým tělem.</string>
+    <string name="e0019" id="4060" flag="0">Ale Graybackova mrtvola si zaslouží mnohem slavnější hrob!</string>
+    <string name="e0020" id="4070" flag="0">Nikdy neopustíš tento důl, otroku!</string>
+    <string name="e0021" id="4090" flag="0">Tvůj klan zmrzne na kost dřív, než vůbec stihneš vyhladovět!</string>
+    <string name="e0022" id="5000" flag="0">Teď, Graybacku, tohle je prostě nepřípustné.</string>
+    <string name="e0023" id="5005" flag="0">Oceňuji dobrý žert, ale teď už opravdu musíš zemřít.</string>
+    <string name="e0024" id="5010" flag="0">Ach, pamatuji si…jen je mi to jedno.</string>
+    <string name="e0025" id="5020" flag="0">Takový statečný šašek. Vlezeš do každé pasti, že, Graybacku?</string>
+    <string name="e0026" id="5030" flag="0">Mimochodem, totem svého klanu tady nenajdeš.</string>
+    <string name="e0027" id="5040" flag="0">Lebka White Wolf odpočívá v bezpečí v mé citadele…</string>
+    <string name="e0028" id="5050" flag="0">…a moje kouzla zkaženosti už začala deformovat jeho síly.</string>
+    <string name="e0029" id="5060" flag="0">Necítíš chlad ve vzduchu, malý vlčku?</string>
+    <string name="e0030" id="5065" flag="0">Rád bych to vysvětlil, ale nebudeš žít dost dlouho, aby tě to zajímalo.</string>
+    <string name="e0031" id="5070" flag="0">Smrt je jediná svoboda, jakou kdy najdeš.</string>
+    <string name="e0032" id="5080" flag="0">Sbohem, Graybacku.</string>
+    <string name="e0033" id="12000" flag="0">Byla to dlouhá bitva, že, Graybacku?</string>
+    <string name="e0034" id="12010" flag="0">Tolik zabíjení! Myslím, že tvůj klan Wolf byl v mých dolech v bezpečí.</string>
+    <string name="e0035" id="12020" flag="0">A co smrt? Tomu říkáš svoboda?</string>
+    <string name="e0036" id="12030" flag="0">Tvůj totem byl mocnější, než jsem čekal.</string>
+    <string name="e0037" id="12040" flag="0">Změnilo mě to…stejně jako jsem já změnil to.</string>
+    <string name="e0038" id="12050" flag="0">Znovuzrodila jsem se, Graybacku! Znovuzrodila jako bohyně!</string>
+    <string name="e0039" id="12060" flag="0">Ano, teď jsem šílený.</string>
+    <string name="e0040" id="12070" flag="0">Ale šílenství není můj jediný zdroj síly!</string>
+    <string name="e0041" id="12080" flag="0">Veškerá magie klanu Wolf je ke mně vázána těmito Orby zkázy.</string>
+    <string name="e0042" id="12090" flag="0">Nikdy mě neporazíš, dokud vládnu silou White Wolf!</string>
+    <string name="e0043" id="12100" flag="0">Nepotřebuji sílu tvého totemu, Graybacku!</string>
+    <string name="e0044" id="12110" flag="0">Pokud budu muset, zabiju tě holýma rukama!</string>
+    <string name="e0045" id="12120" flag="0">Ne…!</string>
+</resources>

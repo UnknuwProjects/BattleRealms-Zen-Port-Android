@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1000" flag="0">Teď už nikdy nepomstím svou zavražděnou rodinu…</string>
+    <string name="e0001" id="5000" flag="0">Bolest, co? O té bych ti mohl říct svoje…</string>
+    <string name="e0002" id="5004" flag="0">Jo, je hezké vidět tady přátelskou tvář.</string>
+    <string name="e0003" id="5005" flag="0">Jsem Vlk, to jo, ale v těch smrdutých dolech jsem nikdy nebyl.</string>
+    <string name="e0004" id="5010" flag="0">Mí spojenci v lese mě po válce dobře ukrývali.</string>
+    <string name="e0005" id="5015" flag="0">Lotus zničili mou rodinu i můj domov, ale Wildeyea chytit nedokázali!</string>
+    <string name="e0006" id="5020" flag="0">Od té doby ty ďábly sleduji a zabíjím.</string>
+    <string name="e0007" id="5030" flag="0">Děláš si legraci? Čekal jsem sedm let, než uslyším ta slova!</string>
+    <string name="e0008" id="5040" flag="0">Ty jsi ta, která dnes zemře, čarodějnice!</string>
+    <string name="e0009" id="5050" flag="0">Před sedmi lety jsi zavraždil mou družku a má mláďata.</string>
+    <string name="e0010" id="5060" flag="0">Ale to by sis nepamatoval, že?</string>
+    <string name="e0011" id="6000" flag="0">Jdeme příliš pozdě! Jak nás tady Lotus mohli předběhnout?</string>
+    <string name="e0012" id="6002" flag="0">Cože? Gaihlina Svatyně zamrzla?</string>
+    <string name="e0013" id="6004" flag="0">Ale Gaihlina magie vždycky chránila její země před zimou…</string>
+    <string name="e0014" id="6010" flag="0">Ha! To je ale dáma!</string>
+    <string name="e0015" id="6020" flag="0">Zabít tě? Mysleli jsme, že tě předáme Dryádám.</string>
+    <string name="e0016" id="6025" flag="0">Jsou si jisti, že tě přemluví, abys změnil své zlé způsoby.</string>
+    <string name="e0017" id="6030" flag="0">A jsou ochotni tím strávit dlouhou, předlouhou dobu…</string>
+    <string name="e0018" id="6040" flag="0">Rozříznout ji?</string>
+    <string name="e0019" id="6050" flag="0">Mí vlci dokážou najít cokoli. Pojďme!</string>
+    <string name="e0020" id="6060" flag="0">…Zajímalo by mě, co Utara myslela těmi 'zrůdami'…?</string>
+    <string name="e0021" id="8000" flag="0">Říká totéž, co mi říkají mí vlci…že Gaihlina stopa tady končí.</string>
+    <string name="e0022" id="8010" flag="0">Ne, vlci by ucítili její krev.</string>
+    <string name="e0023" id="8020" flag="0">Někdo přichází lesem!</string>
+    <string name="e0024" id="8030" flag="0">Hmm? Odkud se vzal tenhle člen klanu Wolf?</string>
+    <string name="e0025" id="8040" flag="0">Něco strašného se tady děje…</string>
+    <string name="e0026" id="8050" flag="0">Radši budu ty dva sledovat a uvidím, jestli mě zavedou ke Gaihle.</string>
+    <string name="e0027" id="8060" flag="0">Nesmí mě vidět, jinak nikdy nezjistím, kam míří!</string>
+    <string name="e0028" id="8065" flag="0">Zatraceně…ztratili jsme je! Teď Gaihlu nikdy nenajdeme!</string>
+    <string name="e0029" id="8070" flag="0">Tady nic není. Jsou šílení?</string>
+    <string name="e0030" id="8080" flag="0">Neuvěřitelné! Lotus si postavili neviditelné město!</string>
+    <string name="e0031" id="8090" flag="0">Vsadím svůj knír, že Gaihla je někde tam dole.</string>
+    <string name="e0032" id="8100" flag="0">Máš pravdu... co když tohle místo znovu zmizí?</string>
+    <string name="e0033" id="8110" flag="0">Vsadím se, že ta magická věž dělá tohle město neviditelným.</string>
+    <string name="e0034" id="8120" flag="0">Kdybychom to jen mohli zničit, než to Lotus znovu použije…</string>
+    <string name="e0035" id="8130" flag="0">Dobrý nápad! Když na jejich budovy svalíme balvany, určitě zpanikaří!</string>
+    <string name="e0036" id="8140" flag="0">To získá dost času, aby Grayback zaslechl povyk a našel nás.</string>
+    <string name="e0037" id="8150" flag="0">Bude vědět, co dělat.</string>
+    <string name="e0038" id="8151" flag="0">Hmm? Co se děje?</string>
+    <string name="e0039" id="8152" flag="0">Co je to proboha za věc? Je to obludné!</string>
+    <string name="e0040" id="8153" flag="0">Ach! Obklíčily nás další z těch odporných nestvůr!</string>
+    <string name="e0041" id="8154" flag="0">Nemůžeme je nechat nás zastavit… je čas kutálet pár kamenů!</string>
+    <string name="e0042" id="8155" flag="0">Hej, zdá se, že útočí na tu magickou věž!</string>
+    <string name="e0043" id="8160" flag="0">Jaký způsob smrti… roztrhán smečkou trpaslíků.</string>
+    <string name="e0044" id="8170" flag="0">Samozřejmě, že ne!</string>
+    <string name="e0045" id="8180" flag="0">Zachraňme Gaihlu!</string>
+    <string name="e0046" id="8190" flag="0">Paní Gaihlo? Jsi v pořádku?</string>
+    <string name="e0047" id="8200" flag="0">Ztratili jsme je… teď Gaihlu nikdy nenajdeme!</string>
+    <string name="e0048" id="8300" flag="0">Slavná bitva, ale nezbyl nikdo, kdo by nás vedl…Gaihlu už nikdy nenajdeme!</string>
+    <string name="e0049" id="8400" flag="0">Umírám…odpusť mi, Gaihlo…</string>
+    <string name="e0050" id="8500" flag="0">Město znovu zmizelo! Ztratili jsme šanci zachránit Gaihlu!</string>
+    <string name="e0051" id="8600" flag="0">Neměl bych se přibližovat, dokud nedorazí Grayback… Raději budu dál tlačit balvany.</string>
+    <string name="e0052" id="9000" flag="0">Paní Gaihlo! Vypadáš hrozně!</string>
+    <string name="e0053" id="9020" flag="0">Graybacku, co je s ní?</string>
+    <string name="e0054" id="9030" flag="0">Je tam opuštěný klášter, ale mám z toho špatný pocit…</string>
+    <string name="e0055" id="9040" flag="0">Není vidět ani duše, ale zahrady jsou dobře udržované.</string>
+    <string name="e0056" id="9050" flag="0">Jo, a je to také jediný úkryt na míle daleko.</string>
+    <string name="e0057" id="9060" flag="0">Následuj mě, má paní…už jsme skoro v bezpečí.</string>
+    <string name="e0058" id="9065" flag="0">Co se stalo s mnichy, kteří tu žili?</string>
+    <string name="e0059" id="9070" flag="0">Gaihla odpočívá v klášteře -- Mniši slíbili, že ji uzdraví.</string>
+    <string name="e0060" id="9080" flag="0">Ale tenhle podivný chlapík mě nenechá na pokoji…</string>
+    <string name="e0061" id="9090" flag="0">Ale nedokázal jsi ochránit ani Mnichy před Utarovými žoldáky!</string>
+    <string name="e0062" id="9100" flag="0">A já si myslím, že jsi úplně šílený!</string>
+    <string name="e0063" id="10000" flag="0">Naše čarodějnictví? To je práce Yvaine, ty hlupáku!</string>
+    <string name="e0064" id="10010" flag="0">Vsadím se, že ten zbabělec by z opravdového boje utekl s křikem.</string>
+    <string name="e0065" id="10020" flag="0">Strhněme jeho Královské akademie…bez svých tělesných strážců nebude tak tvrdý.</string>
+    <string name="e0066" id="10030" flag="0">Akademie budou lehce bráněné, pokud se vyhneme hlavním Tarovým silám.</string>
+    <string name="e0067" id="10040" flag="0">Pokud zničíme všechny tři Akademie, Taro pozná, že to myslíme vážně.</string>
+    <string name="e0068" id="10050" flag="0">Jsi hloupý? Podívej se na nás! Mrzne nám tady venku!</string>
+    <string name="e0069" id="10060" flag="0">Opravdu si myslíš, že špinaví divoši jako my znají tak mocná kouzla?</string>
+    <string name="e0070" id="10070" flag="0">Nejsme kouzelníci, jsme horníci, ty hlupáku!</string>
+    <string name="e0071" id="10080" flag="0">Ukončeme to.</string>
+    <string name="e0072" id="11000" flag="0">U všech bohů, to je zima! Ani si necítím knír!</string>
+    <string name="e0073" id="11010" flag="0">Co se stane, až se dostaneme k Yvaine? Prostě ji zabijeme?</string>
+    <string name="e0074" id="11020" flag="0">Teď tě neopustíme!</string>
+    <string name="e0075" id="11030" flag="0">My? Vládci? Jsi šílený.</string>
+    <string name="e0076" id="11040" flag="0">Doufám, že ví, co dělá…</string>
+    <string name="e0077" id="13010" flag="0">Gaihla má pravdu, můj příteli.</string>
+    <string name="e0078" id="13020" flag="0">Nesmíme zneuctít Graybackovy poslední rozkazy.</string>
+    <string name="e0079" id="13030" flag="0">Podívej! Sníh přestává padat!</string>
+    <string name="e0080" id="13040" flag="0">Co to byl za výbuch? Mysleli jsme, že jsi po smrti!</string>
+    <string name="e0081" id="13050" flag="0">A druhá polovina může počkat do jara!</string>
+    <string name="e0082" id="13060" flag="0">Sláva Pánu Vlků!</string>
+    <string name="e0083" id="92000" flag="0">Za všechna má léta jsem nikdy neviděl takovou vánici.</string>
+    <string name="e0084" id="92005" flag="0">Nevadí mi trocha sněhu, ale tohle je studené jako smrt!</string>
+    <string name="e0085" id="92010" flag="0">Ha ha! Nejsi první, kdo si to myslí!</string>
+    <string name="e0086" id="92020" flag="0">Ne všichni, kdo v té bitvě zmizeli, byli ztraceni, Graybacku.</string>
+    <string name="e0087" id="92030" flag="0">Gaihla žije, a její Druidky také!</string>
+    <string name="e0088" id="92040" flag="0">Lesní chodci mají způsoby, jak se skrýt před nepřáteli.</string>
+    <string name="e0089" id="92050" flag="0">Stále žijí ve starých bažinách a čekají na náš návrat.</string>
+    <string name="e0090" id="92060" flag="0">Zná staré způsoby lépe než kterýkoli žijící Wolf.</string>
+    <string name="e0091" id="92070" flag="0">Pokud Gaihla nedokáže přijít na to, jak zastavit tohle ošklivé počasí, nikdo to nedokáže.</string>
+    <string name="e0092" id="93000" flag="0">Bojuje jako behemoth! Říkám, že máme štěstí, že je na naší straně.</string>
+    <string name="e0093" id="93010" flag="0">Ta černokněžnice s černým srdcem mi stále dluží krev. Jdu.</string>
+    <string name="e0094" id="93020" flag="0">Gaihla má pravdu. Jsme tvoje smečka.</string>
+    <string name="e0095" id="93030" flag="0">A budeme bojovat po tvém boku až do konce.</string>
+</resources>

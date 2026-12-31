@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Kdo pustil vás líné psy do mých dolů?</string>
+    <string name="e0001" id="1015" flag="0">Zpátky do práce!</string>
+    <string name="e0002" id="1020" flag="0">Ach, tak psi už mají konečně dost hlad na to, aby se probudili?</string>
+    <string name="e0003" id="1030" flag="0">Ty s krumpáčem, jdi tunelem po tvé pravici.</string>
+    <string name="e0004" id="1040" flag="0">Tam dole je hromada břidlice, která jen čeká, až ji rozbijeme.</string>
+    <string name="e0005" id="1050" flag="0">Dokonči ten úkol, vrať se ke mně a dám vám oběma rýži k rozdělení.</string>
+    <string name="e0006" id="1060" flag="0">Chamtivý, chamtivý…brzy si pro to pošlu.</string>
+    <string name="e0007" id="1070" flag="0">Eh? Kdo je tam?</string>
+    <string name="e0008" id="1080" flag="0">Samozřejmě! Yvainini otroci žijí jen proto, aby poslouchali její rozkazy.</string>
+    <string name="e0009" id="1090" flag="0">Nic nedostanete. Yvaininy touhy jsou na půdě Lotus zákonem.</string>
+    <string name="e0010" id="1100" flag="0">Ani tvé nekonečné kňourání!</string>
+    <string name="e0011" id="1110" flag="0">Hromada břidlice na jihozápadě byla zasypána závalem.</string>
+    <string name="e0012" id="1120" flag="0">Vezmi svého přítele s kladivem -- bude schopen prorazit ten zával.</string>
+    <string name="e0013" id="1125" flag="0">Pak rozbij hromadu břidlice a rychle se vrať.</string>
+    <string name="e0014" id="1130" flag="0">Pokud vyrobíš víc břidlice, možná dokážu přesvědčit Lotus, aby ti dal víc rýže.</string>
+    <string name="e0015" id="1140" flag="0">Teď do práce -- pokud nemáš hlad po mém biči!</string>
+    <string name="e0016" id="1150" flag="0">Působivé...čekal jsem, že to bude trvat déle.</string>
+    <string name="e0017" id="1160" flag="0">Zdá se, že z hladu nakonec nejsi tak slabý.</string>
+    <string name="e0018" id="1170" flag="0">Kde je v bezpečí. Své dohody dodržuji, otroku.</string>
+    <string name="e0019" id="1180" flag="0">Další posel? Co chceš?</string>
+    <string name="e0020" id="1190" flag="0">Omlouvám se! Jak se tihle otroci opovažují nabízet naší paní tak hrozné jídlo!</string>
+    <string name="e0021" id="1200" flag="0">Prosím, přijměte poslední z mé rýže a moje pokorné omluvy.</string>
+    <string name="e0022" id="1210" flag="0">Obávám se, že tihle špinaví divoši snědí cokoli.</string>
+    <string name="e0023" id="1220" flag="0">Jakou nešťastnou chybu jsi udělal, když jsi Yvaine dal tu shnilou rýži.</string>
+    <string name="e0024" id="1230" flag="0">Teď budeš muset pracovat dvakrát tak tvrdě, abys si vydělal večeři.</string>
+    <string name="e0025" id="1240" flag="0">Neposlušnost od špinavého vlčího mláděte? Můj bič tě naučí slušnému chování!</string>
+    <string name="e0026" id="1250" flag="0">Neposlušnost A hrozby? Nepřípustné!</string>
+    <string name="e0027" id="1260" flag="0">Tvůj přítel dostane třicet ran bičem za tvůj prostořeký jazyk!</string>
+    <string name="e0028" id="1270" flag="0">Ledaže bys mi to snad chtěl vynahradit?</string>
+    <string name="e0029" id="1280" flag="0">Yvaine mi zakázala posílat dělníky do hlubokých tunelů.</string>
+    <string name="e0030" id="1290" flag="0">Něco tam dole skrývá a já nemám rád tajemství ani překvapení.</string>
+    <string name="e0031" id="1300" flag="0">Proplíž se tam dolů, podívej se tam pro mě a možná zapomenu tě potrestat.</string>
+    <string name="e0032" id="1310" flag="0">Teď se pohni, než si to rozmyslím!</string>
+    <string name="e0033" id="1320" flag="0">Zpátky, psi!</string>
+    <string name="e0034" id="3000" flag="0">Ale, ale… z mých malých špehů se stali povstalci. Jak rozkošné.</string>
+    <string name="e0035" id="3010" flag="0">Kdyby tihle slaboši z Lotusu dokázali zvládnout své vlastní otroky, nebyl bych tady.</string>
+    <string name="e0036" id="3020" flag="0">Na kolena! Nikdo se Budoovi nevzepře!</string>
+    <string name="e0037" id="3030" flag="0">Je mou prací tě hlídat. Tvé záležitosti jsou se mnou…</string>
+    <string name="e0038" id="3040" flag="0">…a armáda Serpent!</string>
+    <string name="e0039" id="3050" flag="0">Princ Taro poslal oddíl svých elitních Enforcers, aby pomohli udržet mír.</string>
+    <string name="e0040" id="3060" flag="0">Uvidíme, jestli si smečka hladových otroků poradí s opravdovými bojovníky!</string>
+    <string name="e0041" id="3070" flag="0">Podcenil jsem tě, otroku. Nejsi tak hloupý, jak vypadáš.</string>
+    <string name="e0042" id="3080" flag="0">Nečekal jsem, že porazíš oblíbené rváče prince Tara.</string>
+    <string name="e0043" id="3090" flag="0">Z toho nebude mít radost.</string>
+    <string name="e0044" id="3100" flag="0">Když se nebojíš zabíjet Serpent, uvidíme, jestli tě bude bavit zabíjet vlastní lidi!</string>
+    <string name="e0045" id="3110" flag="0">Úžasné, co pár zrn rýže dokáže koupit, že?</string>
+    <string name="e0046" id="11010" flag="0">Jsi si jistý, že se dostali tak daleko?</string>
+    <string name="e0047" id="11020" flag="0">Myslel jsem, že naše armáda Vlky dole zastaví.</string>
+    <string name="e0048" id="11030" flag="0">Tato vzpoura ohrožuje vše, čím se klan Serpent stal.</string>
+    <string name="e0049" id="11040" flag="0">Pokud Taro Graybacka nezabije, udělám to sám!</string>
+    <string name="e0050" id="11050" flag="0">Oja mě klidně může předhodit svým psům, hlavně když Grayback zemře pod mým bičem.</string>
+    <string name="e0051" id="11060" flag="0">Nech si to pro Graybacka, moje okouzlující vražedkyně.</string>
+    <string name="e0052" id="11070" flag="0">Právě teď je čas chytit do pasti jednoho Wolf.</string>
+</resources>

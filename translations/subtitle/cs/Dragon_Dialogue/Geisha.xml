@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0">Jsme vašimi dlužníky, pane Dragon.</string>
+    <string name="e0001" id="10" flag="0">Zloděj?</string>
+    <string name="e0002" id="20" flag="0">Ne.  Je to tam, kde to vždycky bylo.</string>
+    <string name="e0003" id="30" flag="0">Je to v Serpentholmu.</string>
+    <string name="e0004" id="40" flag="0">A jakmile dokončili svou špinavou práci, schoval jsem Orb v bazénu na nádvoří.</string>
+    <string name="e0005" id="50" flag="0">Jen ti nejmoudřejší obrátí stejný kámen dvakrát.</string>
+    <string name="e0006" id="60" flag="0">Tam, kde to je, je to v bezpečí.</string>
+    <string name="e0007" id="70" flag="0">Je to v Serpentholmu.</string>
+    <string name="e0008" id="80" flag="0">A poté, co dokončili svou špinavou práci, jsem schoval Orb v bazénu na nádvoří.</string>
+    <string name="e0009" id="90" flag="0">Jen ti nejmoudřejší obrátí stejný kámen dvakrát.</string>
+    <string name="e0010" id="100" flag="0">Mysleli jsme, že jste mrtvý, ctěný princi.</string>
+    <string name="e0011" id="110" flag="0">Podívej se tam!</string>
+    <string name="e0012" id="120" flag="0">Další jsou na cestě.  Přicházejí hledat Orb.</string>
+    <string name="e0013" id="130" flag="0">Kenji...mysleli jsme, že jsi mrtvý.</string>
+    <string name="e0014" id="140" flag="0">Další přicházejí - podívej se tam!</string>
+    <string name="e0015" id="200" flag="0">Vítejte zpět, ctěný princi.</string>
+    <string name="e0016" id="210" flag="0">Jmenuji se Yumi.</string>
+    <string name="e0017" id="220" flag="0">Budu tvým průvodcem, zatímco se znovu seznámíš se svou domovinou.</string>
+    <string name="e0018" id="230" flag="0">Mnohé se změnilo od tvého odchodu a cesta k obnově bude vskutku dlouhá.</string>
+    <string name="e0019" id="240" flag="0">Někdo na tebe čeká na mýtině na severu.</string>
+    <string name="e0020" id="245" flag="0">Setkejme se s nimi a začněme obnovovat tvou říši.</string>
+    <string name="e0021" id="250" flag="0">Než se budeme moci pohnout, budeme muset vybrat Kenjiho.</string>
+    <string name="e0022" id="260" flag="0">Klikni levým tlačítkem na Kenjiho, abys ho vybral.</string>
+    <string name="e0023" id="270" flag="0">Dobře!</string>
+    <string name="e0024" id="280" flag="0">Teď, když je vybraný, klikni pravým tlačítkem tam, kam chceš, aby šel, a on tam dojde.</string>
+    <string name="e0025" id="290" flag="0">Pokud chceš zrušit výběr Kenjiho, klikni levým tlačítkem na něco jiného nebo na zem.</string>
+    <string name="e0026" id="300" flag="0">Dorazili jsme.</string>
+    <string name="e0027" id="310" flag="0">Tohle byla kdysi mírumilovná vesnice Issen.</string>
+    <string name="e0028" id="320" flag="0">Pamatuješ si to?</string>
+    <string name="e0029" id="330" flag="0">Bývalo to jedno z našich nejkrásnějších měst, ale Lotus ho před pěti lety zničil.</string>
+    <string name="e0030" id="340" flag="0">Tento rolník, Sperri, čekal na tvůj návrat.</string>
+    <string name="e0031" id="350" flag="0">Dychtí ti sloužit a obnovit své město.</string>
+    <string name="e0032" id="360" flag="0">Vyberte ho.</string>
+    <string name="e0033" id="370" flag="0">Kliknutím levým tlačítkem někoho vybereš, pamatuješ?</string>
+    <string name="e0034" id="380" flag="0">Sperri může stavět jen budovy, které vidíte ve spodní části obrazovky.</string>
+    <string name="e0035" id="390" flag="0">Jak vidíš, právě teď může postavit jen rolnickou chatrč.</string>
+    <string name="e0036" id="400" flag="0">Klikni levým tlačítkem na ikonu rolnické chatrče a pak chatrč umísti kliknutím pravým tlačítkem někam na zem.</string>
+    <string name="e0037" id="410" flag="0">Pokud se rozhodneš, že Chatrč právě teď stavět nechceš, klikni levým tlačítkem pro zrušení nebo výběr něčeho jiného.</string>
+    <string name="e0038" id="420" flag="0">Stavět můžete jen na poměrně rovném terénu, takže pečlivě plánujte, můj pane.</string>
+    <string name="e0039" id="430" flag="0">Výborně, chatrč je hotová!</string>
+    <string name="e0040" id="440" flag="0">Pamatujte, levé tlačítko vždy vybírá a pravé tlačítko vždy provádí akce.</string>
+    <string name="e0041" id="450" flag="0">Abyste pokračovali ve stavbě chatrče, vyberte svého rolníka a klikněte pravým tlačítkem na kostru, kterou jsme už začali.</string>
+    <string name="e0042" id="460" flag="0">Podívej!  Z chatrče, kterou jsme postavili, vyšel nový rolník.</string>
+    <string name="e0043" id="470" flag="0">Rolníci se z chatrčí objevují automaticky.</string>
+    <string name="e0044" id="480" flag="0">Vaše vesnice může najednou uživit jen určitý počet lidí, uvedený v levém dolním rohu obrazovky.</string>
+    <string name="e0045" id="490" flag="0">Také, čím větší je tvoje současná populace, tím pomalejší bude porodnost rolníků.</string>
+    <string name="e0046" id="500" flag="0">Pokud sleduješ ukazatel v levém dolním rohu obrazovky, poznáš, kdy dorazí další rolník.</string>
+    <string name="e0047" id="510" flag="0">Když je pruh plný, objeví se rolník.</string>
+    <string name="e0048" id="520" flag="0">Vidíš zlaté tlačítko rolníka v prostředním rozhraní?</string>
+    <string name="e0049" id="530" flag="0">Tohle je tlačítko nečinného rolníka.</string>
+    <string name="e0050" id="540" flag="0">Pomůže ti to udržet naše rolníky zaměstnané a produktivní.</string>
+    <string name="e0051" id="550" flag="0">Kliknutím levým tlačítkem se zaměříš na nečinného rolníka a automaticky ho vybereš.</string>
+    <string name="e0052" id="560" flag="0">Zkus to někdy.</string>
+    <string name="e0053" id="570" flag="0">Pokud máme růst, tvoji lidé budou potřebovat víc jídla, můj pane.</string>
+    <string name="e0054" id="580" flag="0">Kdykoli postavíme budovu nebo vycvičíme vojáka, budeme potřebovat jídlo a pití, aby úsilí pohánělo.</string>
+    <string name="e0055" id="590" flag="0">Sklidme nějakou rýži z tohohle rýžového pole tady.</string>
+    <string name="e0056" id="600" flag="0">Vyberme všechny naše rolníky.</string>
+    <string name="e0057" id="610" flag="0">Přesuň kurzor blízko rolníků.</string>
+    <string name="e0058" id="620" flag="0">Stiskněte a držte levé tlačítko myši.</string>
+    <string name="e0059" id="630" flag="0">Když pohybuješ myší, uvidíš, jak se z kurzoru roztahuje rámeček.</string>
+    <string name="e0060" id="640" flag="0">Táhni kurzor, dokud rámeček neobsáhne všechny rolníky.</string>
+    <string name="e0061" id="650" flag="0">Uvolněte tlačítko myši a rolníci budou vybráni.</string>
+    <string name="e0062" id="660" flag="0">Tímto způsobem můžete vybrat kohokoli ze svých lidí.</string>
+    <string name="e0063" id="665" flag="0">Tohle bude klíčové pro účinné velení vaší armádě, takže se to dobře naučte.</string>
+    <string name="e0064" id="670" flag="0">Teď se přesuň na rýžové pole a klikni pravým tlačítkem na jednu z rostlin rýže na poli.</string>
+    <string name="e0065" id="680" flag="0">Tohle rolníkům řekne, aby začali sklízet, a budou v tom pokračovat, dokud jim neřeknete jinak.</string>
+    <string name="e0066" id="690" flag="0">Rýže je důležitá, ale naši lidé budou potřebovat i čerstvou vodu k pití.</string>
+    <string name="e0067" id="700" flag="0">Rybník nebo potok jako tenhle by měl stačit.</string>
+    <string name="e0068" id="710" flag="0">Vyberte naše rolníky, pak se posuňte k rybníku a klikněte na něj pravým tlačítkem.</string>
+    <string name="e0069" id="720" flag="0">Výborně!</string>
+    <string name="e0070" id="730" flag="0">Už jsme téměř připraveni začít budovat naši armádu!</string>
+    <string name="e0071" id="740" flag="0">K výcviku válečníků budeme potřebovat Dojo.</string>
+    <string name="e0072" id="750" flag="0">Vyberte několik rolníků.</string>
+    <string name="e0073" id="760" flag="0">Všimni si, že Dojo je nyní dostupné v nabídce staveb.</string>
+    <string name="e0074" id="770" flag="0">Najdeme dobré místo a postavíme Dojo stejně, jako jsme postavili Peasant Hut.</string>
+    <string name="e0075" id="780" flag="0">Čím více rolníků máme vybráno, tím rychleji bude naše nové Dojo dokončeno.</string>
+    <string name="e0076" id="790" flag="0">Také, pokud podržíš pravé tlačítko myši a potáhneš doleva a doprava, můžeme budovu otáčet.</string>
+    <string name="e0077" id="800" flag="0">Když tlačítko pustíte, budova bude umístěna.</string>
+    <string name="e0078" id="810" flag="0">Můj pane, musíme dokončit naše Dojo.</string>
+    <string name="e0079" id="820" flag="0">Vyberte několik rolníků a klikněte pravým tlačítkem na Dojo, které jste začali, abyste ho dokončili.</string>
+    <string name="e0080" id="830" flag="0">Teď vycvičíme našeho prvního bojovníka, Kopiníka.</string>
+    <string name="e0081" id="840" flag="0">Výcvik Spearman vás bude stát rýži a vodu.</string>
+    <string name="e0082" id="850" flag="0">Ajaj! Došla nám rýže!</string>
+    <string name="e0083" id="860" flag="0">A podívej, pole jsou suchá!</string>
+    <string name="e0084" id="870" flag="0">Neboj se, můj pane - můžeme sklidit víc rýže, když pole zalijeme.</string>
+    <string name="e0085" id="880" flag="0">Vyberte několik rolníků jako předtím.</string>
+    <string name="e0086" id="890" flag="0">V pravém dolním rohu stavebního rozhraní uvidíš modrou ikonu Zalít rýži.</string>
+    <string name="e0087" id="900" flag="0">Klikni levým tlačítkem na ikonu Zalít rýži a klikni pravým tlačítkem na jednu z vyčerpaných rostlin rýže.</string>
+    <string name="e0088" id="910" flag="0">Pole bude brzy znovu připravené ke sklizni - klidně řekni rolníkovi, aby sklízel rýži.</string>
+    <string name="e0089" id="920" flag="0">Dobrá práce! Pole jsou opět úrodná a naše zásoby rýže byly doplněny.</string>
+    <string name="e0090" id="930" flag="0">Vypadá to ale, že budeme potřebovat víc vody.</string>
+    <string name="e0091" id="940" flag="0">Vyberte rolníka a rozkažte mu, aby pro nás nasbíral trochu vody, můj pane.</string>
+    <string name="e0092" id="950" flag="0">Teď zpátky k výcviku toho Kopiníka…</string>
+    <string name="e0093" id="960" flag="0">Vyberte rolníka a klikněte pravým tlačítkem na Dojo.</string>
+    <string name="e0094" id="970" flag="0">Tohle rozkáže rolníkovi vstoupit do té budovy a cvičit v ní.</string>
+    <string name="e0095" id="980" flag="0">Váš první voják bude brzy připraven, můj pane.</string>
+    <string name="e0096" id="990" flag="0">Jak dlouho bude výcvik trvat, zjistíte kliknutím levým tlačítkem na budovu a sledováním rostoucí modré čáry.</string>
+    <string name="e0097" id="1000" flag="0">Blahopřeji!</string>
+    <string name="e0098" id="1010" flag="0">Když ses naučil základy ekonomiky, je čas naučit se víc o budování naší armády.</string>
+    <string name="e0099" id="1020" flag="0">Odpočiň si a zítra budeme pokračovat.</string>
+    <string name="e0100" id="1030" flag="0">Vítej zpět.</string>
+    <string name="e0101" id="1040" flag="0">Jak vidíš, New Issen se pěkně rozvíjí.</string>
+    <string name="e0102" id="1050" flag="0">Pokud máme chránit naše nové město, budeme potřebovat víc než jednoho Kopiníka.</string>
+    <string name="e0103" id="1060" flag="0">Zatímco jste byli pryč, měšťané postavili novou výcvikovou budovu, Target Range.</string>
+    <string name="e0104" id="1070" flag="0">Stejně jako Dojo může i Střelnice cvičit rolníky na nové bojovníky.</string>
+    <string name="e0105" id="1080" flag="0">Místo Kopiníků se však z rolníků stanou zruční Lučištníci.</string>
+    <string name="e0106" id="1090" flag="0">...Ale co by se stalo, kdyby Kopiník trénoval na Střelnici?</string>
+    <string name="e0107" id="1100" flag="0">Vyberte Spearman a rozkažte mu cvičit na Target Range a uvidíme, co se stane.</string>
+    <string name="e0108" id="1110" flag="0">Velmi zajímavé, vskutku.</string>
+    <string name="e0109" id="1120" flag="0">Tohle je Dragon Warrior, voják vycvičený v boji zblízka i na dálku.</string>
+    <string name="e0110" id="1130" flag="0">I když raději bojuje mečem, dokáže také vystřelovat magické střely, což z něj činí velmi všestranného spojence.</string>
+    <string name="e0111" id="1140" flag="0">Proces výcviku ve více budovách nazýváme 'Unit Alchemy.'</string>
+    <string name="e0112" id="1150" flag="0">Určitě budou i další budovy k výcviku, takže experimentujte s různými kombinacemi výcviku.</string>
+    <string name="e0113" id="1160" flag="0">Teoreticky bys mohl vycvičit ty nejzuřivější bojovníky tím, že jednoho rolníka vycvičíš ve třech různých budovách…!</string>
+    <string name="e0114" id="1170" flag="0">Je důležité mít v našich řadách dobrou směs bojovníků, protože každý typ má jiné silné a slabé stránky.</string>
+    <string name="e0115" id="1180" flag="0">Budeme muset cvičit různé vojáky, abychom naši armádu přizpůsobili různým bojovým podmínkám.</string>
+    <string name="e0116" id="1190" flag="0">Ještě jedna poslední věc, prozatím.</string>
+    <string name="e0117" id="1200" flag="0">Tohle je Sparrow's Song, lázně, ve kterých jsem cvičila.</string>
+    <string name="e0118" id="1210" flag="0">My Geisha jsme zručné v mnoha uměních, ale naše léčitelské schopnosti jsou pro vás nejdůležitější.</string>
+    <string name="e0119" id="1220" flag="0">Abyste vytvořili další Geisha, pošlete tohoto rolníka do Bathhouse.</string>
+    <string name="e0120" id="1230" flag="0">Co...?</string>
+    <string name="e0121" id="1240" flag="0">Nebuď hloupý, samozřejmě že ne!</string>
+    <string name="e0122" id="1250" flag="0">Ten rolník převezme povinnosti jedné z učednic Geisha uvnitř a umožní jí vyjít a pomoci vám na bojišti.</string>
+    <string name="e0123" id="1260" flag="0">Výborně!</string>
+    <string name="e0124" id="1270" flag="0">Dobrý den, sestro Yukako!</string>
+    <string name="e0125" id="1280" flag="0">Na rozdíl od jiných soukmenovců nemohou léčitelé vstupovat do jiných výcvikových budov.</string>
+    <string name="e0126" id="1285" flag="0">Stejně tak naši vojáci nemohou vstoupit do lázní.</string>
+    <string name="e0127" id="1290" flag="0">Odpočiňme si do rána, můj pane - dnešek byl dost snadný, ale zítra…</string>
+    <string name="e0128" id="1300" flag="0">...Zítra se naučíš o boji, mé nejzajímavější přednášce.</string>
+    <string name="e0129" id="1310" flag="0">Do té doby…</string>
+    <string name="e0130" id="1320" flag="0">Probuďte se, můj pane!</string>
+    <string name="e0131" id="1330" flag="0">Jsme pod útokem, ale kde jsou?</string>
+    <string name="e0132" id="1340" flag="0">Vidíš malou ikonu zkřížených mečů uprostřed rozhraní?</string>
+    <string name="e0133" id="1350" flag="0">Pokud na to klikneš levým tlačítkem, budeš přesunut k probíhajícím bitvám, do nichž jsou zapojeny naše síly.</string>
+    <string name="e0134" id="1380" flag="0">Cannoneeři!</string>
+    <string name="e0135" id="1390" flag="0">A ten chlap s pochodní…to je Raider!</string>
+    <string name="e0136" id="1400" flag="0">Přes noc jsme vycvičili několik nových Dragon Warriors a čekají na vaše rozkazy!</string>
+    <string name="e0137" id="1410" flag="0">Rychle, zpět k našim silám!</string>
+    <string name="e0138" id="1415" flag="0">Vidíš malou mapu v pravém dolním rohu obrazovky?</string>
+    <string name="e0139" id="1416" flag="0">Pokud na to klikneš levým tlačítkem, náš pohled se okamžitě přesune na libovolné místo na mapě.</string>
+    <string name="e0140" id="1417" flag="0">Malé oranžové tečky představují naše soukmenovce a malé červené tečky představují nepřítele.</string>
+    <string name="e0141" id="1420" flag="0">Klikni levým tlačítkem na oranžové tečky na minimapě, abys se přesunul zpět k našim silám.</string>
+    <string name="e0142" id="1430" flag="0">Rychle vyberte Dragon Warriors!</string>
+    <string name="e0143" id="1440" flag="0">Vojákům můžete říct, aby běželi, dvojitým kliknutím pravým tlačítkem na nepřítele.</string>
+    <string name="e0144" id="1450" flag="0">Můžete také podržet klávesu Alt, když kliknete pravým tlačítkem, abyste vojákům rozkázali běžet.</string>
+    <string name="e0145" id="1460" flag="0">Všechno je…pryč.</string>
+    <string name="e0146" id="1470" flag="0">Tolik jich je mrtvých…</string>
+    <string name="e0147" id="1480" flag="0">Prosím, zkusme to znovu…</string>
+    <string name="e0148" id="1490" flag="0">Jsme zachráněni!</string>
+    <string name="e0149" id="1500" flag="0">Lidé vám děkují, pane.</string>
+    <string name="e0150" id="1510" flag="0">Všiml sis, že Cannoneer nemohl vystřelit z děla, když se s ním naši bojovníci utkali?</string>
+    <string name="e0151" id="1515" flag="0">Většina útočníků na dálku je v boji zblízka mnohem méně účinná.</string>
+    <string name="e0152" id="1520" flag="0">To znamená, že boj s nimi zblízka je dobrý způsob, jak je zneškodnit.</string>
+    <string name="e0153" id="1530" flag="0">Stejně tak bys měl bránit svým vlastním střeleckým vojákům v boji zblízka.</string>
+    <string name="e0154" id="1535" flag="0">Naši Dragon Warriors dnes v noci tvrdě bojovali, aby nás ochránili, takže je pro dnešní večer stáhnu.</string>
+    <string name="e0155" id="1536" flag="0">Doufám, že je dnes v noci už nebudeme potřebovat.</string>
+    <string name="e0156" id="1540" flag="0">...Cože?</string>
+    <string name="e0157" id="1550" flag="0">Zdá se, že jsem mluvil příliš brzy - Oheň!</string>
+    <string name="e0158" id="1560" flag="0">Rychle, musíme uhasit oheň!</string>
+    <string name="e0159" id="1570" flag="0">To musel udělat ten zatracený nájezdník.</string>
+    <string name="e0160" id="1580" flag="0">Hořící budova se postupně rozpadá.</string>
+    <string name="e0161" id="1581" flag="0">Čím prudší plameny, tím rychleji shoří.</string>
+    <string name="e0162" id="1585" flag="0">Vidíš malou ikonu ohně uprostřed rozhraní?</string>
+    <string name="e0163" id="1586" flag="0">Klikni na to levým tlačítkem a okamžitě se zaměříš na hořící budovu!</string>
+    <string name="e0164" id="1587" flag="0">Ach ne! Sparrow's Song hoří!</string>
+    <string name="e0165" id="1588" flag="0">Nebojte se, sestry, zachráníme vás!</string>
+    <string name="e0166" id="1590" flag="0">Podívej, rolník!</string>
+    <string name="e0167" id="1600" flag="0">Vyberte rolníka a přesuňte kurzor nad hořící budovu - všimněte si, že se kurzor změní na kurzor 'Uhasit'.</string>
+    <string name="e0168" id="1610" flag="0">Klikněte pravým tlačítkem pro potvrzení rozkazu a váš rolník se přesune uhasit tyto budovy.</string>
+    <string name="e0169" id="1620" flag="0">Rolnický hasič bude nabírat z nejbližšího zdroje vody a automaticky se vracet hasit plameny.</string>
+    <string name="e0170" id="1630" flag="0">I nejžhavější pekla lze uhasit jen několika vědry vody.</string>
+    <string name="e0171" id="1640" flag="0">Uf, to bylo těsné!</string>
+    <string name="e0172" id="1650" flag="0">Měli jsme štěstí, že poblíž byl rybník.</string>
+    <string name="e0173" id="1660" flag="0">Abyste se účinněji vypořádali s ohněm, stavějte města poblíž rybníků nebo jiných zdrojů vody.</string>
+    <string name="e0174" id="1661" flag="0">Můj pane, mohu tě pokorně požádat o opravu Sparrow's Song?</string>
+    <string name="e0175" id="1662" flag="0">Prosím, vyberte hrdinného rolníka, který zachránil můj domov.</string>
+    <string name="e0176" id="1663" flag="0">V dolní části rozhraní uvidíš modrou ikonu s ikonou kladiva.</string>
+    <string name="e0177" id="1664" flag="0">Tohle je příkaz 'Opravit'.</string>
+    <string name="e0178" id="1665" flag="0">Prosím, vyberte příkaz Opravit a klikněte pravým tlačítkem na lázně.</string>
+    <string name="e0179" id="1666" flag="0">Ach, děkuji ti, můj pane!</string>
+    <string name="e0180" id="1667" flag="0">Myslím, že já ani mé sestry ti nikdy nebudeme moci dost poděkovat za tvou štědrost.</string>
+    <string name="e0181" id="1668" flag="0">Teď bychom měli myslet na budoucnost New Issenu…</string>
+    <string name="e0182" id="1669" flag="0">Můj pane, omlouvám se, že žádám tak nepřiměřenou věc - prosím, odpusť mi a půjdeme dál.</string>
+    <string name="e0183" id="1670" flag="0">Ach bože, neuhasili jsme to včas…</string>
+    <string name="e0184" id="1680" flag="0">Naštěstí všechny mé sestry bezpečně unikly.</string>
+    <string name="e0185" id="1685" flag="0">Nic v tomhle životě není trvalé - vždycky budou jiné lázně, předpokládám.</string>
+    <string name="e0186" id="1690" flag="0">Je čas postavit nějakou obranu města, abychom zabránili tomu, aby se takové nájezdy opakovaly.</string>
+    <string name="e0187" id="1700" flag="0">Vyberte rolníka.</string>
+    <string name="e0188" id="1710" flag="0">Pokud se podíváš na rozhraní, uvidíš, že teď můžeme stavět strážní věže.</string>
+    <string name="e0189" id="1720" flag="0">Watchtowers jsou impozantní obrana, ale můžeme jich udržovat jen omezený počet.</string>
+    <string name="e0190" id="1730" flag="0">Jak naše město roste a získává určité stavby, budeme moci podporovat další strážní věže.</string>
+    <string name="e0191" id="1740" flag="0">Postavme strážní věž.</string>
+    <string name="e0192" id="1750" flag="0">Dokud čekáme na dokončení Watchtower, měli bychom čas využít k výcviku Archera.</string>
+    <string name="e0193" id="1760" flag="0">Vidíte, Watchtowers musí být obsazeny vojáky, aby byly účinné.</string>
+    <string name="e0194" id="1765" flag="0">Také jsou nejužitečnější pro střelecké jednotky, jako je Lučištník.</string>
+    <string name="e0195" id="1770" flag="0">Výborně.</string>
+    <string name="e0196" id="1780" flag="0">Vyberte nového Archer a klikněte pravým tlačítkem na naši novou Watchtower.</string>
+    <string name="e0197" id="1790" flag="0">Jakmile bude Archer ve Watchtower, bude nejen chráněný, ale získá i větší sílu útoku, dosah a dohled.</string>
+    <string name="e0198" id="1800" flag="0">Dobře!</string>
+    <string name="e0199" id="1810" flag="0">Kromě dalších sil má každá strážní věž svou vlastní zvláštní schopnost.</string>
+    <string name="e0200" id="1820" flag="0">Klikni levým tlačítkem na naši novou strážní věž, abys ji vybral.</string>
+    <string name="e0201" id="1830" flag="0">Podívej se do levého dolního rohu rozhraní.</string>
+    <string name="e0202" id="1840" flag="0">Strážní věže Dragonu používají schopnost Daze, ale naše zpravodajství ukazuje, že věže jiných klanů jsou odlišné.</string>
+    <string name="e0203" id="1850" flag="0">Schopnost lze použít jen tehdy, když je Watchtower nabitá dostatečnou duchovní silou.</string>
+    <string name="e0204" id="1860" flag="0">Tato síla je znázorněna měřičem nabití vedle tlačítka pro aktivaci schopnosti.</string>
+    <string name="e0205" id="1870" flag="0">Když je obrana vaší základny v pořádku, měli bychom nyní udeřit na nepřítele.</string>
+    <string name="e0206" id="1880" flag="0">Naši zvědové hlásí, že nepřátelé útočí z tohoto místa.</string>
+    <string name="e0207" id="1890" flag="0">Aha!</string>
+    <string name="e0208" id="1900" flag="0">Udělali taktickou chybu!</string>
+    <string name="e0209" id="1910" flag="0">Postavili své město u paty útesu, což můžeme využít ve svůj prospěch.</string>
+    <string name="e0210" id="1920" flag="0">Pokud zaútočíme z vyvýšeného místa, jistě zvítězíme!</string>
+    <string name="e0211" id="1930" flag="0">Z vyvýšeného místa budou naše útoky silnější a budeme chráněni před nepřátelskými útoky, stejně jako v našich strážních věžích.</string>
+    <string name="e0212" id="1940" flag="0">Vycvič tři Archers a vyženeme tyhle darebáky z této provincie nadobro!</string>
+    <string name="e0213" id="1950" flag="0">Výborně, pane, náš útočný tým je připraven!</string>
+    <string name="e0214" id="1960" flag="0">Přesuň naše vojáky na místo označené na minimapě a zaútoč!</string>
+    <string name="e0215" id="1970" flag="0">Výborně, nepřítel byl rozprášen!</string>
+    <string name="e0216" id="1980" flag="0">Jejich chatrč však stále stojí a naše šípy nejsou proti budovám moc účinné…</string>
+    <string name="e0217" id="1990" flag="0">Možná to můžeme rozdrtit těmihle balvany na kopci?</string>
+    <string name="e0218" id="2000" flag="0">Vyberte jednoho ze svých Archers a klikněte pravým tlačítkem na balvan, abyste ho zatlačili.</string>
+    <string name="e0219" id="2010" flag="0">Balvan se bude kutálet směrem, kterým je tlačen, takže srovnejte Archera s budovou, abyste ho tlačili správným směrem.</string>
+    <string name="e0220" id="2020" flag="0">Tato provincie je konečně zbavena té nepřátelské spiny!</string>
+    <string name="e0221" id="2030" flag="0">Hmmm, došly nám balvany…</string>
+    <string name="e0222" id="2040" flag="0">Hádám, že nemáme jinou volbu - budeme muset použít naše šípy.</string>
+    <string name="e0223" id="2050" flag="0">Bude to trvat déle, ale nakonec zvítězíme.</string>
+    <string name="e0224" id="2060" flag="0">Dnes se toho tolik stalo a město je stále v troskách.</string>
+    <string name="e0225" id="2070" flag="0">Prosím, odpočiňte si na zítřejší výcvik, můj pane.</string>
+    <string name="e0226" id="2080" flag="0">Vedl sis dobře a musíme město obnovit.</string>
+    <string name="e0227" id="2090" flag="0">Do té doby dobře odpočívej.</string>
+    <string name="e0228" id="2100" flag="0">Ach, mnohem lepší - město je opravené a lidé se mohou vrátit ke svému každodennímu životu.</string>
+    <string name="e0229" id="2110" flag="0">Když je New Issen zabezpečený, je čas začít osvobozovat další provincie od našich nepřátel.</string>
+    <string name="e0230" id="2120" flag="0">...ale na takový útok nejsme připraveni.</string>
+    <string name="e0231" id="2130" flag="0">Dovol mi pomoci ti připravit tvé síly na nadcházející bitvy.</string>
+    <string name="e0232" id="2140" flag="0">Je toho hodně, co můžete udělat pro úpravu a zlepšení účinnosti své armády v boji.</string>
+    <string name="e0233" id="2150" flag="0">Nejzákladnější je nasedání na koně.</string>
+    <string name="e0234" id="2155" flag="0">Většina vojáků může jezdit do bitvy na koních a získat tak značné výhody.</string>
+    <string name="e0235" id="2160" flag="0">Zkusme dát vojákovi koně, co říkáš?</string>
+    <string name="e0236" id="2180" flag="0">Tady jsou stáje.</string>
+    <string name="e0237" id="2190" flag="0">Tato budova zkrotí divoké koně a připraví je na boj.</string>
+    <string name="e0238" id="2200" flag="0">Ale kde seženeme divoké koně?</string>
+    <string name="e0239" id="2210" flag="0">Ach, vypadá to, že tenhle rolník nějakou našel.</string>
+    <string name="e0240" id="2220" flag="0">Divocí koně budou na minimapě vždy viditelní jako hnědé tečky, takže na ně dávejte pozor.</string>
+    <string name="e0241" id="2230" flag="0">Vyberte ho a klikněte pravým tlačítkem na koně, abyste zahájili nahánění.</string>
+    <string name="e0242" id="2240" flag="0">Spřátelit se s divokými koňmi není snadný úkol.</string>
+    <string name="e0243" id="2250" flag="0">Jakmile se s ním spřátelí, kůň bude tvého rolníka následovat zpět do stájí.</string>
+    <string name="e0244" id="2260" flag="0">Teď, když byl kůň zkrocen, nasedněme na něj.</string>
+    <string name="e0245" id="2270" flag="0">Vyberte tohoto Spearman a klikněte pravým tlačítkem na Stables.</string>
+    <string name="e0246" id="2280" flag="0">Výborně.</string>
+    <string name="e0247" id="2290" flag="0">Na koni jsou jednotky odolnější vůči útokům zblízka a v bitvě působí větší poškození.</string>
+    <string name="e0248" id="2300" flag="0">Kromě toho klany používající koně cvičí tyto oře s dalším vlastním útokem.</string>
+    <string name="e0249" id="2310" flag="0">Vyberte Spearman, kterého jste právě posadili na koně.</string>
+    <string name="e0250" id="2320" flag="0">Vidíš to tlačítko pod jeho portrétem?</string>
+    <string name="e0251" id="2330" flag="0">Po stisknutí tohoto tlačítka se spustí schopnost koně Trample.</string>
+    <string name="e0252" id="2340" flag="0">Trample způsobuje značné poškození všem nepřátelům, kteří koně obklopují, ale vyčerpá část jeho výdrže.</string>
+    <string name="e0253" id="2350" flag="0">Výdrž je znázorněna modrým pruhem pod zeleným pruhem zdraví každého vojáka</string>
+    <string name="e0254" id="2355" flag="0">Když jakýkoli voják běží nebo používá schopnost, spotřebuje výdrž.</string>
+    <string name="e0255" id="2360" flag="0">Trample je účinné útočně i obranně, ale váš kůň poté nebude moci běžet tak dlouho, takže ho používejte opatrně.</string>
+    <string name="e0256" id="2370" flag="0">Rolníci mohou používat i koně.</string>
+    <string name="e0257" id="2380" flag="0">I když na nich nejezdí, mohou je používat jako soumarské koně k účinnému převážení více surovin do Peasant Huts.</string>
+    <string name="e0258" id="2390" flag="0">Nakonec může voják sesednout tak, že ho vybereš a klikneš levým tlačítkem na tlačítko ""Sesednout"" v pravé dolní části rozhraní.</string>
+    <string name="e0259" id="2395" flag="0">To je asi vše, co je třeba vědět o koních, můj pane.</string>
+    <string name="e0260" id="2400" flag="0">Druhý typ vylepšení se nazývá 'BattleGear.'</string>
+    <string name="e0261" id="2401" flag="0">Okamžik, můj pane…</string>
+    <string name="e0262" id="2402" flag="0">Prosím, dej mi chvilku, abych popadl dech…</string>
+    <string name="e0263" id="2410" flag="0">BattleGear vylepšuje vojáky tím, že jim dává další síly.</string>
+    <string name="e0264" id="2420" flag="0">Například Lučištník je typicky účinný voják proti pěchotě…</string>
+    <string name="e0265" id="2425" flag="0">…Ale určitý BattleGear mu umožní střílet ohnivé šípy k ničení budov.</string>
+    <string name="e0266" id="2430" flag="0">Klan Dragon získává BattleGear výcvikem v určitých budovách, ale jiné klany mohou mít zcela odlišné přístupy.</string>
+    <string name="e0267" id="2440" flag="0">Vyberte Dragon Warriora a rozkažte mu vstoupit do Shrine.</string>
+    <string name="e0268" id="2450" flag="0">Dragon Warrior medituje uvnitř svatyně a odemyká sílu hluboko v sobě, kterou použije v boji.</string>
+    <string name="e0269" id="2460" flag="0">Výborně - tvůj Dragon Warrior získal schopnost používat 'Chi Shield.'</string>
+    <string name="e0270" id="2470" flag="0">Teď to zkusme použít - vyber Dragon Warriora.</string>
+    <string name="e0271" id="2480" flag="0">Vidíš to nové tlačítko pod portrétem Dragon Warriora?</string>
+    <string name="e0272" id="2490" flag="0">Klikni na to levým tlačítkem a uvidíš, co se stane.</string>
+    <string name="e0273" id="2500" flag="0">Aktivovali jste Chi Shield.</string>
+    <string name="e0274" id="2510" flag="0">Dokud je aktivní, Dragon Warrior navenek soustředí svou životní sílu, aby se ochránil.</string>
+    <string name="e0275" id="2520" flag="0">Soustředění potřebné k udržení Chi Shield ho činí nepohyblivým, ale je zcela odolný vůči poškození.</string>
+    <string name="e0276" id="2530" flag="0">Jako odvrácení pozornosti nemá Chi Shield obdoby.</string>
+    <string name="e0277" id="2540" flag="0">Všimni si, že jeho výdrž neustále ubývá.</string>
+    <string name="e0278" id="2550" flag="0">Chi Shield lze kdykoli vypnout, ale automaticky se rozplyne, když se vyčerpá výdrž Dragon Warriora.</string>
+    <string name="e0279" id="2555" flag="0">Ne všechny BattleGear používají výdrž.</string>
+    <string name="e0280" id="2556" flag="0">Některé lze používat neomezeně, některé mají přísná omezení a některé dokonce spotřebovávají zdraví uživatele.</string>
+    <string name="e0281" id="2557" flag="0">Pro více informací o funkci BattleGearu najeď kurzorem na tlačítko a zkontroluj popisek na levé straně obrazovky.</string>
+    <string name="e0282" id="2560" flag="0">Každý typ bojovníka získává z budov BattleGear jiné schopnosti, takže experimentuj a zkus cvičit různé jednotky.</string>
+    <string name="e0283" id="2570" flag="0">A teď poslední typ vylepšení.</string>
+    <string name="e0284" id="2580" flag="0">Během předchozích bitev jsi byl požehnán několika body Yangu.</string>
+    <string name="e0285" id="2590" flag="0">Tyto žetony duchovní síly se získávají v boji.</string>
+    <string name="e0286" id="2595" flag="0">Čím lépe naše síly bojují, tím rychleji je získáme.</string>
+    <string name="e0287" id="2600" flag="0">Jako vznešený a osvícený klan jsme získali body Yangu.</string>
+    <string name="e0288" id="2605" flag="0">Ty jsou označeny bílými žetony nalevo od centrální ikony Yin Yang v rozhraní.</string>
+    <string name="e0289" id="2610" flag="0">Temnější klany, jako naši útočníci ze Serpenta, získávají černé žetony Yinu.</string>
+    <string name="e0290" id="2620" flag="0">Jakmile ho získáme, můžeme soustředit Yang a posílit bojovou zdatnost našich sil.</string>
+    <string name="e0291" id="2630" flag="0">Vyberte Dojo kliknutím levým tlačítkem.</string>
+    <string name="e0292" id="2635" flag="0">Můj pane, tohle je Střelnice.</string>
+    <string name="e0293" id="2636" flag="0">Dojo je budova nalevo.</string>
+    <string name="e0294" id="2637" flag="0">Prosím, vyberte Dojo, abyste mohli pokračovat v učení technik.</string>
+    <string name="e0295" id="2640" flag="0">Na pravé straně rozhraní si všimnete dvou ikon.</string>
+    <string name="e0296" id="2650" flag="0">Každá z nich je 'Technika', vylepšení kupované za Yin nebo Yang.</string>
+    <string name="e0297" id="2660" flag="0">Na rozdíl od BattleGear, které vylepšuje jen jednotlivce, Techniques vylepšují celé řady vojáků!</string>
+    <string name="e0298" id="2670" flag="0">Když najedeš myší na tyto ikony, můžeš si přečíst účinky techniky v popisku na levé straně obrazovky.</string>
+    <string name="e0299" id="2680" flag="0">Začni se učit jednu z těchto technik kliknutím levým tlačítkem na její ikonu.</string>
+    <string name="e0300" id="2681" flag="0">Předpokládám, že neuškodí naučit se jednu z technik Střelnice, můj pane.</string>
+    <string name="e0301" id="2690" flag="0">Dobře.</string>
+    <string name="e0302" id="2700" flag="0">Dokud mistři výcvikové budovy meditují nad zvolenou technikou, nebudou moci přijímat nové učedníky, takže plánujte dopředu.</string>
+    <string name="e0303" id="2710" flag="0">Výborně!</string>
+    <string name="e0304" id="2720" flag="0">Všichni stávající Kopiníci zesílili a všichni budoucí Kopiníci z toho budou těžit také.</string>
+    <string name="e0305" id="2730" flag="0">Účinné používání technik ti může dát výhodu nad protivníkem.</string>
+    <string name="e0306" id="2735" flag="0">Používejte je moudře jako doplněk své stávající strategie.</string>
+    <string name="e0307" id="2740" flag="0">Když jsou vylepšení hotová, dokončili jsme váš výcvik.</string>
+    <string name="e0308" id="2750" flag="0">Zamysli se nad tím, co ses dnes naučil.</string>
+    <string name="e0309" id="2760" flag="0">Pokud na něco zapomeneš a budeš si chtít tyto lekce projít znovu, bude mi ctí je s tebou zopakovat.</string>
+    <string name="e0310" id="2770" flag="0">Můj pane?</string>
+    <string name="e0311" id="2780" flag="0">Je všechno v pořádku?</string>
+    <string name="e0312" id="2790" flag="0">Pokračujme ve tvém výcviku, můj pane.</string>
+    <string name="e0313" id="2800" flag="0">Zopakuji, co jsem řekl, pro případ, že jsi zapomněl.</string>
+    <string name="e0314" id="2810" flag="0">Můj pane, měli bychom jednat rychle.</string>
+    <string name="e0315" id="2820" flag="0">Můj pane, jednotka je potřeba tady.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Plamen je v nebezpečí!</string>
+    <string name="e0001" id="220" flag="0">Jaké jsou vaše rozkazy?</string>
+    <string name="e0002" id="230" flag="0">Nemám čas mluvit.</string>
+    <string name="e0003" id="240" flag="0">Potřebujeme každého muže k ochraně Soul Flame.</string>
+    <string name="e0004" id="250" flag="0">Pokud Vlci uhasí Plamen, budeme k nim vázáni.</string>
+    <string name="e0005" id="260" flag="0">Tak mě následuj, ale buď opatrný.</string>
+    <string name="e0006" id="270" flag="0">Někteří ninja už slouží Wolf.</string>
+    <string name="e0007" id="280" flag="0">Teď patříme Wolf.</string>
+    <string name="e0008" id="290" flag="0">Zabij Serpenta!</string>
+    <string name="e0009" id="300" flag="0">Co je tohle?</string>
+    <string name="e0010" id="310" flag="0">Jsme zrazeni - zabijte Serpent!</string>
+    <string name="e0011" id="320" flag="0">Jaké jsou vaše rozkazy?</string>
+    <string name="e0012" id="330" flag="0">Jsme vašimi dlužníky.</string>
+    <string name="e0013" id="340" flag="0">Platíš stejně dobře jako tvůj otec?</string>
+</resources>

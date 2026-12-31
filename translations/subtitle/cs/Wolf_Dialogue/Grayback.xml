@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">A Lotus?</string>
+    <string name="e0001" id="220" flag="0">Pošli Longtootha a jeho armádu k jejich pevnosti a srovnej ji se zemí.</string>
+    <string name="e0002" id="230" flag="0">Je čas, aby se Lotus naučil, jaké to je ztratit domov.</string>
+    <string name="e0003" id="240" flag="0">A co Orb?</string>
+    <string name="e0004" id="250" flag="0">S vaším druhem neobchodujeme.</string>
+    <string name="e0005" id="260" flag="0">Chceme opustit tuto zemi, ale ne za vaši cenu.</string>
+    <string name="e0006" id="270" flag="0">Proč bys nám to dával?</string>
+    <string name="e0007" id="280" flag="0">Říkal jsem ti, že neobchodujeme s...</string>
+    <string name="e0008" id="290" flag="0">Síla vrátit se domů...</string>
+    <string name="e0009" id="300" flag="0">Ještě jsem s tebou neskončil!  Vrať se!</string>
+    <string name="e0010" id="310" flag="0">Jdeš příliš pozdě!</string>
+    <string name="e0011" id="320" flag="0">Podívej!</string>
+    <string name="e0012" id="330" flag="0">Jdeme domů!</string>
+    <string name="e0013" id="340" flag="0">Wolf se nikdy neskloní před Serpent!</string>
+</resources>

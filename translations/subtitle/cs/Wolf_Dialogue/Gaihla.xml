@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">(Tichý křik)</string>
+    <string name="e0001" id="220" flag="0">Ach!  Pálí to!</string>
+    <string name="e0002" id="230" flag="0">Ach, děkuji!</string>
+    <string name="e0003" id="240" flag="0">Ale kam zmizel všechen les?</string>
+    <string name="e0004" id="250" flag="0">Spal jsem příliš dlouho!</string>
+    <string name="e0005" id="260" flag="0">Prokletí horníci - zaplatí za svou neopatrnost!</string>
+</resources>

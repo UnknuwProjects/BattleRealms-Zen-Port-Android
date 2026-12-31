@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Hledáš něco?</string>
+    <string name="e0001" id="220" flag="0">Není tady a my jsme opustili jeho službu.</string>
+    <string name="e0002" id="230" flag="0">Jeho tvrz padla a on je na útěku.</string>
+    <string name="e0003" id="240" flag="0">Kromě toho nám už týden nezaplatil.</string>
+    <string name="e0004" id="250" flag="0">Co?</string>
+    <string name="e0005" id="260" flag="0">Ten had!</string>
+    <string name="e0006" id="270" flag="0">Tohle je dvakrát tolik, než nám platil!</string>
+    <string name="e0007" id="280" flag="0">Tak veď.</string>
+</resources>

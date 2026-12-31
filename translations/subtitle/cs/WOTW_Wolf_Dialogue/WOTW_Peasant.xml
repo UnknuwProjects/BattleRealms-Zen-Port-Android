@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="3000" flag="0">Je mi líto, Graybacku, ale proti Lotusu nikdy nevyhraješ.</string>
+    <string name="e0001" id="3010" flag="0">Nenabízíš nám nic než smrt… a Budo nám nabídl jídlo.</string>
+    <string name="e0002" id="8000" flag="0">Prosím, neber mě zpátky do klece!</string>
+</resources>

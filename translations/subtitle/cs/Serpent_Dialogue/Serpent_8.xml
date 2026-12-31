@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Vrahu!</string>
+    <string name="e0001" id="220" flag="0">Zabil vlastního otce!</string>
+    <string name="e0002" id="230" flag="0">Podívej - pořád nosí černý nůž!</string>
+    <string name="e0003" id="240" flag="0">My... my pracujeme pro Shinju.</string>
+    <string name="e0004" id="250" flag="0">Jeho muži nás pořád sledují z doja a strážní věže.</string>
+    <string name="e0005" id="260" flag="0">The Butcher přichází!  Utíkejte!</string>
+    <string name="e0006" id="270" flag="0">Ach ne - to je The Butcher!</string>
+    <string name="e0007" id="280" flag="0">Jsme loajální Serpent!</string>
+    <string name="e0008" id="290" flag="0">Otomo nás vyhnal z našich domovů!</string>
+</resources>

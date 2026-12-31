@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="8010" flag="0">Budu. Děkuji, že jsi mě zachránil.</string>
+    <string name="e0001" id="8020" flag="0">Přišel jsi mě požádat o pomoc proti Yvaine.</string>
+    <string name="e0002" id="8030" flag="0">Jsi statečný a silný... udělám, co budu moci.</string>
+    <string name="e0003" id="9000" flag="0">Je mi taková zima…možná bychom si tady měli odpočinout…</string>
+    <string name="e0004" id="9010" flag="0">Ten sníh mě zabíjí, Graybacku.</string>
+    <string name="e0005" id="9020" flag="0">Je to úplně opuštěné?</string>
+    <string name="e0006" id="9030" flag="0">Už nemohu dál…</string>
+    <string name="e0007" id="13010" flag="0">Ne.</string>
+    <string name="e0008" id="13020" flag="0">Cítím, jak se přirozená rovnováha vrací...Yvaine je pryč.</string>
+    <string name="e0009" id="13030" flag="0">Sám White Wolf tě musel ochránit.</string>
+    <string name="e0010" id="13040" flag="0">Tohle je velké vítězství, ale jednoho dne budeme čelit novým výzvám.</string>
+    <string name="e0011" id="13050" flag="0">Yvaine byla milenkou pana Zymetha… jednoho dne mohli klanu vládnout společně.</string>
+    <string name="e0012" id="13060" flag="0">Jsem si jistý, že Zymeth se pokusí pomstít její smrt.</string>
+    <string name="e0013" id="93000" flag="0">Soban mu říkal Shale Lord… nemluví často.</string>
+    <string name="e0014" id="93010" flag="0">Věřím, že býval otrokem Vlků.</string>
+    <string name="e0015" id="93020" flag="0">Všechno je součástí přirozeného řádu -- i tahle podivná bytost.</string>
+    <string name="e0016" id="93030" flag="0">Ne…nedokázal jsem ochránit ani své vlastní Sanctuary.</string>
+    <string name="e0017" id="93033" flag="0">Dokud Yvaine používá magii našeho vlastního klanu, jsem bezmocný.</string>
+    <string name="e0018" id="93038" flag="0">Budeš potřebovat mou pomoc, aby Yvaine nezmrazila zemi k smrti.</string>
+    <string name="e0019" id="93040" flag="0">Mohu tě zavést do její horské pevnosti…viděl jsem cestu ve svých snech.</string>
+    <string name="e0020" id="93050" flag="0">Ale ty jsi Pán Vlků.</string>
+</resources>

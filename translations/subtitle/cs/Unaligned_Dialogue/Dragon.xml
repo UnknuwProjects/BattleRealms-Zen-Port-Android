@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0">Vedl sis dobře, synu Serpenta.</string>
+    <string name="e0001" id="10" flag="0">Ptej se teď.</string>
+    <string name="e0002" id="20" flag="0">Je to v rukou klanu Lotus.</string>
+    <string name="e0003" id="30" flag="0">Na Orbu už nezáleží.</string>
+    <string name="e0004" id="40" flag="0">Jen Lotus věří v jeho sílu.</string>
+    <string name="e0005" id="50" flag="0">Jejich víra tomu dává život.</string>
+    <string name="e0006" id="60" flag="0">Tarrant použil Orb, aby soustředil to, co už v něm bylo.</string>
+    <string name="e0007" id="70" flag="0">Tarrant věřil v jeho sílu a jeho víra mu dala život.</string>
+    <string name="e0008" id="80" flag="0">Samozřejmě.</string>
+    <string name="e0009" id="90" flag="0">Jsi Serpent.  Staň se Dragon.</string>
+    <string name="e0010" id="100" flag="0">Postav se zlu a poraz ho, jako to udělal Tarrant.</string>
+    <string name="e0011" id="110" flag="0">Už jsi tomu čelil předtím.</string>
+    <string name="e0012" id="120" flag="0">Jsem vždycky tady.</string>
+    <string name="e0013" id="130" flag="0">Proč syn Serpenta přichází na toto místo?</string>
+    <string name="e0014" id="140" flag="0">Tvůj otec mě odmítl.</string>
+    <string name="e0015" id="150" flag="0">Od dne, kdy se narodil, mu tma bránila ve světle.</string>
+    <string name="e0016" id="160" flag="0">Nikdy nebyl skutečně naživu.</string>
+    <string name="e0017" id="170" flag="0">Jsi jiný, synu Serpenta?</string>
+    <string name="e0018" id="180" flag="0">Tak víš, čím nejsi.</string>
+    <string name="e0019" id="185" flag="0">Co jsi zač?</string>
+    <string name="e0020" id="190" flag="0">To, co chceš, není to, čím jsi.</string>
+    <string name="e0021" id="200" flag="0">Nejdřív mi ukaž, co dokážeš sám.</string>
+    <string name="e0022" id="210" flag="0">Setkej se se mnou na vrcholu hory a zodpovím tvé otázky.</string>
+    <string name="e0023" id="220" flag="0">Nejsi syn Serpenta.</string>
+    <string name="e0024" id="230" flag="0">Jsi spoután svými strachy.</string>
+    <string name="e0025" id="240" flag="0">Nech temnotu, aby tě pohltila...</string>
+    <string name="e0026" id="250" flag="0">Čtyři praví muži...</string>
+    <string name="e0027" id="260" flag="0">Obětuj jejich krev...</string>
+    <string name="e0028" id="270" flag="0">Povolej mě.</string>
+    <string name="e0029" id="280" flag="0">Zapomeň na Orb...</string>
+    <string name="e0030" id="290" flag="0">Staň se Dragonem...</string>
+</resources>

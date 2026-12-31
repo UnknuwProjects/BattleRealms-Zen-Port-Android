@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="400" flag="0">Jsem Kenji z klanu Serpent a můj předek zlomil svět.</string>
+    <string name="e0001" id="410" flag="0">Horda ničila vše, co jí stálo v cestě, takže shromáždil klan a uprchl na jih a zachránil, co málo mohl.</string>
+    <string name="e0002" id="420" flag="0">Ale když se dostali na Vysokou plošinu, už nebylo kam utéct.</string>
+    <string name="e0003" id="430" flag="0">Tarrant zemřel, aniž věděl, co jeho rozhodnutí zůstat doopravdy znamenalo.</string>
+    <string name="e0004" id="440" flag="0">Nevěděl, že Horda bude jen prvním z mnoha nepřátel, kteří budou sužovat klan Serpent.</string>
+    <string name="e0005" id="450" flag="0">Nemohl vědět, že bez síly Orbu, která by je vedla, budou jeho potomci slabí a zlí.</string>
+    <string name="e0006" id="460" flag="0">Měl vůbec někdy skutečně na výběr?</string>
+    <string name="e0007" id="470" flag="0">Už je to dlouho, Otomo.</string>
+    <string name="e0008" id="480" flag="0">Neříkej mi tak.</string>
+    <string name="e0009" id="490" flag="0">Ta čepel byla sedm let mým břemenem.</string>
+    <string name="e0010" id="500" flag="0">Pokud tak dychtíš pomstít Serpenta, zvedni to.</string>
+    <string name="e0011" id="510" flag="0">Zvedni to!</string>
+    <string name="e0012" id="520" flag="0">Bandité pracovali pro Shinju?</string>
+    <string name="e0013" id="530" flag="0">Shinja mému otci věrně sloužil celé roky.</string>
+    <string name="e0014" id="540" flag="0">Setkal by se se mnou?</string>
+    <string name="e0015" id="550" flag="0">Nevrátil jsem se, abych opakoval chyby svého otce.</string>
+    <string name="e0016" id="560" flag="0">Budu potřebovat Shinju.</string>
+    <string name="e0017" id="570" flag="0">Je konec.</string>
+    <string name="e0018" id="580" flag="0">Víš, kdo jsem.</string>
+    <string name="e0019" id="590" flag="0">Kde je Orb Serpenta?</string>
+    <string name="e0020" id="600" flag="0">Byl jsi pověřen ochranou Orbu.</string>
+    <string name="e0021" id="610" flag="0">Kde to je?</string>
+    <string name="e0022" id="620" flag="0">Ne - on by to udělal.</string>
+    <string name="e0023" id="630" flag="0">Jak Labutí jezírko přežilo?</string>
+    <string name="e0024" id="640" flag="0">Ukaž mi nejbezpečnější cestu.</string>
+    <string name="e0025" id="650" flag="0">Tohle jsem nechtěl.</string>
+    <string name="e0026" id="660" flag="0">Tahle země se nikdy nemění.</string>
+    <string name="e0027" id="670" flag="0">Měli hodně praxe.</string>
+    <string name="e0028" id="680" flag="0">Když je do země nezadupáváme my, jsou to jejich čarodějní páni.</string>
+    <string name="e0029" id="690" flag="0">Prozatím.</string>
+    <string name="e0030" id="700" flag="0">Myslíš, že budeš vládnout ty.</string>
+    <string name="e0031" id="710" flag="0">Ne tak, jak s tím bojuje otec.</string>
+    <string name="e0032" id="720" flag="0">Musí existovat lepší způsob.</string>
+    <string name="e0033" id="730" flag="0">Nejsem můj otec, Otomo.</string>
+    <string name="e0034" id="740" flag="0">Ne mnoho.</string>
+    <string name="e0035" id="750" flag="0">Záleží na tom?</string>
+    <string name="e0036" id="760" flag="0">Ne.</string>
+    <string name="e0037" id="770" flag="0">Pokud budeme pokračovat, můžeme do soumraku dorazit k Labutímu jezírku.</string>
+    <string name="e0038" id="780" flag="0">Zloděj... proč tu byl?</string>
+    <string name="e0039" id="790" flag="0">Mám.</string>
+    <string name="e0040" id="800" flag="0">Dostal Orb Serpenta?</string>
+    <string name="e0041" id="810" flag="0">Nemám čas na hádanky, ženo.</string>
+    <string name="e0042" id="820" flag="0">Ne.  Půjdeme do Serpentholmu.</string>
+    <string name="e0043" id="830" flag="0">Nemám spor s ostatními klany.</string>
+    <string name="e0044" id="840" flag="0">Viděl jsi Orb.  Je skutečný.</string>
+    <string name="e0045" id="850" flag="0">Pokud se to má udělat, udělejme to rychle.</string>
+    <string name="e0046" id="860" flag="0">Dejme tomuhle povýšeneckému klanu lekci.</string>
+    <string name="e0047" id="870" flag="0">Vidím to.</string>
+    <string name="e0048" id="880" flag="0">Není to klan Lotus.</string>
+    <string name="e0049" id="890" flag="0">Když se Orb probudí, probudí se i Dragon.</string>
+    <string name="e0050" id="900" flag="0">Říká nám, abychom si pospíšili.</string>
+    <string name="e0051" id="910" flag="0">Neříká se tomu Dragon's Spire pro nic za nic.</string>
+    <string name="e0052" id="920" flag="0">Udržuj muže v pohybu.</string>
+    <string name="e0053" id="930" flag="0">Dnes v noci už znovu nezastavíme.</string>
+    <string name="e0054" id="940" flag="0">Serpentholm.</string>
+    <string name="e0055" id="950" flag="0">Jdou po Orbu, ne po mně.</string>
+    <string name="e0056" id="960" flag="0">Klíč k Serpentholmu.</string>
+    <string name="e0057" id="970" flag="0">Zatímco jsem byl pryč, našel jsem si nové přátele.</string>
+    <string name="e0058" id="980" flag="0">Kde jsi, Serpente?</string>
+    <string name="e0059" id="990" flag="0">Ukaž se, starče!</string>
+    <string name="e0060" id="1000" flag="0">Dnes v noci se neschováš za své gejši!</string>
+    <string name="e0061" id="1010" flag="0">Ať jsem druhý syn nebo desátý, donutím tě mě slyšet!</string>
+    <string name="e0062" id="1020" flag="0">Probuď se!</string>
+    <string name="e0063" id="1030" flag="0">(zalapání po dechu)</string>
+    <string name="e0064" id="1040" flag="0">A ten, kdo ukradl Orb?</string>
+    <string name="e0065" id="1050" flag="0">Ale ztratil jsi ho.</string>
+    <string name="e0066" id="1060" flag="0">Vím.</string>
+    <string name="e0067" id="1070" flag="0">To zabilo Serpenta.</string>
+    <string name="e0068" id="1080" flag="0">Už na tom nezáleží.</string>
+    <string name="e0069" id="1090" flag="0">Podívej.</string>
+    <string name="e0070" id="1100" flag="0">Dragon a Orb jsou jedno.</string>
+    <string name="e0071" id="1110" flag="0">Nikdy ses nepodíval.</string>
+    <string name="e0072" id="1120" flag="0">Není.</string>
+    <string name="e0073" id="1130" flag="0">Orb byl jen polovinou Tarrantovy síly.</string>
+    <string name="e0074" id="1140" flag="0">Ne.</string>
+    <string name="e0075" id="1150" flag="0">Musím jít k Dragon's Spire.</string>
+    <string name="e0076" id="1160" flag="0">Ne.  Potřebuji tě tady.</string>
+    <string name="e0077" id="1170" flag="0">Nech Shinju, ať zadržuje Lotus a Vlky, pokud dokáže.</string>
+    <string name="e0078" id="1180" flag="0">Hledám Orb Serpenta.</string>
+    <string name="e0079" id="1190" flag="0">Zloděj nebyl z Lotus.</string>
+    <string name="e0080" id="1200" flag="0">Tarrant použil Orb, aby rozbil svět.</string>
+    <string name="e0081" id="1210" flag="0">Ale...</string>
+    <string name="e0082" id="1220" flag="0">Země musí být uzdravena.</string>
+    <string name="e0083" id="1230" flag="0">Bez Orbu, jak napravím škodu, kterou můj klan způsobil?</string>
+    <string name="e0084" id="1240" flag="0">Jaké zlo?</string>
+    <string name="e0085" id="1250" flag="0">Počkej... kde tě najdu?</string>
+    <string name="e0086" id="1260" flag="0">Čas draka skončil.</string>
+    <string name="e0087" id="1265" flag="0">Neměli jsme k němu chodit.</string>
+    <string name="e0088" id="1270" flag="0">Shinja.</string>
+    <string name="e0089" id="1280" flag="0">Skol ho.</string>
+    <string name="e0090" id="1290" flag="0">Byli jsme zrazeni.</string>
+    <string name="e0091" id="1300" flag="0">Ne.  Nedaleká vesnice nám pomůže.</string>
+    <string name="e0092" id="1310" flag="0">Lotus tady nenajdou žádné přátele.</string>
+    <string name="e0093" id="1320" flag="0">Zůstaneme a budeme bojovat.</string>
+    <string name="e0094" id="1330" flag="0">Promiň, starý příteli.</string>
+    <string name="e0095" id="1340" flag="0">Zařiď to.</string>
+    <string name="e0096" id="1350" flag="0">Kazane!</string>
+    <string name="e0097" id="1360" flag="0">Spal Serpentholm.  Spal ho do základů.</string>
+    <string name="e0098" id="1370" flag="0">Žádný Serpent není.</string>
+    <string name="e0099" id="1375" flag="0">Je tu jen Dragon.</string>
+    <string name="e0100" id="1380" flag="0">Uprchlíci Wolf.</string>
+    <string name="e0101" id="1390" flag="0">Dej jim jídlo a ubytuj je v zásobovacích stanech.</string>
+    <string name="e0102" id="1400" flag="0">Klan Wolf už není nepřítel.</string>
+    <string name="e0103" id="1410" flag="0">I za časů mého otce byly ty země nezávislé.</string>
+    <string name="e0104" id="1420" flag="0">Náhorní plošiny na východě jsou posvátná půda a západní provincie byla udělena ninjům.</string>
+    <string name="e0105" id="1430" flag="0">Mniši a ninja spolu vždy bojovali a můj otec se je snažil oddělit.</string>
+    <string name="e0106" id="1440" flag="0">Pokud se spojíme s mnichy, ninjové se obrátí proti nám.</string>
+    <string name="e0107" id="1450" flag="0">Ninja kdysi sloužili Lotus a mohli by znát jejich tajemství.</string>
+    <string name="e0108" id="1460" flag="0">Pravda... a když získáme ninju, můžeme si být jisti, že se mniši přidají k Lotus.</string>
+    <string name="e0109" id="1470" flag="0">Ne blíže, Zymethe.</string>
+    <string name="e0110" id="1480" flag="0">Dávno pryč.</string>
+    <string name="e0111" id="1490" flag="0">Kde je nejdůvěryhodnější poradce mého otce?</string>
+    <string name="e0112" id="1500" flag="0">Proč vlajka příměří?</string>
+    <string name="e0113" id="1510" flag="0">Orb je bezvýznamný.</string>
+    <string name="e0114" id="1520" flag="0">Zeptej se svého přítele.</string>
+    <string name="e0115" id="1530" flag="0">Vím, že když tě nezabije on, zabiju tě já.</string>
+    <string name="e0116" id="1540" flag="0">Plýtváš svým časem.</string>
+    <string name="e0117" id="1550" flag="0">Začalo to.</string>
+    <string name="e0118" id="1560" flag="0">Lotus používají Orb, aby se zbavili zkaženosti.</string>
+    <string name="e0119" id="1570" flag="0">Dragon měl pravdu.</string>
+    <string name="e0120" id="1580" flag="0">Jejich víra tomu dává sílu.</string>
+    <string name="e0121" id="1590" flag="0">Musíme si pospíšit.</string>
+    <string name="e0122" id="1600" flag="0">Jsem Kenji, lord klanu Dragon.</string>
+    <string name="e0123" id="1610" flag="0">Po léta se jeho potomci krčili za svými kamennými zdmi, nenáviděli jeden druhého a báli se tmy.</string>
+    <string name="e0124" id="1620" flag="0">Nikdy nepochopili, že i v samotném srdci Serpentholmu číhaly stíny v každém koutě.</string>
+    <string name="e0125" id="1630" flag="0">Temnota tam venku vždy bude a bude se nás snažit vyděsit.</string>
+    <string name="e0126" id="1640" flag="0">Ale už se nebudeme skrývat.</string>
+    <string name="e0127" id="1650" flag="0">Čelíme budoucnosti jako sjednocená země.</string>
+    <string name="e0128" id="1660" flag="0">Je čas nahánět stínům strach.</string>
+    <string name="e0129" id="1670" flag="0">Ne.</string>
+    <string name="e0130" id="1680" flag="0">Serpent je mrtvý.</string>
+    <string name="e0131" id="1690" flag="0">Co když jsem?</string>
+    <string name="e0132" id="1700" flag="0">Zradil bys svého pána tak lehkomyslně?</string>
+    <string name="e0133" id="1710" flag="0">Shinja a Otomo bojují proti sobě?</string>
+    <string name="e0134" id="1720" flag="0">Proč se klínoví psíčci mého otce rvou o zbytky jeho říše?</string>
+    <string name="e0135" id="1730" flag="0">Pravda... rolníci jsou nevychovaná cháska, která potřebuje školení.</string>
+    <string name="e0136" id="1740" flag="0">A Shinja a Otomo jsou slaboši, nehodní vládnout.</string>
+    <string name="e0137" id="1750" flag="0">Vzdej se, nebo ti vezmu hlavu.</string>
+    <string name="e0138" id="1760" flag="0">Víš, kdo jsem.</string>
+    <string name="e0139" id="1770" flag="0">Proč jsi dál bojoval?</string>
+    <string name="e0140" id="1780" flag="0">Oba jste byli muži Serpent.</string>
+    <string name="e0141" id="1790" flag="0">Teď jste oba mí, nebo jste oba mrtví.</string>
+    <string name="e0142" id="1800" flag="0">Byl jsi pověřen ochranou Tarrantova Orbu.</string>
+    <string name="e0143" id="1810" flag="0">Kde to je?</string>
+    <string name="e0144" id="1820" flag="0">Dal jsi posvátný orb gejšám?</string>
+    <string name="e0145" id="1830" flag="0">Prokletý buď ten ubohý stařec!</string>
+    <string name="e0146" id="1840" flag="0">Serpent byl hlupák.</string>
+    <string name="e0147" id="1850" flag="0">Lotus vždy záviděli síle Orbu.</string>
+    <string name="e0148" id="1860" flag="0">Stará tabu už dlouho nevydrží.</string>
+    <string name="e0149" id="1870" flag="0">Musíme se pohybovat rychle.</string>
+    <string name="e0150" id="1880" flag="0">Swan's Pool je tady, na severu.</string>
+    <string name="e0151" id="1890" flag="0">Nejpřímější cesta vede přímo přes Riverside.</string>
+    <string name="e0152" id="1900" flag="0">Slavné.</string>
+    <string name="e0153" id="1910" flag="0">Jako za starých časů...</string>
+    <string name="e0154" id="1920" flag="0">Měli jsme je všechny zabít, když jsme měli příležitost.</string>
+    <string name="e0155" id="1930" flag="0">Můj bratr měl pravdu.</string>
+    <string name="e0156" id="1940" flag="0">Kde jsi byl?</string>
+    <string name="e0157" id="1950" flag="0">Mé domovy.  Jejich pole, jejich dobytek, jejich dcery, jejich synové - všechno moje.</string>
+    <string name="e0158" id="1960" flag="0">Tohle je země Serpent.</string>
+    <string name="e0159" id="1970" flag="0">Jsou horší muži, kterými bys mohl být.</string>
+    <string name="e0160" id="1980" flag="0">Rozpohybuj vojáky.</string>
+    <string name="e0161" id="1990" flag="0">Pokud budeme pokračovat, můžeme do soumraku dorazit k Labutímu jezírku.</string>
+    <string name="e0162" id="2000" flag="0">Dej mi Tarrantův Orb.</string>
+    <string name="e0163" id="2010" flag="0">V mých rukou to bude bezpečnější.</string>
+    <string name="e0164" id="2020" flag="0">Jsi blázen?</string>
+    <string name="e0165" id="2030" flag="0">Tak jsi ho viděl taky.</string>
+    <string name="e0166" id="2040" flag="0">Copak nechápou, kdo jsem?</string>
+    <string name="e0167" id="2050" flag="0">Ne.</string>
+    <string name="e0168" id="2060" flag="0">Udeříme na ně, tvrdě a rychle.</string>
+    <string name="e0169" id="2070" flag="0">Poprav toho ukecaného a ostatní přiveď.</string>
+    <string name="e0170" id="2080" flag="0">Rychle.</string>
+    <string name="e0171" id="2090" flag="0">Dobře.</string>
+    <string name="e0172" id="2100" flag="0">Nech je bojovat mezi sebou, zatímco si vezmeme, co je naše.</string>
+    <string name="e0173" id="2110" flag="0">Už mě nikdy nezpochybňuj.</string>
+    <string name="e0174" id="2120" flag="0">Klíč k vítězství.</string>
+    <string name="e0175" id="2130" flag="0">Zatímco jsem byl pryč, našel jsem si nějaké nové přátele.</string>
+    <string name="e0176" id="2140" flag="0">A Orb?</string>
+    <string name="e0177" id="2150" flag="0">Jsi k ničemu.</string>
+    <string name="e0178" id="2160" flag="0">Ta stvůra zabila mého otce a ty jsi ji nechal utéct.</string>
+    <string name="e0179" id="2170" flag="0">Už nemám čas nazbyt.</string>
+    <string name="e0180" id="2175" flag="0">Musím mít Orb, pokud mám vládnout.</string>
+    <string name="e0181" id="2180" flag="0">V Serpentholmu necháme posádku.</string>
+    <string name="e0182" id="2190" flag="0">Zloděj míří na sever.</string>
+    <string name="e0183" id="2200" flag="0">Není pochyb, že hledá spojenectví s Lotusem nebo Vlky.</string>
+    <string name="e0184" id="2210" flag="0">Vezmu hlavní armádu na sever do těchto provincií a zajistím, aby našel jen mrtvoly, se kterými se spřátelí.</string>
+    <string name="e0185" id="2220" flag="0">Tyto země byly kdysi loajální Serpent.</string>
+    <string name="e0186" id="2230" flag="0">Musí být znovu přivedeni pod kontrolu.</string>
+    <string name="e0187" id="2240" flag="0">Shinjo, vezmi své muže na jih k Dragon's Spire a uklidni vesnice cestou.</string>
+    <string name="e0188" id="2250" flag="0">Spal je do základů, pokud budou klást odpor.</string>
+    <string name="e0189" id="2260" flag="0">Otomo půjde za námi a vyčistí přeživší chátra.</string>
+    <string name="e0190" id="2270" flag="0">Pokud jsou věrní, nemají se ode mě čeho bát.</string>
+    <string name="e0191" id="2280" flag="0">Zabíjím, abych klan posílil.</string>
+    <string name="e0192" id="2290" flag="0">Ořezávám tuk a zachraňuji libové.</string>
+    <string name="e0193" id="2300" flag="0">Nebudu tolerovat zbabělce ani flákače.</string>
+    <string name="e0194" id="2310" flag="0">Který z nich jsi ty, Otomo?</string>
+    <string name="e0195" id="2320" flag="0">Pak dělej, co říkám.</string>
+    <string name="e0196" id="2330" flag="0">Sleduj ho.</string>
+    <string name="e0197" id="2340" flag="0">Od té doby, co byli Lotus poraženi u Swan's Pool, prohráli každou bitvu.</string>
+    <string name="e0198" id="2350" flag="0">Kdybychom je dorazili tady, než ustoupí do své tvrze, skoncovali bychom s nimi jednou provždy.</string>
+    <string name="e0199" id="2360" flag="0">Barbarský klan Wolf je tady kolem dolů stále silný.</string>
+    <string name="e0200" id="2370" flag="0">Čelní útok by byl nákladný, ale připravil by Vlky o jejich zbrojnice.</string>
+    <string name="e0201" id="2380" flag="0">Na druhou stranu, když muže povedu tady přes bažiny, mohli bychom Wolf obejít z boku.</string>
+    <string name="e0202" id="2390" flag="0">Byli by nuceni přesunout vojska, aby čelili, čímž by oslabili na jiných frontách.</string>
+    <string name="e0203" id="2400" flag="0">Táhněte, zatraceně!</string>
+    <string name="e0204" id="2410" flag="0">To už je podruhé.</string>
+    <string name="e0205" id="2420" flag="0">Jděte příkladem.</string>
+    <string name="e0206" id="2430" flag="0">Jsi jeden z Otomových mužů.</string>
+    <string name="e0207" id="2440" flag="0">Otomem?</string>
+    <string name="e0208" id="2450" flag="0">A Shinja?  Kde je Shinja?</string>
+    <string name="e0209" id="2460" flag="0">Na svá místa!</string>
+    <string name="e0210" id="2470" flag="0">Otomo, Otomo, Otomo...</string>
+    <string name="e0211" id="2480" flag="0">Proč tak dychtíš zemřít?</string>
+    <string name="e0212" id="2490" flag="0">Nechal bych tě žít další rok, možná i dva.</string>
+    <string name="e0213" id="2500" flag="0">Není to špatné.</string>
+    <string name="e0214" id="2510" flag="0">A Otomova hlava?</string>
+    <string name="e0215" id="2520" flag="0">Dobře.</string>
+    <string name="e0216" id="2530" flag="0">Ten nekromant, kterého jsi našel... dá se mu věřit?</string>
+    <string name="e0217" id="2540" flag="0">Pak bude ještě chvíli loajální.</string>
+    <string name="e0218" id="2550" flag="0">Podívej se sem.</string>
+    <string name="e0219" id="2560" flag="0">Zvědové hlásí, že Wolf vypálili tvrz Lotus do základů.</string>
+    <string name="e0220" id="2570" flag="0">Stále ovládají všechny výšiny a těžební oblasti.</string>
+    <string name="e0221" id="2580" flag="0">Mniši drží východní náhorní plošiny už léta.</string>
+    <string name="e0222" id="2590" flag="0">A můj otec dal západní bažiny ninjům, aby je udržel daleko od posvátné půdy.</string>
+    <string name="e0223" id="2600" flag="0">Ninja kdysi sloužili Lotus a Wolf na to nezapomněli.</string>
+    <string name="e0224" id="2610" flag="0">Jejich rolníci jsou pověrčiví a k smrti se bojí vrahů.</string>
+    <string name="e0225" id="2620" flag="0">Pokud by se ninjové přidali k naší věci, byli bychom nezastavitelní.</string>
+    <string name="e0226" id="2630" flag="0">Možná.</string>
+    <string name="e0227" id="2640" flag="0">Drží se stranou a mého otce nikdy moc neměli rádi.</string>
+    <string name="e0228" id="2650" flag="0">Počkej.</string>
+    <string name="e0229" id="2660" flag="0">Teď.</string>
+    <string name="e0230" id="2670" flag="0">Ne.  Podívej se tam.</string>
+    <string name="e0231" id="2680" flag="0">Wolf chrání vraha mého otce.</string>
+    <string name="e0232" id="2690" flag="0">Žádné příměří, žádná milost.</string>
+    <string name="e0233" id="2700" flag="0">Snaží se použít Orb.</string>
+    <string name="e0234" id="2710" flag="0">Snaží se dostat domů.</string>
+    <string name="e0235" id="2720" flag="0">Pokud přetvoří svět, mohou uniknout na kontinent.</string>
+    <string name="e0236" id="2730" flag="0">Dnes v noci se nasytíš, Mrtvý.</string>
+    <string name="e0237" id="2740" flag="0">Tvůj čas pominul.</string>
+    <string name="e0238" id="2750" flag="0">Sem nepatříš.</string>
+    <string name="e0239" id="2760" flag="0">Jsem Kenji, lord klanu Serpent, a můj předek zlomil svět.</string>
+    <string name="e0240" id="2770" flag="0">Po dvě století se můj lid skrýval a modlil se za ochranu Dragona.</string>
+    <string name="e0241" id="2780" flag="0">Ale Dragon byl jen mýtus.</string>
+    <string name="e0242" id="2790" flag="0">Ti pokorní a neužiteční jsou teď všichni pryč.</string>
+    <string name="e0243" id="2800" flag="0">Poslední ze zbabělců zemřel se zrádcem Otomem.</string>
+    <string name="e0244" id="2810" flag="0">Konečně jsme očištěni.</string>
+    <string name="e0245" id="2820" flag="0">Je čas nahánět stínům strach.</string>
+    <string name="e0246" id="2830" flag="0">Klikni na mě levým tlačítkem, abys mě vybral.</string>
+    <string name="e0247" id="2840" flag="0">Až mě vybereš, klikni pravým tlačítkem na zem a já se pohnu.</string>
+    <string name="e0248" id="2850" flag="0">Nebo klikni pravým tlačítkem na nepřítele a já zaútočím.</string>
+    <string name="e0249" id="2860" flag="0">Klikni levým tlačítkem na něco jiného, pokud chceš zrušit můj výběr.</string>
+    <string name="e0250" id="2870" flag="0">Za ním!</string>
+    <string name="e0251" id="2880" flag="0">Buď ty, nebo Shinja - tvá volba.</string>
+    <string name="e0252" id="2890" flag="0">Nenuť mě ptát se.</string>
+    <string name="e0253" id="2900" flag="0">Kde je Shinja?</string>
+    <string name="e0254" id="2910" flag="0">Opravdu si ceníš jeho života víc než svého?</string>
+    <string name="e0255" id="2920" flag="0">Svlékněte jejich mrtvoly.</string>
+    <string name="e0256" id="2930" flag="0">Zabil by Shinja své vlastní muže?</string>
+    <string name="e0257" id="2940" flag="0">Pak přines jejich oblečení.</string>
+    <string name="e0258" id="2950" flag="0">Zapomeň na to.</string>
+    <string name="e0259" id="2960" flag="0">Lord Oja byl můj otec.</string>
+    <string name="e0260" id="2970" flag="0">Jak jsi věděl, kde jsem?</string>
+    <string name="e0261" id="2980" flag="0">Potřebujeme projít městem.</string>
+    <string name="e0262" id="2990" flag="0">Kdo žije na kopci?</string>
+    <string name="e0263" id="3000" flag="0">Ach...generál Garrin.  Je v pořádku?</string>
+    <string name="e0264" id="3010" flag="0">Kde je ten Vetkin?</string>
+    <string name="e0265" id="3020" flag="0">Řekli nám, abychom se drželi dál, dokud je klan Lotus ve městě.</string>
+    <string name="e0266" id="3030" flag="0">To nezní jako Garrin, kterého znám.</string>
+    <string name="e0267" id="3040" flag="0">Uklidil jsem ten odpad.</string>
+    <string name="e0268" id="3050" flag="0">Garrin.</string>
+    <string name="e0269" id="3060" flag="0">Garrine!</string>
+    <string name="e0270" id="3070" flag="0">Pamatuješ si mě?</string>
+    <string name="e0271" id="3080" flag="0">Kdo to udělal?</string>
+    <string name="e0272" id="3090" flag="0">Pak má Lotus nepřítele.</string>
+    <string name="e0273" id="3110" flag="0">To nemůže být!</string>
+    <string name="e0274" id="3130" flag="0">Lotus věděli, co znamená postavit vesnici tak blízko Spire.</string>
+    <string name="e0275" id="3140" flag="0">Hledám tvou moudrost, starobylý.</string>
+    <string name="e0276" id="3150" flag="0">Vím.</string>
+    <string name="e0277" id="3160" flag="0">Nejsem můj otec.</string>
+    <string name="e0278" id="3170" flag="0">Chci napravit škody, které má rodina napáchala na zemi.</string>
+    <string name="e0279" id="3180" flag="0">Chci ukončit tuhle válku.</string>
+    <string name="e0280" id="3190" flag="0">Zvládnu to, když mi pomůžeš.</string>
+    <string name="e0281" id="3200" flag="0">Věděl jsi, že tam byl ninja?</string>
+    <string name="e0282" id="3210" flag="0">Měl jsi nás varovat!</string>
+    <string name="e0283" id="3220" flag="0">Jsi jeden z nich?</string>
+    <string name="e0284" id="3230" flag="0">Vezmeš nás k tomuto Soul Flame?</string>
+    <string name="e0285" id="3240" flag="0">Lotus mají něco, co patří mé rodině.</string>
+    <string name="e0286" id="3250" flag="0">Pomůžeš mi získat to zpět.</string>
+    <string name="e0287" id="3270" flag="0">Už je to příliš dlouho, dobrý bratře.</string>
+    <string name="e0288" id="3280" flag="0">Pak si budeme muset pospíšit.</string>
+    <string name="e0289" id="3290" flag="0">Shromáždi ostatní mnichy a buď připraven bojovat.</string>
+    <string name="e0290" id="3300" flag="0">Je tu jiný způsob, jak se odsud dostat na Vysokou plošinu?</string>
+    <string name="e0291" id="3310" flag="0">Vím.</string>
+    <string name="e0292" id="3320" flag="0">Teď už na nás budou připraveni.</string>
+    <string name="e0293" id="3330" flag="0">Co jsi zač?</string>
+    <string name="e0294" id="3340" flag="0">Ty a tvůj druh jste zemřeli před staletími!</string>
+    <string name="e0295" id="3350" flag="0">Tarrant tě zabil!</string>
+    <string name="e0296" id="3360" flag="0">Ulovte ho!</string>
+    <string name="e0297" id="3370" flag="0">Už je to dlouho, Otomo.</string>
+    <string name="e0298" id="3380" flag="0">Proč útočíš na Shinjovy muže?</string>
+    <string name="e0299" id="3390" flag="0">Rolníci jižních provincií by ho měli poslouchat.</string>
+    <string name="e0300" id="3400" flag="0">Je kapitánem stráže Serpenta.</string>
+    <string name="e0301" id="3410" flag="0">Tak ses vzbouřil.</string>
+    <string name="e0302" id="3420" flag="0">Tvé kňučení mě znechucuje.</string>
+    <string name="e0303" id="3430" flag="0">Zaveď mě k Shinjovi a pokusím se zapomenout na tenhle odporný rozhovor.</string>
+    <string name="e0304" id="3440" flag="0">Shinja.</string>
+    <string name="e0305" id="3450" flag="0">Proč?</string>
+    <string name="e0306" id="3460" flag="0">Jak podivné.</string>
+    <string name="e0307" id="3465" flag="0">Pořád dokáže platit své ostatní žoldáky.</string>
+    <string name="e0308" id="3470" flag="0">Našel jsem tuhle krabici šperků v táboře nájezdníků na severozápadě.</string>
+    <string name="e0309" id="3480" flag="0">Pokud pro mě budeš pracovat, jsou tvoji.</string>
+    <string name="e0310" id="3490" flag="0">Pak mi můžeš být dvakrát tak loajální, jako jsi byl Shinjovi.</string>
+    <string name="e0311" id="3500" flag="0">Mluv, nebo zemři.</string>
+    <string name="e0312" id="3510" flag="0">Klidně mluv.  Když tě nezabiju já, Shinja to udělá.</string>
+    <string name="e0313" id="3520" flag="0">Mám záležitosti se Shinjou.</string>
+    <string name="e0314" id="3530" flag="0">Platí ti Shinja dost na to, abys pro něj zemřel?</string>
+    <string name="e0315" id="3540" flag="0">Ne, Arah - nenechám tě mě znovu sledovat.</string>
+    <string name="e0316" id="3550" flag="0">Myslel jsem, že jsem se tě zbavil nadobro.</string>
+    <string name="e0317" id="3560" flag="0">Přes vaše město.</string>
+    <string name="e0318" id="3570" flag="0">Komu patří dům na kopci?</string>
+    <string name="e0319" id="3580" flag="0">Slabý starý Garrin?</string>
+    <string name="e0320" id="3590" flag="0">Teď si říká Lord?</string>
+    <string name="e0321" id="3600" flag="0">Tak se zdá.</string>
+    <string name="e0322" id="3610" flag="0">Ale peníze...ach, peníze jsou to, co skutečně dělá muže mužem.</string>
+    <string name="e0323" id="3620" flag="0">Možná dokonce několik mužů.</string>
+    <string name="e0324" id="3630" flag="0">Muži, kteří by mohli odmítnout bojovat za Garrina, kdyby se něco...stalo.</string>
+    <string name="e0325" id="3640" flag="0">Cenné, také.</string>
+    <string name="e0326" id="3650" flag="0">Poděl se o ně se svými druhy.</string>
+    <string name="e0327" id="3690" flag="0">Serpent chodí, kudy se mu zlíbí.</string>
+    <string name="e0328" id="3700" flag="0">Tohle byla kdysi země Serpent.</string>
+    <string name="e0329" id="3710" flag="0">Beru si to zpět.</string>
+    <string name="e0330" id="3720" flag="0">Pokud chceš.</string>
+    <string name="e0331" id="3730" flag="0">Nebo bys mohl místo toho bojovat pro mě.</string>
+    <string name="e0332" id="3740" flag="0">Až budu sedět na trůnu Serpenta, věrní budou dobře odměněni.</string>
+    <string name="e0333" id="3750" flag="0">Řekni to.</string>
+    <string name="e0334" id="3760" flag="0">To by se dalo zařídit.</string>
+    <string name="e0335" id="3870" flag="0">Dnes zemřeš, Otomo!</string>
+    <string name="e0336" id="3880" flag="0">Počkej!</string>
+    <string name="e0337" id="3890" flag="0">Chci s tebou mluvit!</string>
+    <string name="e0338" id="3900" flag="0">Soul Flame?</string>
+    <string name="e0339" id="3910" flag="0">Ochráníme tvůj plamen.</string>
+    <string name="e0340" id="3920" flag="0">Dobře, protože pro tebe mám úkol.</string>
+    <string name="e0341" id="3930" flag="0">Lepší.</string>
+    <string name="e0342" id="3940" flag="0">Pojď - stáhněme z kůže zbytek těchhle ošuntělých vlků.</string>
+    <string name="e0343" id="3950" flag="0">Tohle je moje půda.</string>
+    <string name="e0344" id="3960" flag="0">Nebo už jsi na klan Serpent zapomněl?</string>
+    <string name="e0345" id="3970" flag="0">Vy mniši teď sloužíte mně.</string>
+    <string name="e0346" id="3980" flag="0">Ach, ale bude.</string>
+    <string name="e0347" id="3990" flag="0">Vezměte je!</string>
+    <string name="e0348" id="4000" flag="0">Já jsem ne...</string>
+    <string name="e0349" id="4010" flag="0">Kde je teď vaše posvátná půda?</string>
+    <string name="e0350" id="4020" flag="0">Dovol mi tě 'osvítit', bratře.</string>
+    <string name="e0351" id="4030" flag="0">Vaše posvátná půda je tam, kde chodím a kde spím.</string>
+    <string name="e0352" id="4040" flag="0">Jsem tvá posvátná půda a budeš si mě vážit stejně jako té hromady sutin tamhle.</string>
+    <string name="e0353" id="4050" flag="0">Slyšíš mě?</string>
+    <string name="e0354" id="4060" flag="0">Pak shromáždi své bratry.</string>
+    <string name="e0355" id="4070" flag="0">Stále je toho hodně k práci.</string>
+    <string name="e0356" id="4080" flag="0">K oltáři!</string>
+    <string name="e0357" id="4090" flag="0">Dostaň se k Orbu za každou cenu!</string>
+    <string name="e0358" id="4100" flag="0">Ty hlupáku - nevíš, co jsi udělal!</string>
+    <string name="e0359" id="4110" flag="0">Pak zemři!</string>
+    <string name="e0360" id="4120" flag="0">Co jsi zač?</string>
+    <string name="e0361" id="4130" flag="0">Nebojím se tmy.</string>
+</resources>

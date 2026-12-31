@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Tyto tunely jsou zakázány všem kromě Mistress Yvaine!</string>
+    <string name="e0001" id="1020" flag="0">Ty znovu? Myslel jsem, že jsem ti řekl, abys zůstal venku!</string>
+    <string name="e0002" id="1030" flag="0">Rozkazy lorda Buda pro mě nic neznamenají! Naše paní se o tomhle dozví!</string>
+    <string name="e0003" id="2010" flag="0">Ty... ty jsi zabil všechny moje roztomilé pavouky!</string>
+    <string name="e0004" id="2020" flag="0">Ty bezcitný hrubiáne!</string>
+    <string name="e0005" id="2030" flag="0">Deset… dost, aby se moje děti nakrmily na měsíc.</string>
+    <string name="e0006" id="2040" flag="0">Ale zabil jsi všechna má mláďata a teď zabiješ i mě!</string>
+</resources>

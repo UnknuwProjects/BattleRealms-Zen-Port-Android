@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Někam jdeš?</string>
+    <string name="e0001" id="220" flag="0">Jdi, jestli chceš, ale dnes má klan Lotus obchodní den a k cizincům nejsou moc přátelští.</string>
+    <string name="e0002" id="230" flag="0">Na tvém místě bych se vrátil zítra, až bude klan Wolf ve městě.</string>
+    <string name="e0003" id="240" flag="0">Lord Garrin.</string>
+    <string name="e0004" id="250" flag="0">Nikdo ho už měsíce neviděl.</string>
+    <string name="e0005" id="255" flag="0">V těchto dnech mluví prostřednictvím svého posla Vetkina.</string>
+    <string name="e0006" id="260" flag="0">Plíží se někde kolem, bezpochyby.</string>
+    <string name="e0007" id="270" flag="0">Někam jdeš?</string>
+    <string name="e0008" id="280" flag="0">Na tvém místě bych to nedělal.</string>
+    <string name="e0009" id="290" flag="0">Dnes má klan Wolf obchodní den a jsou v rozverné náladě.</string>
+    <string name="e0010" id="300" flag="0">Lord Garrin.</string>
+    <string name="e0011" id="310" flag="0">Tituly se v dnešní době snadno získávají.</string>
+    <string name="e0012" id="320" flag="0">Poslouchám.</string>
+    <string name="e0013" id="330" flag="0">Jsou to takové hezké věci.</string>
+    <string name="e0014" id="340" flag="0">Zachraňte nás!</string>
+    <string name="e0015" id="350" flag="0">Pomoc!  Potřebujeme tady pomoc!</string>
+</resources>

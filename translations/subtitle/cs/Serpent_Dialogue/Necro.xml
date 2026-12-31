@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Vnímavý.</string>
+    <string name="e0001" id="210" flag="0">Byl jsem si jistý, že Kenji přijde hledat vzácného draka svého klanu.</string>
+    <string name="e0002" id="220" flag="0">Kde je?</string>
+    <string name="e0003" id="230" flag="0">Já, Nekromant.</string>
+    <string name="e0004" id="240" flag="0">Mohu mu pomoci.</string>
+    <string name="e0005" id="250" flag="0">Nekážeš mi, hadí muži.</string>
+    <string name="e0006" id="260" flag="0">Líbil se ti křik gejši, když jsi ji probodl?</string>
+    <string name="e0007" id="270" flag="0">Čas běží.</string>
+    <string name="e0008" id="280" flag="0">Vlci už mají Orb.</string>
+    <string name="e0009" id="290" flag="0">Mrtví ke mně mluví.</string>
+    <string name="e0010" id="300" flag="0">Tak se vrátil do Serpentholmu.</string>
+    <string name="e0011" id="310" flag="0">Kudy Kenji jde, tam zem pokrývají čerstvé mrtvoly.</string>
+    <string name="e0012" id="320" flag="0">Je to...velmi příjemné.</string>
+    <string name="e0013" id="330" flag="0">Tak veď.</string>
+    <string name="e0014" id="340" flag="0">Velmi příjemné...</string>
+    <string name="e0015" id="350" flag="0">Kdo je to?</string>
+    <string name="e0016" id="360" flag="0">Znají tě?</string>
+    <string name="e0017" id="370" flag="0">Ach...dobře...</string>
+    <string name="e0018" id="380" flag="0">Další přátelé na hraní...</string>
+    <string name="e0019" id="390" flag="0">Velmi příjemné...</string>
+</resources>
