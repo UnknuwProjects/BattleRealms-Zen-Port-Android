@@ -1,11 +1,11 @@
-name: Translations
+name: Languages
 on:
   pull_request:
     paths:
-      - "translations/**"
+      - "languages/**"
   push:
     paths:
-      - "translations/**"
+      - "languages/**"
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -14,4 +14,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - run: python3 translations/tools/validate.py
+      - run: python3 languages/tools/validate.py
