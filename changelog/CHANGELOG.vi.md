@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- "Báo lỗi" giờ kèm theo ảnh chụp màn hình game trong nhật ký, giúp thấy và sửa lỗi hiển thị dễ hơn. Ảnh chỉ đi cùng nhật ký và không bao giờ lưu vào thư viện của bạn.
+- Sửa báo cáo crash giả: thoát game bình thường, khởi động lại, hay mở rồi đóng launcher không còn bị tính là crash. Gửi nhật ký tự động giờ chỉ xảy ra sau khi game thật sự bị văng.
+
 ## 1.0.8
 
 - Spawn ngẫu nhiên mới trong bảng Hệ thống: điểm bắt đầu bị ẩn và vị trí được xáo trộn khi trận đấu bắt đầu. Đồng minh ở gần nhau, và trong multiplayer chủ phòng điều khiển còn khách tự động theo.

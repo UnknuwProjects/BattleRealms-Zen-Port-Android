@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- « Signaler un bug » inclut désormais une capture de l'écran de jeu dans le journal, pour voir et corriger plus facilement les problèmes d'affichage. L'image voyage uniquement avec le journal et n'est jamais enregistrée dans ta galerie.
+- Faux rapports de plantage corrigés : quitter normalement, redémarrer ou ouvrir et fermer le lanceur ne compte plus comme un plantage. L'envoi automatique du journal ne se fait plus qu'après un vrai plantage.
+
 ## 1.0.8
 
 - Nouveau Spawn aléatoire dans le panneau Système : les points de départ sont masqués et les positions mélangées au début du match. Les alliés restent proches, et en multijoueur le propriétaire du salon contrôle pendant que les invités suivent automatiquement.

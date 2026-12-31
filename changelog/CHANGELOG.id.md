@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- Lapor Bug sekarang menyertakan foto layar game di dalam log, jadi masalah tampilan lebih mudah dilihat dan diperbaiki. Fotonya hanya ikut bersama log dan tidak pernah tersimpan di galeri.
+- Laporan crash palsu diperbaiki: keluar game normal, restart, atau buka-tutup launcher tidak lagi dihitung crash. Kirim log otomatis sekarang hanya terjadi sesudah force close asli.
+
 ## 1.0.8
 
 - Spawn Acak baru di Panel Sistem: titik mulai disembunyikan dan posisi diacak saat pertandingan dimulai. Sekutu tetap berdekatan, dan di multiplayer pemilik room yang mengatur sementara tamu mengikuti otomatis.

@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- „Bug melden“ enthält jetzt ein Bildschirmfoto des Spiels im Log, damit Anzeigeprobleme leichter zu sehen und zu beheben sind. Das Bild reist nur mit dem Log und wird nie in deiner Galerie gespeichert.
+- Falsche Absturzberichte behoben: Normales Beenden, Neustarten oder Öffnen und Schließen des Launchers zählt nicht mehr als Absturz. Automatisches Senden des Logs passiert jetzt nur nach einem echten Absturz.
+
 ## 1.0.8
 
 - Neuer Zufalls-Spawn im System-Panel: Startpunkte werden versteckt und die Positionen beim Spielstart gemischt. Verbündete bleiben nahe beieinander, im Mehrspieler steuert der Rauminhaber und Gäste folgen automatisch.

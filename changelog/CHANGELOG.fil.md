@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- May kasama na ngayong screenshot ng screen ng laro ang "I-report ang Bug" sa log, kaya mas madaling makita at ayusin ang mga problema sa display. Ang larawan ay sumasama lang sa log at hindi kailanman nase-save sa gallery mo.
+- Naayos ang mga maling crash report: ang normal na pag-exit, pag-restart, o pagbukas at pagsara ng launcher ay hindi na binibilang na crash. Ang awtomatikong pagpapadala ng log ay nangyayari na lang pagkatapos ng totoong force close.
+
 ## 1.0.8
 
 - Bagong Random Spawn sa System panel: nakatago ang mga starting dot at hinahalo ang mga posisyon pag nagsimula ang match. Magkakalapit ang mga kakampi, at sa multiplayer ang may-ari ng room ang kumokontrol habang awtomatikong sumusunod ang mga bisita.

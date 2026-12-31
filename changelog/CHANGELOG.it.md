@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- «Segnala un bug» ora include uno screenshot della schermata di gioco nel registro, così i problemi visivi sono più facili da vedere e correggere. L'immagine viaggia solo con il registro e non viene mai salvata nella galleria.
+- Rapporti di crash falsi corretti: uscire normalmente, riavviare o aprire e chiudere il launcher non conta più come crash. L'invio automatico del registro avviene ora solo dopo un vero crash.
+
 ## 1.0.8
 
 - Nuovo Spawn casuale nel pannello Sistema: i punti di partenza sono nascosti e le posizioni mescolate all'inizio della partita. Gli alleati restano vicini e in multiplayer controlla il proprietario della stanza mentre gli ospiti seguono automaticamente.

@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- "Reportar bug" agora inclui uma captura da tela do jogo no log, para ver e corrigir problemas visuais com mais facilidade. A imagem viaja só com o log e nunca é salva na sua galeria.
+- Relatórios falsos de travamento corrigidos: sair normalmente, reiniciar ou abrir e fechar o launcher não conta mais como travamento. O envio automático do log agora só acontece depois de um fechamento forçado real.
+
 ## 1.0.8
 
 - Novo Spawn aleatório no painel Sistema: os pontos iniciais ficam ocultos e as posições são embaralhadas no início da partida. Aliados ficam perto um do outro e, no multiplayer, o dono da sala controla enquanto os convidados seguem automaticamente.

@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- "รายงานบั๊ก" ตอนนี้แนบภาพหน้าจอเกมไปกับล็อก ทำให้เห็นและแก้ปัญหาภาพได้ง่ายขึ้น ภาพจะไปพร้อมล็อกเท่านั้น และไม่เคยบันทึกลงแกลเลอรีของคุณ
+- แก้รายงานแครชปลอม: ออกจากเกมตามปกติ รีสตาร์ต หรือเปิดแล้วปิดตัวเปิดเกม จะไม่ถูกนับเป็นแครชอีกต่อไป การส่งล็อกอัตโนมัติจะเกิดเฉพาะหลังเกมเด้งจริงเท่านั้น
+
 ## 1.0.8
 
 - Spawn สุ่มใหม่ในแผงระบบ: ซ่อนจุดเริ่มต้นและสุ่มตำแหน่งเมื่อเริ่มแมตช์ พันธมิตรอยู่ใกล้กัน และในมัลติเพลเยอร์เจ้าของห้องเป็นผู้ควบคุม ส่วนแขกจะตามโดยอัตโนมัติ

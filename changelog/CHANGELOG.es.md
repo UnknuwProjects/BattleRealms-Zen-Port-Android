@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- «Reportar un error» ahora incluye una captura de la pantalla del juego en el registro, para ver y corregir más fácil los problemas visuales. La imagen solo viaja con el registro y nunca se guarda en tu galería.
+- Informes de cierres falsos corregidos: salir con normalidad, reiniciar o abrir y cerrar el lanzador ya no cuenta como cierre inesperado. El envío automático del registro ahora solo ocurre tras un cierre real.
+
 ## 1.0.8
 
 - Nuevo Spawn aleatorio en el panel Sistema: los puntos de inicio se ocultan y las posiciones se mezclan al empezar la partida. Los aliados se mantienen cerca, y en multijugador controla el dueño de la sala mientras los invitados siguen automáticamente.

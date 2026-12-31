@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- „Zgłoś błąd” dołącza teraz zrzut ekranu gry do dziennika, żeby problemy z obrazem było łatwiej zobaczyć i naprawić. Obraz podróżuje tylko razem z dziennikiem i nigdy nie trafia do galerii.
+- Naprawiono fałszywe raporty o awariach: normalne wyjście, restart albo otwieranie i zamykanie launchera nie liczy się już jako awaria. Automatyczne wysyłanie dziennika następuje teraz tylko po prawdziwej awarii.
+
 ## 1.0.8
 
 - Nowy Losowy Spawn w panelu System: punkty startowe są ukryte, a pozycje mieszane na początku meczu. Sojusznicy zostają blisko siebie, a w trybie wieloosobowym steruje właściciel pokoju, goście podążają automatycznie.

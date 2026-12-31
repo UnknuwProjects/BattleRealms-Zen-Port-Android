@@ -2,6 +2,11 @@
 
 [Bahasa Indonesia](CHANGELOG.id.md) · [English](CHANGELOG.md) · [Deutsch](CHANGELOG.de.md) · [Français](CHANGELOG.fr.md) · [Русский](CHANGELOG.ru.md) · [Español](CHANGELOG.es.md) · [Polski](CHANGELOG.pl.md) · [Italiano](CHANGELOG.it.md) · [Tiếng Việt](CHANGELOG.vi.md) · [ไทย](CHANGELOG.th.md) · [Filipino](CHANGELOG.fil.md) · [Português](CHANGELOG.pt.md) · [Čeština](CHANGELOG.cs.md)
 
+## 1.0.9
+
+- „Nahlásit chybu“ nyní přikládá snímek herní obrazovky do protokolu, takže problémy se zobrazením jdou snáze vidět a opravit. Obrázek cestuje jen s protokolem a nikdy se neukládá do galerie.
+- Opraveny falešné zprávy o pádech: běžné ukončení, restart ani otevření a zavření spouštěče se už nepočítá jako pád. Automatické odeslání protokolu teď nastane jen po skutečném pádu.
+
 ## 1.0.8
 
 - Nový Náhodný spawn v panelu Systém: startovní body jsou skryté a pozice se na začátku zápasu promíchají. Spojenci zůstávají blízko u sebe a ve hře více hráčů řídí majitel místnosti, hosté následují automaticky.
