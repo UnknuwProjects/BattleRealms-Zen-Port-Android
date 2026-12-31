@@ -92,7 +92,7 @@ Te terminy zawsze zachowują tę samą formę:
 
 - Nazwy klanów, jednostek i osób: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback i każda inna nazwa własna, bez zmian.
 - Terminy gry: Yin, Yang, Ryż i Woda zachowują polskie brzmienie z gry; nie wymyślaj nowych nazw zasobów.
-- Terminy portu, przetłumaczone raz i potem wszędzie takie same: panel System, Losowe pozycje startowe, Wyślij log, Wł./Wył., Zgłoś błąd.
+- Terminy portu, przetłumaczone raz i potem wszędzie takie same: panel System, Losowe pozycje startowe, Wyślij log teraz, Wł./Wył., Zgłoś błąd, Dostosowanie.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision i UnknuwProjects nigdy nie są tłumaczone.
 
 Formy zwracania się zależą od mówiącego: do starszych i przywódców klanów mówi się z szacunkiem w językach, które to zaznaczają, a indonezyjski tekst referencyjny pokazuje, gdzie to ma znaczenie.

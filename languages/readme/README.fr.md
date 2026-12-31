@@ -92,7 +92,7 @@ Ces termes gardent toujours la même forme :
 
 - Noms de clans, d'unités et de personnes : Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback, et tout autre nom propre, tels quels.
 - Termes du jeu : Yin, Yang, Riz et Eau gardent la formulation du jeu en français ; n'inventez pas de nouveaux noms de ressources.
-- Termes du port, traduits une fois puis gardés tels quels partout : panneau Système, Positions de départ aléatoires, Envoyer le log, Activé/Désactivé, Signaler un bug.
+- Termes du port, traduits une fois puis gardés tels quels partout : panneau Système, Positions de départ aléatoires, Envoyer le log maintenant, Activé/Désactivé, Signaler un bug, Ajustement.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision et UnknuwProjects ne se traduisent jamais.
 
 Les formes d'adresse suivent le locuteur : on parle aux anciens et aux chefs de clan avec respect dans les langues qui le marquent, et le texte de référence indonésien montre où cela compte.
