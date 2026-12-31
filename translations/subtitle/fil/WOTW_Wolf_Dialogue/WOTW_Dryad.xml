@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="6000" flag="0">Tulong! Pakiusap, iligtas niyo kami ng sinuman!</string>
+    <string name="e0001" id="6010" flag="0">Dinukot si High Druidess Gaihla, at inaatake ang Forest Temple!</string>
+    <string name="e0002" id="6020" flag="0">Hindi tayo inaatake ng Lotus -- si Utara at ang kanyang Witches ang nasa likod nito.</string>
+    <string name="e0003" id="6030" flag="0">Minsan nilulusob nila ang aming kagubatan, naghahanap ng mahahalagang halamang-gamot at sangkap ng mahika.</string>
+    <string name="e0004" id="6040" flag="0">Pero hindi pa nila tayo inaatake nang ganito kalupit noon!</string>
+    <string name="e0005" id="6050" flag="0">Itinaboy namin ang kanilang unang pagsalakay, pero nawala si Gaihla sa kalituhan.</string>
+    <string name="e0006" id="6060" flag="0">Kung magtagumpay silang wasakin ang Forest Temple, mawawala ang lahat!</string>
+</resources>

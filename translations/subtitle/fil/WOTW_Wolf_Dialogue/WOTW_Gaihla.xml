@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="8010" flag="0">Magiging ganoon ako. Salamat sa pagliligtas sa akin.</string>
+    <string name="e0001" id="8020" flag="0">Napunta ka para humingi ng tulong ko laban kay Yvaine.</string>
+    <string name="e0002" id="8030" flag="0">Matapang ka at malakas...gagawin ko ang kaya ko.</string>
+    <string name="e0003" id="9000" flag="0">Giniginaw ako…marahil dapat tayong magpahinga rito…</string>
+    <string name="e0004" id="9010" flag="0">Pinapatay ako ng niyebeng ito, Grayback.</string>
+    <string name="e0005" id="9020" flag="0">Ganap ba itong walang tao?</string>
+    <string name="e0006" id="9030" flag="0">Hindi ko na kaya pa…</string>
+    <string name="e0007" id="13010" flag="0">Hindi.</string>
+    <string name="e0008" id="13020" flag="0">Nararamdaman kong bumabalik ang likas na balanse...wala na si Yvaine.</string>
+    <string name="e0009" id="13030" flag="0">Ang White Wolf mismo siguro ang nagprotekta sa iyo.</string>
+    <string name="e0010" id="13040" flag="0">Ito ay isang dakilang tagumpay, pero haharap tayo sa mga bagong hamon balang araw.</string>
+    <string name="e0011" id="13050" flag="0">Kabit si Yvaine ni Panginoong Zymeth…balang araw, baka sila ang magkasamang namuno sa Angkan.</string>
+    <string name="e0012" id="13060" flag="0">Sigurado akong susubukan ni Zymeth na ipaghiganti ang kanyang kamatayan.</string>
+    <string name="e0013" id="93000" flag="0">Tawag ni Soban sa kanya ay Shale Lord…hindi siya madalas magsalita.</string>
+    <string name="e0014" id="93010" flag="0">Naniniwala akong dati siyang aliping Wolf.</string>
+    <string name="e0015" id="93020" flag="0">Ang lahat ng bagay ay bahagi ng likas na kaayusan -- kahit ang kakaibang nilalang na ito.</string>
+    <string name="e0016" id="93030" flag="0">Hindi…hindi ko nga naprotektahan ang sarili kong Sanctuary.</string>
+    <string name="e0017" id="93033" flag="0">Hangga't ginagamit ni Yvaine ang mahika ng sarili naming Clan, wala akong kapangyarihan.</string>
+    <string name="e0018" id="93038" flag="0">Kakailanganin mo ang tulong ko para pigilan si Yvaine na i-freeze ang lupain hanggang mamatay.</string>
+    <string name="e0019" id="93040" flag="0">Maaari kitang dalhin sa kanyang kuta sa bundok…nakita ko ang daan sa aking mga panaginip.</string>
+    <string name="e0020" id="93050" flag="0">Pero ikaw ang Lord ng mga Wolf.</string>
+</resources>

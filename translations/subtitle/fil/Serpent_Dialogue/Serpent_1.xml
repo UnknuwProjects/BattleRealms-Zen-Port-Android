@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Hindi ka taganayon.</string>
+    <string name="e0001" id="220" flag="0">Patayin mo ang bahagi mo ng mga peasant at hahanapan kita ng lugar sa pangkat ni Shinja.</string>
+    <string name="e0002" id="230" flag="0">Hyah!</string>
+    <string name="e0003" id="240" flag="0">Lumalaban ka tulad ng Serpent.</string>
+    <string name="e0004" id="250" flag="0">Ikaw si Kenji, anak ng Serpent.</string>
+    <string name="e0005" id="260" flag="0">Pero dala mo ang madilim na talim.</string>
+    <string name="e0006" id="270" flag="0">At ikaw ang kanyang tagapagmana.</string>
+    <string name="e0007" id="280" flag="0">Hindi ko sinasadyang mang-insulto.</string>
+    <string name="e0008" id="290" flag="0">Kung sasabihin mo ang salita, sa iyo kami.</string>
+    <string name="e0009" id="300" flag="0">Hindi pinuno si Shinja.</string>
+    <string name="e0010" id="310" flag="0">Inuubos niya ang aking mga tauhan laban sa mga rebeldeng peasant ni Otomo.</string>
+    <string name="e0011" id="320" flag="0">Malayo na ang ibinagsak ng angkan mula noong panahon ng Serpent.</string>
+    <string name="e0012" id="330" flag="0">Kailangan nila ng mahigpit na kamay para gabayan sila.</string>
+    <string name="e0013" id="340" flag="0">Pakiusap, panginoon...hayaan mong ipakita ko sa iyo kung gaano kadaling bawiin ito.</string>
+    <string name="e0014" id="350" flag="0">Pinamumunuan ni Shinja ang tatlong lalawigang ito mula nang mamatay ang iyong ama.</string>
+    <string name="e0015" id="360" flag="0">Sa kanyang hukbo ng mga mangangabayo, kinokontrol niya ang Hilltop Village.</string>
+    <string name="e0016" id="370" flag="0">Nagkampo rito si Otomo at ang kanyang pangkat ng inupahang mga mamamana.</string>
+    <string name="e0017" id="380" flag="0">Nagtatago siya sa kailaliman ng kagubatan, takot na umatake.</string>
+    <string name="e0018" id="390" flag="0">Sumalakay ka ngayon, at ipaalam sa mga tao na bumalik na ang Serpent!</string>
+    <string name="e0019" id="400" flag="0">Nasaan ang lahat ng taganayon?</string>
+    <string name="e0020" id="410" flag="0">Lord Serpent!  Isang mangangabayo!</string>
+    <string name="e0021" id="420" flag="0">Sino ang mga hamak na iyon?</string>
+    <string name="e0022" id="430" flag="0">H-huwag mo akong patayin...Nasa t-timog-silangan siya!</string>
+    <string name="e0023" id="440" flag="0">Si Shinja ay nasa silangan, basura.</string>
+    <string name="e0024" id="450" flag="0">S-sa Hilaga, ginoo!</string>
+</resources>

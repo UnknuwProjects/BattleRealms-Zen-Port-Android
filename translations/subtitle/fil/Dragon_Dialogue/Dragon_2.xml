@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">May pupuntahan ka ba?</string>
+    <string name="e0001" id="220" flag="0">Umalis ka kung gusto mo, pero araw ito ng pakikipagkalakalan ng Lotus clan, at hindi sila masyadong palakaibigan sa mga tagalabas.</string>
+    <string name="e0002" id="230" flag="0">Kung ako ikaw, babalik ako bukas kapag nasa bayan ang Wolf clan.</string>
+    <string name="e0003" id="240" flag="0">Lord Garrin.</string>
+    <string name="e0004" id="250" flag="0">Walang nakakita sa kanya sa loob ng ilang buwan.</string>
+    <string name="e0005" id="255" flag="0">Nagsasalita siya sa pamamagitan ng kanyang mensaherong si Vetkin ngayon.</string>
+    <string name="e0006" id="260" flag="0">Nagtatago kung saan, walang duda.</string>
+    <string name="e0007" id="270" flag="0">May pupuntahan ka ba?</string>
+    <string name="e0008" id="280" flag="0">Hindi ko gagawin kung ako ikaw.</string>
+    <string name="e0009" id="290" flag="0">Araw ito ng pakikipagkalakalan ng Wolf clan, at masigla ang kanilang kalooban.</string>
+    <string name="e0010" id="300" flag="0">Lord Garrin.</string>
+    <string name="e0011" id="310" flag="0">Madaling makakuha ng mga titulo sa mga panahong ito.</string>
+    <string name="e0012" id="320" flag="0">Nakikinig ako.</string>
+    <string name="e0013" id="330" flag="0">Ang gaganda nila.</string>
+    <string name="e0014" id="340" flag="0">Iligtas mo kami!</string>
+    <string name="e0015" id="350" flag="0">Tulong!  Kailangan namin ng tulong dito!</string>
+</resources>

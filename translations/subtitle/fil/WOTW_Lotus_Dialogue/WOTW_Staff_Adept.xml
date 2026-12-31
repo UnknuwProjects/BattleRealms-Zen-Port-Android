@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Ipinagbabawal ang mga tunnel na ito sa lahat maliban kay Mistress Yvaine!</string>
+    <string name="e0001" id="1020" flag="0">Ikaw na naman? Akala ko sinabi kong lumayo ka!</string>
+    <string name="e0002" id="1030" flag="0">Walang kahulugan sa akin ang mga utos ni Lord Budo! Maririnig ito ng aming Mistress!</string>
+    <string name="e0003" id="2010" flag="0">Ikaw...pinatay mo ang lahat ng aking magagandang gagamba!</string>
+    <string name="e0004" id="2020" flag="0">Walang-puso kang halimaw!</string>
+    <string name="e0005" id="2030" flag="0">Sampu…sapat para pakainin ang aking mga sanggol nang isang buwan.</string>
+    <string name="e0006" id="2040" flag="0">Pero pinatay mo ang lahat ng aking mga sanggol, at ngayon papatayin mo rin ako!</string>
+</resources>

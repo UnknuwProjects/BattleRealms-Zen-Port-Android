@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Ipadala ang mga golem, Soban!</string>
+    <string name="e0001" id="220" flag="0">Pasabugin sila, o ako ang...</string>
+    <string name="e0002" id="230" flag="0">Ako ang pangalawa ni Zymeth, at gagawin mo ang sinasabi ko!</string>
+    <string name="e0003" id="240" flag="0">Kumalma ka.  Mag-isa lang ako.</string>
+    <string name="e0004" id="250" flag="0">Hindi ko gagawin, pero ikinalulungkot kong hindi ako makakapagsalita para sa aking mga kaibigan.</string>
+    <string name="e0005" id="260" flag="0">Sa ibang panahon, sa ibang lugar!</string>
+    <string name="e0006" id="270" flag="0">Walisin mo ang mga hamak na ito at hanapin ang Orb!</string>
+    <string name="e0007" id="280" flag="0">Sa ibang panahon, sa ibang lugar!</string>
+    <string name="e0008" id="290" flag="0">Pakiusap...pakiusap, tumigil ka!</string>
+    <string name="e0009" id="300" flag="0">Kabaliwan ito - walang silbi ang angkan ng Lotus.</string>
+    <string name="e0010" id="310" flag="0">Malinaw na itinakda kang mamuno.</string>
+    <string name="e0011" id="320" flag="0">Hayaan mong paglingkuran ko ang Serpent clan!</string>
+</resources>

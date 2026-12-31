@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="400" flag="0">Ako si Kenji ng Serpent clan, at winasak ng aking ninuno ang mundo.</string>
+    <string name="e0001" id="410" flag="0">Sinisira ng Horde ang lahat sa daan nito, kaya tinipon niya ang angkan at tumakas patimog, iniligtas ang kaunting kaya niya.</string>
+    <string name="e0002" id="420" flag="0">Pero nang makarating sila sa High Plateau, wala nang matatakbuhan.</string>
+    <string name="e0003" id="430" flag="0">Namatay si Tarrant nang hindi nalalaman kung ano talaga ang ibig sabihin ng kanyang pagpiling manatili.</string>
+    <string name="e0004" id="440" flag="0">Hindi niya alam na ang Horde ang magiging una lamang sa maraming kaaway na magpapahirap sa Serpent clan.</string>
+    <string name="e0005" id="450" flag="0">Hindi niya malalaman na kung wala ang kapangyarihan ng Orb upang gabayan sila, magiging mahihina at masasama ang kanyang mga inapo.</string>
+    <string name="e0006" id="460" flag="0">Nagkaroon ba talaga siya ng pagpipilian?</string>
+    <string name="e0007" id="470" flag="0">Matagal na, Otomo.</string>
+    <string name="e0008" id="480" flag="0">Huwag mo akong tawagin nang ganyan.</string>
+    <string name="e0009" id="490" flag="0">Ang talim na iyon ay naging pasanin ko sa loob ng pitong taon.</string>
+    <string name="e0010" id="500" flag="0">Kung sabik kang ipaghiganti ang Serpent, pulutin mo ito.</string>
+    <string name="e0011" id="510" flag="0">Pumulot ka!</string>
+    <string name="e0012" id="520" flag="0">Nagtrabaho ang mga bandido para kay Shinja?</string>
+    <string name="e0013" id="530" flag="0">Tapat na naglingkod si Shinja sa aking ama nang maraming taon.</string>
+    <string name="e0014" id="540" flag="0">Makikipagkita ba siya sa akin?</string>
+    <string name="e0015" id="550" flag="0">Hindi ako bumalik upang ulitin ang mga pagkakamali ng aking ama.</string>
+    <string name="e0016" id="560" flag="0">Kakailanganin ko si Shinja.</string>
+    <string name="e0017" id="570" flag="0">Tapos na ito.</string>
+    <string name="e0018" id="580" flag="0">Alam mo kung sino ako.</string>
+    <string name="e0019" id="590" flag="0">Nasaan ang Orb ng Serpent?</string>
+    <string name="e0020" id="600" flag="0">Inatasan kang protektahan ang Orb.</string>
+    <string name="e0021" id="610" flag="0">Nasaan ito?</string>
+    <string name="e0022" id="620" flag="0">Hindi - gagawin niya sana.</string>
+    <string name="e0023" id="630" flag="0">Paano nakaligtas ang Swan's Pool?</string>
+    <string name="e0024" id="640" flag="0">Ipakita mo sa akin ang pinakaligtas na daan.</string>
+    <string name="e0025" id="650" flag="0">Hindi ko ginusto ito.</string>
+    <string name="e0026" id="660" flag="0">Hindi kailanman nagbabago ang lupaing ito.</string>
+    <string name="e0027" id="670" flag="0">Marami na silang pagsasanay.</string>
+    <string name="e0028" id="680" flag="0">Kung hindi tayo ang dumudurog sa kanila sa lupa, ang kanilang mga warlock na amo ang gumagawa.</string>
+    <string name="e0029" id="690" flag="0">Sa ngayon.</string>
+    <string name="e0030" id="700" flag="0">Ang ibig mong sabihin, ikaw ang maghahari.</string>
+    <string name="e0031" id="710" flag="0">Hindi sa paraan ng pakikipaglaban ni ama rito.</string>
+    <string name="e0032" id="720" flag="0">Kailangang may mas mabuting paraan.</string>
+    <string name="e0033" id="730" flag="0">Hindi ako ang aking ama, Otomo.</string>
+    <string name="e0034" id="740" flag="0">Hindi marami.</string>
+    <string name="e0035" id="750" flag="0">Mahalaga ba iyon?</string>
+    <string name="e0036" id="760" flag="0">Hindi.</string>
+    <string name="e0037" id="770" flag="0">Kung magpapatuloy tayo, makakarating tayo sa Swan's Pool pagsapit ng takipsilim.</string>
+    <string name="e0038" id="780" flag="0">Ang magnanakaw...bakit siya narito?</string>
+    <string name="e0039" id="790" flag="0">Oo, nagawa ko.</string>
+    <string name="e0040" id="800" flag="0">Nakuha ba niya ang Orb ng Serpent?</string>
+    <string name="e0041" id="810" flag="0">Wala akong oras para sa mga bugtong, babae.</string>
+    <string name="e0042" id="820" flag="0">Hindi.  Pupunta tayo sa Serpentholm.</string>
+    <string name="e0043" id="830" flag="0">Wala akong alitan sa ibang mga clan.</string>
+    <string name="e0044" id="840" flag="0">Nakita mo na ang Orb.  Totoo ito.</string>
+    <string name="e0045" id="850" flag="0">Kung gagawin ito, gawin natin ito nang mabilis.</string>
+    <string name="e0046" id="860" flag="0">Turuan natin ng leksyon ang mapagmataas na clan na ito.</string>
+    <string name="e0047" id="870" flag="0">Nakikita ko ito.</string>
+    <string name="e0048" id="880" flag="0">Hindi ito ang Lotus clan.</string>
+    <string name="e0049" id="890" flag="0">Kapag nagising ang Orb, gayundin ang Dragon.</string>
+    <string name="e0050" id="900" flag="0">Sinasabi niyang magmadali tayo.</string>
+    <string name="e0051" id="910" flag="0">Hindi ito tinatawag na Dragon's Spire nang walang dahilan.</string>
+    <string name="e0052" id="920" flag="0">Panatilihing gumagalaw ang mga tauhan.</string>
+    <string name="e0053" id="930" flag="0">Hindi na tayo hihinto ngayong gabi.</string>
+    <string name="e0054" id="940" flag="0">Serpentholm.</string>
+    <string name="e0055" id="950" flag="0">Ang Orb ang hinahabol nila, hindi ako.</string>
+    <string name="e0056" id="960" flag="0">Ang susi sa Serpentholm.</string>
+    <string name="e0057" id="970" flag="0">Nagkaroon ako ng mga bagong kaibigan habang wala ako.</string>
+    <string name="e0058" id="980" flag="0">Nasaan ka, Serpent?</string>
+    <string name="e0059" id="990" flag="0">Magpakita ka, matanda!</string>
+    <string name="e0060" id="1000" flag="0">Hindi ka magtatago sa likod ng iyong mga geisha ngayong gabi!</string>
+    <string name="e0061" id="1010" flag="0">Pangalawang anak man ako o ikasampu, pakikinggan mo ako!</string>
+    <string name="e0062" id="1020" flag="0">Gising!</string>
+    <string name="e0063" id="1030" flag="0">(hingal)</string>
+    <string name="e0064" id="1040" flag="0">At ang nagnakaw ng Orb?</string>
+    <string name="e0065" id="1050" flag="0">Pero nawala mo siya.</string>
+    <string name="e0066" id="1060" flag="0">Alam ko.</string>
+    <string name="e0067" id="1070" flag="0">Iyon ang pumatay sa Serpent.</string>
+    <string name="e0068" id="1080" flag="0">Hindi na mahalaga.</string>
+    <string name="e0069" id="1090" flag="0">Tingnan mo.</string>
+    <string name="e0070" id="1100" flag="0">Iisa ang Dragon at ang Orb.</string>
+    <string name="e0071" id="1110" flag="0">Hindi ka kailanman tumingin.</string>
+    <string name="e0072" id="1120" flag="0">Hindi.</string>
+    <string name="e0073" id="1130" flag="0">Kalahati lang ng kapangyarihan ni Tarrant ang Orb.</string>
+    <string name="e0074" id="1140" flag="0">Hindi.</string>
+    <string name="e0075" id="1150" flag="0">Kailangan kong pumunta sa Dragon's Spire.</string>
+    <string name="e0076" id="1160" flag="0">Hindi.  Kailangan kita rito.</string>
+    <string name="e0077" id="1170" flag="0">Hayaan mong pigilan ni Shinja ang Lotus at Wolf kung kaya niya.</string>
+    <string name="e0078" id="1180" flag="0">Hinahanap ko ang Orb ng Serpent.</string>
+    <string name="e0079" id="1190" flag="0">Hindi taga-Lotus ang magnanakaw.</string>
+    <string name="e0080" id="1200" flag="0">Ginamit ni Tarrant ang Orb para wasakin ang mundo.</string>
+    <string name="e0081" id="1210" flag="0">Pero...</string>
+    <string name="e0082" id="1220" flag="0">Kailangang gumaling ang lupain.</string>
+    <string name="e0083" id="1230" flag="0">Kung wala ang Orb, paano ko aayusin ang pinsalang ginawa ng aking angkan?</string>
+    <string name="e0084" id="1240" flag="0">Anong kasamaan?</string>
+    <string name="e0085" id="1250" flag="0">Hintay...saan kita mahahanap?</string>
+    <string name="e0086" id="1260" flag="0">Tapos na ang panahon ng dragon.</string>
+    <string name="e0087" id="1265" flag="0">Hindi dapat tayo pumunta sa kanya.</string>
+    <string name="e0088" id="1270" flag="0">Shinja.</string>
+    <string name="e0089" id="1280" flag="0">Pabagsakin siya.</string>
+    <string name="e0090" id="1290" flag="0">Pinagtaksilan tayo.</string>
+    <string name="e0091" id="1300" flag="0">Hindi.  Tutulungan tayo ng nayon sa malapit.</string>
+    <string name="e0092" id="1310" flag="0">Walang makikitang kaibigan dito ang Lotus.</string>
+    <string name="e0093" id="1320" flag="0">Mananatili kami at lalaban.</string>
+    <string name="e0094" id="1330" flag="0">Pasensya na, lumang kaibigan.</string>
+    <string name="e0095" id="1340" flag="0">Gawin mong mangyari.</string>
+    <string name="e0096" id="1350" flag="0">Kazan!</string>
+    <string name="e0097" id="1360" flag="0">Sunugin ang Serpentholm.  Sunugin ito hanggang sa lupa.</string>
+    <string name="e0098" id="1370" flag="0">Walang Serpent.</string>
+    <string name="e0099" id="1375" flag="0">Ang Dragon lang ang naroon.</string>
+    <string name="e0100" id="1380" flag="0">Mga refugee ng Wolf.</string>
+    <string name="e0101" id="1390" flag="0">Bigyan sila ng pagkain at patuluyin sila sa mga toldang imbakan.</string>
+    <string name="e0102" id="1400" flag="0">Hindi na kaaway ang angkan ng Wolf.</string>
+    <string name="e0103" id="1410" flag="0">Kahit noong panahon ng aking ama, malaya ang mga lupaing iyon.</string>
+    <string name="e0104" id="1420" flag="0">Banal na lupa ang mga talampas sa silangan at ipinagkaloob sa ninja ang kanlurang lalawigan.</string>
+    <string name="e0105" id="1430" flag="0">Laging naglalaban ang mga monghe at ninja, at hinangad ng aking ama na paghiwalayin sila.</string>
+    <string name="e0106" id="1440" flag="0">Kung makikipag-alyansa tayo sa mga monghe, tatalikuran tayo ng mga ninja.</string>
+    <string name="e0107" id="1450" flag="0">Dating naglingkod ang ninja sa Lotus, at baka alam nila ang kanilang mga lihim.</string>
+    <string name="e0108" id="1460" flag="0">Totoo...at kung kukunin natin ang ninja, makakasiguro tayong sasama ang mga monghe sa Lotus.</string>
+    <string name="e0109" id="1470" flag="0">Huwag kang lumapit pa, Zymeth.</string>
+    <string name="e0110" id="1480" flag="0">Matagal nang wala.</string>
+    <string name="e0111" id="1490" flag="0">Nasaan ang pinakapinagkakatiwalaang tagapayo ng aking ama?</string>
+    <string name="e0112" id="1500" flag="0">Bakit ang bandila ng tigil-putukan?</string>
+    <string name="e0113" id="1510" flag="0">Walang kahulugan ang Orb.</string>
+    <string name="e0114" id="1520" flag="0">Itanong mo sa kaibigan mo.</string>
+    <string name="e0115" id="1530" flag="0">Alam kong kung hindi ka niya papatayin, ako ang papatay.</string>
+    <string name="e0116" id="1540" flag="0">Sinayang mo ang oras mo.</string>
+    <string name="e0117" id="1550" flag="0">Nagsimula na ito.</string>
+    <string name="e0118" id="1560" flag="0">Ginagamit ng Lotus ang Orb para alisin sa kanilang sarili ang katiwalian.</string>
+    <string name="e0119" id="1570" flag="0">Tama ang Dragon.</string>
+    <string name="e0120" id="1580" flag="0">Ang kanilang paniniwala ang nagbibigay dito ng kapangyarihan.</string>
+    <string name="e0121" id="1590" flag="0">Kailangan nating magmadali.</string>
+    <string name="e0122" id="1600" flag="0">Ako si Kenji, Lord ng Dragon clan.</string>
+    <string name="e0123" id="1610" flag="0">Sa loob ng maraming taon, nagtago ang kanyang mga inapo sa likod ng kanilang mga pader na bato, kinamumuhian ang isa't isa at kinatatakutan ang dilim.</string>
+    <string name="e0124" id="1620" flag="0">Hindi nila kailanman naintindihan na kahit sa mismong puso ng Serpentholm, nagkukubli ang mga anino sa bawat sulok.</string>
+    <string name="e0125" id="1630" flag="0">Laging naroon ang kadiliman, sinusubukang takutin tayo.</string>
+    <string name="e0126" id="1640" flag="0">Pero hindi na tayo magtatago.</string>
+    <string name="e0127" id="1650" flag="0">Haharapin natin ang kinabukasan bilang nagkakaisang lupain.</string>
+    <string name="e0128" id="1660" flag="0">Panahon na upang takutin ang mga anino.</string>
+    <string name="e0129" id="1670" flag="0">Hindi.</string>
+    <string name="e0130" id="1680" flag="0">Patay na ang Serpent.</string>
+    <string name="e0131" id="1690" flag="0">Paano kung ako nga?</string>
+    <string name="e0132" id="1700" flag="0">Tatraydorin mo ba ang iyong panginoon nang ganoon kadali?</string>
+    <string name="e0133" id="1710" flag="0">Naglalaban si Shinja at si Otomo?</string>
+    <string name="e0134" id="1720" flag="0">Bakit pinag-aagawan ng mga aso ng aking ama ang mga tira ng kanyang imperyo?</string>
+    <string name="e0135" id="1730" flag="0">Totoo...ang mga magsasaka ay walang modo, nangangailangan ng pagtuturo.</string>
+    <string name="e0136" id="1740" flag="0">At sina Shinja at Otomo ay mahihina, hindi karapat-dapat mamuno.</string>
+    <string name="e0137" id="1750" flag="0">Sumuko ka o kukunin ko ang ulo mo.</string>
+    <string name="e0138" id="1760" flag="0">Alam mo kung sino ako.</string>
+    <string name="e0139" id="1770" flag="0">Bakit ka patuloy na lumaban?</string>
+    <string name="e0140" id="1780" flag="0">Pareho kayong tauhan ng Serpent.</string>
+    <string name="e0141" id="1790" flag="0">Ngayon kayong dalawa ay akin, o kayong dalawa ay patay.</string>
+    <string name="e0142" id="1800" flag="0">Inatasan kang protektahan ang Orb ni Tarrant.</string>
+    <string name="e0143" id="1810" flag="0">Nasaan ito?</string>
+    <string name="e0144" id="1820" flag="0">Ibinigay mo ang sagradong orb sa mga geisha?</string>
+    <string name="e0145" id="1830" flag="0">Sumpain ang kaawa-awang matandang iyon!</string>
+    <string name="e0146" id="1840" flag="0">Hangal ang Serpent.</string>
+    <string name="e0147" id="1850" flag="0">Laging naiinggit ang Lotus sa kapangyarihan ng Orb.</string>
+    <string name="e0148" id="1860" flag="0">Hindi na magtatagal ang mga lumang bawal.</string>
+    <string name="e0149" id="1870" flag="0">Kailangan nating kumilos nang mabilis.</string>
+    <string name="e0150" id="1880" flag="0">Narito ang Swan's Pool, sa hilaga.</string>
+    <string name="e0151" id="1890" flag="0">Ang pinakadirektang ruta ay diretso sa Riverside.</string>
+    <string name="e0152" id="1900" flag="0">Maluwalhati.</string>
+    <string name="e0153" id="1910" flag="0">Tulad noong mga lumang panahon...</string>
+    <string name="e0154" id="1920" flag="0">Dapat pinatay natin silang lahat noong may pagkakataon tayo.</string>
+    <string name="e0155" id="1930" flag="0">Tama ang aking kapatid.</string>
+    <string name="e0156" id="1940" flag="0">Saan ka nagpunta?</string>
+    <string name="e0157" id="1950" flag="0">Ang aking mga tahanan.  Ang kanilang mga bukid, ang kanilang mga alagang hayop, ang kanilang mga anak na babae, ang kanilang mga anak na lalaki - lahat ay akin.</string>
+    <string name="e0158" id="1960" flag="0">Lupain ito ng Serpent.</string>
+    <string name="e0159" id="1970" flag="0">May mas masahol pang lalaki na maaaring maging.</string>
+    <string name="e0160" id="1980" flag="0">Pakilusin mo ang mga kawal.</string>
+    <string name="e0161" id="1990" flag="0">Kung magpapatuloy tayo, makakarating tayo sa Swan's Pool pagsapit ng takipsilim.</string>
+    <string name="e0162" id="2000" flag="0">Ibigay mo sa akin ang Orb ni Tarrant.</string>
+    <string name="e0163" id="2010" flag="0">Magiging mas ligtas ito sa aking mga kamay.</string>
+    <string name="e0164" id="2020" flag="0">Baliw ka ba?</string>
+    <string name="e0165" id="2030" flag="0">Kaya nakita mo rin siya.</string>
+    <string name="e0166" id="2040" flag="0">Hindi ba nila naiintindihan kung sino ako?</string>
+    <string name="e0167" id="2050" flag="0">Hindi.</string>
+    <string name="e0168" id="2060" flag="0">Tatamaan natin sila, nang malakas at mabilis.</string>
+    <string name="e0169" id="2070" flag="0">Patayin ang maingay at dalhin ang iba.</string>
+    <string name="e0170" id="2080" flag="0">Bilisan mo.</string>
+    <string name="e0171" id="2090" flag="0">Mabuti.</string>
+    <string name="e0172" id="2100" flag="0">Hayaan mong labanan nila ang isa't isa habang kinukuha natin ang sa atin.</string>
+    <string name="e0173" id="2110" flag="0">Huwag mo na akong tanungin muli.</string>
+    <string name="e0174" id="2120" flag="0">Ang susi sa tagumpay.</string>
+    <string name="e0175" id="2130" flag="0">Nagkaroon ako ng ilang bagong kaibigan habang wala ako.</string>
+    <string name="e0176" id="2140" flag="0">At ang Orb?</string>
+    <string name="e0177" id="2150" flag="0">Wala kang silbi.</string>
+    <string name="e0178" id="2160" flag="0">Pinatay ng nilalang na iyon ang aking ama, at hinayaan mo siyang makatakas.</string>
+    <string name="e0179" id="2170" flag="0">Wala na akong oras na sasayangin.</string>
+    <string name="e0180" id="2175" flag="0">Kailangan ko ang Orb kung mamumuno ako.</string>
+    <string name="e0181" id="2180" flag="0">Mag-iiwan tayo ng garrison sa Serpentholm.</string>
+    <string name="e0182" id="2190" flag="0">Patungo sa hilaga ang magnanakaw.</string>
+    <string name="e0183" id="2200" flag="0">Walang duda na hinahanap niya ang alyansa sa Lotus o Wolf.</string>
+    <string name="e0184" id="2210" flag="0">Dadalhin ko ang pangunahing hukbo pahilaga sa mga lalawigang ito at sisiguraduhing mga bangkay lamang ang makikita niyang pakakaibiganin.</string>
+    <string name="e0185" id="2220" flag="0">Dating tapat sa Serpent ang mga lupaing ito.</string>
+    <string name="e0186" id="2230" flag="0">Kailangang ibalik sila sa kontrol.</string>
+    <string name="e0187" id="2240" flag="0">Shinja, dalhin mo ang iyong mga tauhan patimog patungo sa Dragon's Spire at payapain ang mga nayon sa daan.</string>
+    <string name="e0188" id="2250" flag="0">Sunugin sila hanggang sa lupa kung lalaban sila.</string>
+    <string name="e0189" id="2260" flag="0">Susunod si Otomo sa likuran at lilinisin ang natitirang mga hamak.</string>
+    <string name="e0190" id="2270" flag="0">Kung tapat sila, wala silang dapat katakutan mula sa akin.</string>
+    <string name="e0191" id="2280" flag="0">Pumapatay ako upang palakasin ang clan.</string>
+    <string name="e0192" id="2290" flag="0">Pinuputol ko ang taba at inililigtas ang payat.</string>
+    <string name="e0193" id="2300" flag="0">Hindi ko kukunsintihin ang mga duwag o tamad.</string>
+    <string name="e0194" id="2310" flag="0">Sino ka, Otomo?</string>
+    <string name="e0195" id="2320" flag="0">Kung gayon, gawin mo ang sinasabi ko.</string>
+    <string name="e0196" id="2330" flag="0">Bantayan mo siya.</string>
+    <string name="e0197" id="2340" flag="0">Mula nang matalo ang Lotus sa Swan's Pool, natalo sila sa bawat labanan.</string>
+    <string name="e0198" id="2350" flag="0">Ang pagtatapos sa kanila rito, bago sila umatras sa kanilang kuta, ay tatapos sa kanila nang tuluyan.</string>
+    <string name="e0199" id="2360" flag="0">Malakas pa rin dito ang barbarong angkan ng Wolf, sa paligid ng mga minahan.</string>
+    <string name="e0200" id="2370" flag="0">Magastos ang harapang pagsalakay, pero mawawalan ang Wolf ng kanilang mga imbakan ng armas.</string>
+    <string name="e0201" id="2380" flag="0">Sa kabilang banda, kung dadaanin ko ang mga tauhan sa mga latian dito, baka maikutan namin ang Wolf.</string>
+    <string name="e0202" id="2390" flag="0">Mapipilitan silang ilipat ang mga tropa para tumugon, na magpapahina sa kanila sa ibang harapan.</string>
+    <string name="e0203" id="2400" flag="0">Hila, sumpain ka!</string>
+    <string name="e0204" id="2410" flag="0">Pangalawang beses na iyan.</string>
+    <string name="e0205" id="2420" flag="0">Magbigay ka ng halimbawa.</string>
+    <string name="e0206" id="2430" flag="0">Isa ka sa mga tauhan ni Otomo.</string>
+    <string name="e0207" id="2440" flag="0">Ni Otomo?</string>
+    <string name="e0208" id="2450" flag="0">At si Shinja?  Nasaan si Shinja?</string>
+    <string name="e0209" id="2460" flag="0">Sa inyong mga puwesto!</string>
+    <string name="e0210" id="2470" flag="0">Otomo, Otomo, Otomo...</string>
+    <string name="e0211" id="2480" flag="0">Bakit sabik kang mamatay?</string>
+    <string name="e0212" id="2490" flag="0">Hahayaan sana kitang mabuhay nang isa pang taon, marahil kahit dalawa.</string>
+    <string name="e0213" id="2500" flag="0">Hindi masama.</string>
+    <string name="e0214" id="2510" flag="0">At ang ulo ni Otomo?</string>
+    <string name="e0215" id="2520" flag="0">Mabuti.</string>
+    <string name="e0216" id="2530" flag="0">Ang necromancer na ito na natagpuan mo...mapagkakatiwalaan ba siya?</string>
+    <string name="e0217" id="2540" flag="0">Kung gayon, magiging tapat siya nang ilang panahon pa.</string>
+    <string name="e0218" id="2550" flag="0">Tingnan mo rito.</string>
+    <string name="e0219" id="2560" flag="0">Iniulat ng mga espiya na sinunog ng Wolf ang keep ng Lotus hanggang sa lupa.</string>
+    <string name="e0220" id="2570" flag="0">Sila pa rin ang kumokontrol sa lahat ng mataas na lupa at mga rehiyon ng pagmimina.</string>
+    <string name="e0221" id="2580" flag="0">Hinawakan ng mga monghe ang silangang talampas nang maraming taon.</string>
+    <string name="e0222" id="2590" flag="0">At ibinigay ng aking ama ang kanlurang mga latian sa mga ninja upang ilayo sila sa banal na lupa.</string>
+    <string name="e0223" id="2600" flag="0">Dating naglingkod ang ninja sa Lotus, at hindi iyon nakalimutan ng Wolf.</string>
+    <string name="e0224" id="2610" flag="0">Mapamahiin ang kanilang mga magsasaka at takot na takot sa mga assassin.</string>
+    <string name="e0225" id="2620" flag="0">Kung sasali ang mga ninja sa ating adhikain, hindi tayo mapipigilan.</string>
+    <string name="e0226" id="2630" flag="0">Marahil.</string>
+    <string name="e0227" id="2640" flag="0">Nananatili sila sa kanilang sarili at hindi gaanong nagmalasakit sa aking ama.</string>
+    <string name="e0228" id="2650" flag="0">Hintay.</string>
+    <string name="e0229" id="2660" flag="0">Ngayon.</string>
+    <string name="e0230" id="2670" flag="0">Hindi.  Tingnan mo roon.</string>
+    <string name="e0231" id="2680" flag="0">Pinoprotektahan ng Wolf ang pumatay sa aking ama.</string>
+    <string name="e0232" id="2690" flag="0">Walang tigil-putukan, walang awa.</string>
+    <string name="e0233" id="2700" flag="0">Sinusubukan nilang gamitin ang Orb.</string>
+    <string name="e0234" id="2710" flag="0">Sinusubukan nilang umuwi.</string>
+    <string name="e0235" id="2720" flag="0">Kung muling bubuuin nila ang mundo, makakatakas sila patungo sa kontinente.</string>
+    <string name="e0236" id="2730" flag="0">Magkakaroon ka ng sapat ngayong gabi, Dead One.</string>
+    <string name="e0237" id="2740" flag="0">Lipas na ang iyong panahon.</string>
+    <string name="e0238" id="2750" flag="0">Hindi ka nabibilang dito.</string>
+    <string name="e0239" id="2760" flag="0">Ako si Kenji, Lord ng Serpent clan, at winasak ng aking ninuno ang mundo.</string>
+    <string name="e0240" id="2770" flag="0">Sa loob ng dalawang siglo, nagtago ang aking mga tao, nananalangin para sa proteksyon ng Dragon.</string>
+    <string name="e0241" id="2780" flag="0">Pero alamat lamang ang Dragon.</string>
+    <string name="e0242" id="2790" flag="0">Wala na ang mahihina at walang silbi ngayon.</string>
+    <string name="e0243" id="2800" flag="0">Namatay ang huli sa mga duwag kasama ang taksil na si Otomo.</string>
+    <string name="e0244" id="2810" flag="0">Sa wakas ay nalinis na kami.</string>
+    <string name="e0245" id="2820" flag="0">Panahon na upang takutin ang mga anino.</string>
+    <string name="e0246" id="2830" flag="0">I-left-click mo ako upang piliin ako.</string>
+    <string name="e0247" id="2840" flag="0">Pagkatapos akong mapili, i-right-click ang lupa at gagalaw ako.</string>
+    <string name="e0248" id="2850" flag="0">Bilang alternatibo, i-right-click ang isang kaaway at aatake ako.</string>
+    <string name="e0249" id="2860" flag="0">Mag-left-click ng iba kung nais mong alisin ang pagkakapili sa akin.</string>
+    <string name="e0250" id="2870" flag="0">Sundan siya!</string>
+    <string name="e0251" id="2880" flag="0">Ikaw o si Shinja - ikaw ang pumili.</string>
+    <string name="e0252" id="2890" flag="0">Huwag mo akong piliting magtanong.</string>
+    <string name="e0253" id="2900" flag="0">Nasaan si Shinja?</string>
+    <string name="e0254" id="2910" flag="0">Talaga bang mas pinahahalagahan mo ang buhay niya kaysa sa iyo?</string>
+    <string name="e0255" id="2920" flag="0">Hubaran mo ang kanilang mga bangkay.</string>
+    <string name="e0256" id="2930" flag="0">Papatayin ba ni Shinja ang sarili niyang mga tauhan?</string>
+    <string name="e0257" id="2940" flag="0">Kung gayon, kunin mo ang kanilang mga damit.</string>
+    <string name="e0258" id="2950" flag="0">Kalimutan mo na.</string>
+    <string name="e0259" id="2960" flag="0">Si Lord Oja ang aking ama.</string>
+    <string name="e0260" id="2970" flag="0">Paano mo nalaman kung nasaan ako?</string>
+    <string name="e0261" id="2980" flag="0">Kailangan nating dumaan sa bayan.</string>
+    <string name="e0262" id="2990" flag="0">Sino ang nakatira sa burol?</string>
+    <string name="e0263" id="3000" flag="0">Ah...General Garrin.  Ayos lang ba siya?</string>
+    <string name="e0264" id="3010" flag="0">Nasaan ang Vetkin na ito?</string>
+    <string name="e0265" id="3020" flag="0">Sinabihan kaming lumayo habang nasa bayan ang angkan ng Lotus.</string>
+    <string name="e0266" id="3030" flag="0">Hindi iyan parang Garrin na kilala ko.</string>
+    <string name="e0267" id="3040" flag="0">Nilinis ang basura.</string>
+    <string name="e0268" id="3050" flag="0">Garrin.</string>
+    <string name="e0269" id="3060" flag="0">Garrin!</string>
+    <string name="e0270" id="3070" flag="0">Naalala mo ako?</string>
+    <string name="e0271" id="3080" flag="0">Sino ang gumawa nito?</string>
+    <string name="e0272" id="3090" flag="0">Kung gayon, may kaaway ang Lotus.</string>
+    <string name="e0273" id="3110" flag="0">Hindi maaari!</string>
+    <string name="e0274" id="3130" flag="0">Alam ng Lotus kung ano ang ibig sabihin ng pagtatayo ng nayon na ganito kalapit sa Spire.</string>
+    <string name="e0275" id="3140" flag="0">Hinahanap ko ang iyong karunungan, sinaunang isa.</string>
+    <string name="e0276" id="3150" flag="0">Alam ko.</string>
+    <string name="e0277" id="3160" flag="0">Hindi ako ang aking ama.</string>
+    <string name="e0278" id="3170" flag="0">Gusto kong pagalingin ang pinsalang ginawa ng aking pamilya sa lupa.</string>
+    <string name="e0279" id="3180" flag="0">Gusto kong tapusin ang digmaang ito.</string>
+    <string name="e0280" id="3190" flag="0">Kaya ko ito kung tutulungan mo ako.</string>
+    <string name="e0281" id="3200" flag="0">Alam mong may ninja roon?</string>
+    <string name="e0282" id="3210" flag="0">Dapat binalaan mo kami!</string>
+    <string name="e0283" id="3220" flag="0">Isa ka ba sa kanila?</string>
+    <string name="e0284" id="3230" flag="0">Dadalhin mo ba kami sa Soul Flame na ito?</string>
+    <string name="e0285" id="3240" flag="0">May bagay ang Lotus na pag-aari ng aking pamilya.</string>
+    <string name="e0286" id="3250" flag="0">Tutulungan mo akong bawiin ito.</string>
+    <string name="e0287" id="3270" flag="0">Masyadong matagal na, mabuting kapatid.</string>
+    <string name="e0288" id="3280" flag="0">Kung gayon, kailangan nating magmadali.</string>
+    <string name="e0289" id="3290" flag="0">Tipunin mo ang natitirang mga monghe at maghandang lumaban.</string>
+    <string name="e0290" id="3300" flag="0">May iba pa bang daan upang tumawid patungo sa High Plateau mula rito?</string>
+    <string name="e0291" id="3310" flag="0">Alam ko.</string>
+    <string name="e0292" id="3320" flag="0">Handa na sila para sa atin ngayon.</string>
+    <string name="e0293" id="3330" flag="0">Ano ka?</string>
+    <string name="e0294" id="3340" flag="0">Ikaw at ang inyong uri ay namatay na ilang siglo na ang nakalipas!</string>
+    <string name="e0295" id="3350" flag="0">Pinatay ka ni Tarrant!</string>
+    <string name="e0296" id="3360" flag="0">Habulin siya!</string>
+    <string name="e0297" id="3370" flag="0">Matagal na, Otomo.</string>
+    <string name="e0298" id="3380" flag="0">Bakit mo inaatake ang mga tauhan ni Shinja?</string>
+    <string name="e0299" id="3390" flag="0">Dapat sumunod sa kanya ang mga magsasaka ng katimugang lalawigan.</string>
+    <string name="e0300" id="3400" flag="0">Siya ang kapitan ng guwardiya ng Serpent.</string>
+    <string name="e0301" id="3410" flag="0">Kaya nagrebelde ka.</string>
+    <string name="e0302" id="3420" flag="0">Nakakasuka sa akin ang iyong pag-iyak.</string>
+    <string name="e0303" id="3430" flag="0">Dalhin mo ako kay Shinja, at susubukan kong kalimutan ang nakasusukang usapang ito.</string>
+    <string name="e0304" id="3440" flag="0">Shinja.</string>
+    <string name="e0305" id="3450" flag="0">Bakit?</string>
+    <string name="e0306" id="3460" flag="0">Nakakagulat.</string>
+    <string name="e0307" id="3465" flag="0">Kaya pa rin niyang bayaran ang iba pa niyang mga mersenaryo.</string>
+    <string name="e0308" id="3470" flag="0">Natagpuan ko ang kahon ng mga alahas na ito sa kampo ng mga raider sa hilagang-kanluran.</string>
+    <string name="e0309" id="3480" flag="0">Kung magtatrabaho ka para sa akin, sa iyo sila.</string>
+    <string name="e0310" id="3490" flag="0">Kung gayon, maaari kang maging doble ang katapatan sa akin kaysa kay Shinja.</string>
+    <string name="e0311" id="3500" flag="0">Magsalita ka o mamatay.</string>
+    <string name="e0312" id="3510" flag="0">Maaari ka nang magsalita.  Kung hindi kita patayin, si Shinja ang papatay.</string>
+    <string name="e0313" id="3520" flag="0">May usapan ako kay Shinja.</string>
+    <string name="e0314" id="3530" flag="0">Binabayaran ka ba ni Shinja nang sapat upang mamatay para sa kanya?</string>
+    <string name="e0315" id="3540" flag="0">Hindi, Arah - hindi ko hahayaan kang sundan akong muli.</string>
+    <string name="e0316" id="3550" flag="0">Akala ko ay tuluyan na kitang naalis.</string>
+    <string name="e0317" id="3560" flag="0">Sa iyong bayan.</string>
+    <string name="e0318" id="3570" flag="0">Sino ang may-ari ng bahay sa burol?</string>
+    <string name="e0319" id="3580" flag="0">Mahinang matandang Garrin?</string>
+    <string name="e0320" id="3590" flag="0">Tinatawag na niya ang sarili niyang Lord ngayon?</string>
+    <string name="e0321" id="3600" flag="0">Ganoon nga yata.</string>
+    <string name="e0322" id="3610" flag="0">Pero ang pera...ah, ang pera ang tunay na bumubuo sa isang lalaki.</string>
+    <string name="e0323" id="3620" flag="0">Marahil kahit ilang lalaki.</string>
+    <string name="e0324" id="3630" flag="0">Mga lalaking maaaring tumangging lumaban para kay Garrin kung may mangyari sa kanya.</string>
+    <string name="e0325" id="3640" flag="0">Mahalaga rin.</string>
+    <string name="e0326" id="3650" flag="0">Ibahagi mo ang mga ito sa iyong mga kasama.</string>
+    <string name="e0327" id="3690" flag="0">Ang Serpent ay naglalakad kung saan niya gusto.</string>
+    <string name="e0328" id="3700" flag="0">Dating lupain ito ng Serpent.</string>
+    <string name="e0329" id="3710" flag="0">Binabawi ko ito.</string>
+    <string name="e0330" id="3720" flag="0">Kung gusto mo.</string>
+    <string name="e0331" id="3730" flag="0">O maaari kang lumaban para sa akin sa halip.</string>
+    <string name="e0332" id="3740" flag="0">Kapag umupo ako sa trono ng Serpent, gagantimpalaan nang mabuti ang mga tapat.</string>
+    <string name="e0333" id="3750" flag="0">Sabihin mo.</string>
+    <string name="e0334" id="3760" flag="0">Maaaring ayusin iyon.</string>
+    <string name="e0335" id="3870" flag="0">Mamamatay ka ngayon, Otomo!</string>
+    <string name="e0336" id="3880" flag="0">Hintay!</string>
+    <string name="e0337" id="3890" flag="0">Gusto kong makipag-usap sa iyo!</string>
+    <string name="e0338" id="3900" flag="0">Soul Flame?</string>
+    <string name="e0339" id="3910" flag="0">Poprotektahan namin ang iyong apoy.</string>
+    <string name="e0340" id="3920" flag="0">Mabuti, dahil may gawain ako para sa iyo.</string>
+    <string name="e0341" id="3930" flag="0">Mas mabuti.</string>
+    <string name="e0342" id="3940" flag="0">Halika - balatan natin ang natitira sa mga gusgusing lobong ito.</string>
+    <string name="e0343" id="3950" flag="0">Ito ang aking lupa.</string>
+    <string name="e0344" id="3960" flag="0">O nakalimutan mo na ba ang angkan ng Serpent?</string>
+    <string name="e0345" id="3970" flag="0">Kayo, mga monghe, maglilingkod na kayo sa akin ngayon.</string>
+    <string name="e0346" id="3980" flag="0">Oh, pero mangyayari ito.</string>
+    <string name="e0347" id="3990" flag="0">Kunin mo sila!</string>
+    <string name="e0348" id="4000" flag="0">Hindi ko...</string>
+    <string name="e0349" id="4010" flag="0">Nasaan na ngayon ang iyong banal na lupa?</string>
+    <string name="e0350" id="4020" flag="0">Hayaan mong 'liwanagan' kita, kapatid.</string>
+    <string name="e0351" id="4030" flag="0">Ang iyong banal na lupa ay kung saan ako naglalakad at kung saan ako natutulog.</string>
+    <string name="e0352" id="4040" flag="0">Ako ang iyong banal na lupa, at pahahalagahan mo ako tulad ng ginawa mo sa bunton ng guho roon.</string>
+    <string name="e0353" id="4050" flag="0">Narinig mo ba ako?</string>
+    <string name="e0354" id="4060" flag="0">Kung gayon, tipunin mo ang iyong mga kapatid.</string>
+    <string name="e0355" id="4070" flag="0">Marami pang kailangang gawin.</string>
+    <string name="e0356" id="4080" flag="0">Sa altar!</string>
+    <string name="e0357" id="4090" flag="0">Puntahan mo ang Orb sa anumang halaga!</string>
+    <string name="e0358" id="4100" flag="0">Hangal - hindi mo alam ang ginawa mo!</string>
+    <string name="e0359" id="4110" flag="0">Kung gayon, mamatay ka!</string>
+    <string name="e0360" id="4120" flag="0">Ano ka?</string>
+    <string name="e0361" id="4130" flag="0">Hindi ako takot sa dilim.</string>
+</resources>

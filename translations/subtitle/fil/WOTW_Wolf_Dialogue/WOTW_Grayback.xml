@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Ano pa ang aasahan mo sa isang sakim na taskmaster ng Serpent?</string>
+    <string name="e0001" id="1020" flag="0">Gayunpaman, natutuwa akong tumigil na si Yvaine at ang kanyang mga tauhang Lotus sa masusing pagbabantay sa atin.</string>
+    <string name="e0002" id="1030" flag="0">Ang Lotus ang tunay nating kaaway.</string>
+    <string name="e0003" id="1040" flag="0">Hindi, pero tumigil na siyang matakot sa amin.</string>
+    <string name="e0004" id="1050" flag="0">Parang iniisip ni Yvaine na nawala na natin ang lakas para lumaban.</string>
+    <string name="e0005" id="1060" flag="0">Magtiis ka…darating ang araw ng ating paghihimagsik.</string>
+    <string name="e0006" id="1070" flag="0">Tahimik -- may naririnig akong mga yabag!</string>
+    <string name="e0007" id="1080" flag="0">Hindi kami makakapagtrabaho nang walang pagkain, Budo.</string>
+    <string name="e0008" id="1090" flag="0">Mukhang sapat na simple iyan.</string>
+    <string name="e0009" id="1100" flag="0">Mas mabuting bumalik kay Budo at kunin ang bigas natin...</string>
+    <string name="e0010" id="1110" flag="0">Basag na ang shale. Nasaan ang aming bigas?</string>
+    <string name="e0011" id="1120" flag="0">Pero ang mga batas lamang ay hindi makakapigil sa atin na magutom.</string>
+    <string name="e0012" id="1130" flag="0">Palalong humihirap ang mga gawain ni Budo…bumalik na tayo.</string>
+    <string name="e0013" id="1140" flag="0">Ang gutom ng isang Wolf ang nagbibigay sa kanya ng lakas, hindi kahinaan. Nasaan ang bigas natin?</string>
+    <string name="e0014" id="1150" flag="0">Hindi matutuwa si Yvaine kung bubugbugin mo hanggang mamatay ang kanyang gutom na mga alipin.</string>
+    <string name="e0015" id="1160" flag="0">Inutusan kami ni Budo na halughugin ang mga tunnel na ito para sa bagong shale na miminahin…</string>
+    <string name="e0016" id="1170" flag="0">Akala ko ay nawala na nang tuluyan ang Skull of the White Wolf!</string>
+    <string name="e0017" id="1180" flag="0">Ito ang huling labi ng isang nakalimutang espiritu, at ang pinakadakilang kayamanan ng ating Clan.</string>
+    <string name="e0018" id="1190" flag="0">May kahanga-hangang kapangyarihan ang Skull Totem, lalo na sa panahon at kalikasan.</string>
+    <string name="e0019" id="1200" flag="0">Noong unang panahon, ginamit ng aming Druidess Order ang mahika nito upang dalhin ang aming mga ninuno sa mga lupaing ito.</string>
+    <string name="e0020" id="1210" flag="0">Ano kaya ang binabalak ni Yvaine na gamitin ito…?</string>
+    <string name="e0021" id="1220" flag="0">Sinusunod ko lamang ang mga utos ni Budo…may mali ba?</string>
+    <string name="e0022" id="1230" flag="0">Hindi ako dapat mamatay...kailangan pa ako ng aking Clan…!</string>
+    <string name="e0023" id="1300" flag="0">Kung hindi ko mapoprotektahan ang aking mga kapatid sa Clan, tiyak na mabibigo ang paghihimagsik…</string>
+    <string name="e0024" id="2000" flag="0">Marahil naghihintay lang siya ng pagkakataong patayin tayo nang tahimik.</string>
+    <string name="e0025" id="2010" flag="0">Kailangan nating babalaan ang ibang minero na nabihag tayo.</string>
+    <string name="e0026" id="2020" flag="0">Kung hindi natin lalabanan si Yvaine ngayon, baka hindi na tayo mabuhay upang makakita ng isa pang pagkakataon!</string>
+    <string name="e0027" id="2030" flag="0">Basagin natin ang bunton ng shale na ito upang hindi maghinala si Yvaine.</string>
+    <string name="e0028" id="2040" flag="0">Magpupuslit tayo ng babala sa ating mga kaalyado pagkatapos.</string>
+    <string name="e0029" id="2050" flag="0">Inaasahan kong magiging mas banayad si Yvaine kaysa rito.</string>
+    <string name="e0030" id="2060" flag="0">Maliwanag na hindi na siya nasisiyahan sa pagpapagtrabaho lamang sa amin hanggang mamatay.</string>
+    <string name="e0031" id="2070" flag="0">Kailangan nating palayain ang ating kapwa bilanggo at tumakas sa itaas na antas!</string>
+    <string name="e0032" id="2080" flag="0">Ngayon na ang panahon para agawin ang ating kalayaan!</string>
+    <string name="e0033" id="2085" flag="0">Parang may nangangailangan ng tulong sa hilaga -- tara na!</string>
+    <string name="e0034" id="2090" flag="0">Longtooth! Hindi ko inaasahang makikita kita rito!</string>
+    <string name="e0035" id="2100" flag="0">Malaya ka na ngayon -- at kailangan ko ang tulong mo, lumang kaibigan.</string>
+    <string name="e0036" id="2110" flag="0">Panahon na upang ipakita sa Lotus kung ano ang kaya natin.</string>
+    <string name="e0037" id="2120" flag="0">Handa ka bang lumaban sa aking tabi?</string>
+    <string name="e0038" id="2130" flag="0">Ako si Grayback, pinuno ng Wolf Clan. Tawagin mo akong 'alipin' muli, at kamatayan ang magiging sagot mo!</string>
+    <string name="e0039" id="2140" flag="0">Kukunin niya ang kanyang mga mandirigma.</string>
+    <string name="e0040" id="2150" flag="0">Kailangan nating tipunin ang ating mga kasama sa itaas na mga minahan. Sumunod ka sa akin!</string>
+    <string name="e0041" id="2160" flag="0">Ano ang ginagawa mo rito sa ibaba?</string>
+    <string name="e0042" id="2170" flag="0">Tigil sa kadadaldal. Ilang alipin ang nakakulong dito sa ibaba?</string>
+    <string name="e0043" id="2180" flag="0">Masyado kang nakakaawa para patayin. Umalis ka rito.</string>
+    <string name="e0044" id="2190" flag="0">Narinig mo ba iyon? Kailangan nating iligtas ang lahat ng sampung alipin bago tayo tumakas…</string>
+    <string name="e0045" id="2200" flag="0">Dalawang mandirigma ang napalaya, walo pa…</string>
+    <string name="e0046" id="2210" flag="0">Kalahati na iyan nila…kailangan nating patuloy na maghanap!</string>
+    <string name="e0047" id="2220" flag="0">Tatlo na lamang Wolf Clansmen ang hahanapin, at maaari na tayong umalis sa hukay na ito…</string>
+    <string name="e0048" id="2230" flag="0">Isang bilanggo na lang ang natitira -- ngayon nasaan siya?</string>
+    <string name="e0049" id="2240" flag="0">Iyan na ang huli sa ating nakabihag na mga kapatid -- tara na sa itaas na mga minahan.</string>
+    <string name="e0050" id="2250" flag="0">Manatiling alerto. Hindi tayo hahayaang makatakas ni Yvaine sa kalaliman na ito nang walang laban!</string>
+    <string name="e0051" id="2260" flag="0">Bumagsak si Longtooth! Mukhang wala nang pag-asa ang aming adhikain ngayon...</string>
+    <string name="e0052" id="3000" flag="0">Para pabagsakin ang Lotus, kakailanganin natin ang lakas ng bawat huling Wolf Clansman.</string>
+    <string name="e0053" id="3010" flag="0">Kailangan nating basagin ang kanilang mga tanikala bago dumating ang tropa ni Yvaine!</string>
+    <string name="e0054" id="3015" flag="0">Oo, kakailanganin natin ng Pitch Slinger para sunugin ito mula sa ligtas na distansya.</string>
+    <string name="e0055" id="3020" flag="0">Nagulat akong walang Pitch Slinger na nakakulong sa malapit...</string>
+    <string name="e0056" id="3030" flag="0">Hampasin mo ang lever na iyon, at malalaman natin.</string>
+    <string name="e0057" id="3035" flag="0">Nakakandado ito…baka kayang basagin ng Sledger ang pinto.</string>
+    <string name="e0058" id="3038" flag="0">Dapat kaya ng aming Pitch Slingers na sunugin ang gas na iyon mula sa malayo.</string>
+    <string name="e0059" id="3040" flag="0">Tabi. Ang Lotus ang pakay namin.</string>
+    <string name="e0060" id="3050" flag="0">Napakarami pa rin sa Wolf Clan ang nakatanikala.</string>
+    <string name="e0061" id="3060" flag="0">Hangga't nananatili sila rito, dapat manatili rin ako.</string>
+    <string name="e0062" id="3070" flag="0">Pero may iba pang mga minahan, at iba pang mga alipin. Kakailanganin din natin ang kanilang tulong.</string>
+    <string name="e0063" id="3080" flag="0">Kailangan mong marating ang ibang mga minahan at tipunin sila para sa digmaan, Longtooth.</string>
+    <string name="e0064" id="3090" flag="0">Mananatili ako at palalayain ang iba.</string>
+    <string name="e0065" id="3100" flag="0">Kaya kailangan mong ipakalat ang balita ng ating rebelyon.</string>
+    <string name="e0066" id="3110" flag="0">Kakailanganin natin ang lahat ng lakas ng Wolf Clan para manalo.</string>
+    <string name="e0067" id="3120" flag="0">Kung gayon, mamamatay ako bilang mandirigma.</string>
+    <string name="e0068" id="3130" flag="0">Alam kong hindi mo gagawin.</string>
+    <string name="e0069" id="3140" flag="0">At mataba ka pa rin gaya ng dati.</string>
+    <string name="e0070" id="3150" flag="0">Itapon ninyo ang inyong mga tanikala, mga kapatid! Nakikipagdigma ang inyong Angkan!</string>
+    <string name="e0071" id="3160" flag="0">Budo, ikaw na baboy! Magbabayad ka rito!</string>
+    <string name="e0072" id="3165" flag="0">Ang aking kaawa-awa, hangal na mga kapatid…</string>
+    <string name="e0073" id="3167" flag="0">Paumanhin at hindi kita nailigtas.</string>
+    <string name="e0074" id="3200" flag="0">Isa na namang pader ng mahika -- pero walang pingga!</string>
+    <string name="e0075" id="3210" flag="0">Dapat nasa kabilang panig ito…</string>
+    <string name="e0076" id="3220" flag="0">Baka kayang maghukay ng Digger ng tunnel sa ilalim ng harang na ito at hanapin ang mga kontrol.</string>
+    <string name="e0077" id="3300" flag="0">Nailigtas natin ang isang Digger! Makakapag-tunnel na tayo sa ilalim ng mga hadlang ngayon…</string>
+    <string name="e0078" id="3400" flag="0">Kayang basagin ng isang Sledger ang selda na ito sa isang iglap…</string>
+    <string name="e0079" id="4000" flag="0">Lahat, tumakbo kayo patungo sa labasan! Hindi natin maaaring hayaang ikulong tayo rito ng Lotus!</string>
+    <string name="e0080" id="4010" flag="0">Karangalan, mula sa isang Lotus? Iyon ang magiging una.</string>
+    <string name="e0081" id="4020" flag="0">Ipaghihiganti ako ng aking Clan!</string>
+    <string name="e0082" id="4040" flag="0">Ano…? Yvaine!</string>
+    <string name="e0083" id="4050" flag="0">May binabalak siya. Kailangan kong humanap ng ibang labasan!</string>
+    <string name="e0084" id="4060" flag="0">Mukhang maaaring buksan muli ang lumang air-shaft na ito.</string>
+    <string name="e0085" id="4070" flag="0">Kung nasa tabi ko lang sana ang mga Sledger!</string>
+    <string name="e0086" id="4080" flag="0">Hindi ko pa nakikita ang bahaging ito ng minahan noon…</string>
+    <string name="e0087" id="4090" flag="0">Isa itong nakatagong Shalery at ilang manggagawa! Mabuhay, mga kapatid na Wolf!</string>
+    <string name="e0088" id="4100" flag="0">Ito ay isang kahanga-hangang tuklas -- makakagawa ako ng armor gamit ang mga kasangkapang ito.</string>
+    <string name="e0089" id="4110" flag="0">Mahusay! Sa proteksyong tulad nito, kaya kong harapin ang buong hukbo ng Lotus!</string>
+    <string name="e0090" id="4120" flag="0">Pero kakailanganin nating humanap ng mas maraming pagkain upang makapanday ng mas maraming baluti.</string>
+    <string name="e0091" id="4130" flag="0">Sumpa, mas marami pa niyon na nakalalasong gas…kakailanganin nating magbukas ng daan gamit ang apoy.</string>
+    <string name="e0092" id="4140" flag="0">Wala akong nakikitang pingga kahit saan…kakailanganin natin ng Digger upang maghukay ng tunnel sa ilalim ng harang na ito.</string>
+    <string name="e0093" id="4170" flag="0">Ginugol natin ang pitong taon sa mga minahang ito.</string>
+    <string name="e0094" id="4180" flag="0">Anuman ang mangyari, hindi na kami muling magsusuot ng mga kadena!</string>
+    <string name="e0095" id="4190" flag="0">Hindi natin dapat bigyan ang ating Diggers ng Shale Armor…magiging masyado silang malaki para maghukay!</string>
+    <string name="e0096" id="5000" flag="0">Hindi pa, pero kakaunti na ang ating panahon…</string>
+    <string name="e0097" id="5010" flag="0">Kahit ngayon, tiyak na tinitipon ni Yvaine ang kanyang mga puwersa upang lipulin tayo.</string>
+    <string name="e0098" id="5020" flag="0">Magdadala si Longtooth ng mga karagdagang puwersa mula sa iba pang mga minahan ng shale.</string>
+    <string name="e0099" id="5030" flag="0">Kailangan nating marating ang signal tower sa itaas natin.</string>
+    <string name="e0100" id="5035" flag="0">Kung aakyat ang ating Pitch Slinger sa toreng iyon, makikita ni Longtooth ang kanyang mga apoy at tutungo siya nang diretso sa atin.</string>
+    <string name="e0101" id="5040" flag="0">Mag-ingat ka! Wala tayong ibang paraan upang sindihan ang mga signal fire.</string>
+    <string name="e0102" id="5050" flag="0">Kung mapapatay ka ng Lotus, hindi makakarating si Longtooth sa atin sa tamang oras!</string>
+    <string name="e0103" id="5055" flag="0">Dapat nakikita ang apoy na iyon nang milya-milya ang layo. May palatandaan ba ng ating mga kaalyado?</string>
+    <string name="e0104" id="5060" flag="0">May malaking tapang si Longtooth...alam kong hindi niya tayo bibiguin.</string>
+    <string name="e0105" id="5070" flag="0">May nakikita ka pa bang iba? Kailangan nating malaman kung ano ang binabalak ni Yvaine.</string>
+    <string name="e0106" id="5080" flag="0">Doon naroon si Yvaine…at marahil ang aming sagradong totem, din.</string>
+    <string name="e0107" id="5090" flag="0">Una, tutungo tayo sa timog-kanluran at palalayain ang mga alipin sa bayan.</string>
+    <string name="e0108" id="5100" flag="0">Maghihiganti ang Lotus sa ating mga tagumpay -- walang dapat maiwan.</string>
+    <string name="e0109" id="5200" flag="0">Kung gayon, sasalakayin natin ang kutang iyon at kukuha ng mga sagot mula kay Yvaine!</string>
+    <string name="e0110" id="5210" flag="0">Hindi pa kita nakikita sa mga minahan, kapatid na Wolf.</string>
+    <string name="e0111" id="5220" flag="0">Pinangangaso mo ang Lotus sa buong panahong ito? Kahanga-hanga!</string>
+    <string name="e0112" id="5225" flag="0">Lalaban ka ba kasama namin, at tutulungan kaming ibalik ang kalayaan ng Wolf Clan?</string>
+    <string name="e0113" id="5227" flag="0">Kung gayon, malugod kang tinatanggap sa aking tabi, kaibigang Wildeye.</string>
+    <string name="e0114" id="5230" flag="0">Magkasama, ipapakita natin kay Yvaine ang paghihiganti ng Wolf!</string>
+    <string name="e0115" id="5240" flag="0">Nakikita ko ang pingga ng kontrol mula rito, pero si Longtooth lamang ang makakatama nito mula sa layong ito!</string>
+    <string name="e0116" id="5250" flag="0">Isinara ni Yvaine ang daanan sa bundok para pabagalin tayo…kakailanganin natin ng mapurol na sandata para makalusot.</string>
+    <string name="e0117" id="5260" flag="0">Sa mapurol na sandata, maaari nating durugin ang gumuhong batong ito at sorpresahin si Yvaine!</string>
+    <string name="e0118" id="5270" flag="0">Tama na. Nagtatapos dito ang iyong kasamaan.</string>
+    <string name="e0119" id="5280" flag="0">Tama na ang mga bugtong! Ano ang ginagawa mo sa Skull?</string>
+    <string name="e0120" id="5300" flag="0">Magandang hagis, matandang kaibigan!</string>
+    <string name="e0121" id="5400" flag="0">Dapat akyatin ng aming Pitch Slinger ang toreng ito at magsenyas kay Longtooth…</string>
+    <string name="e0122" id="5500" flag="0">Kung wala ang apoy ng Pitch Slinger, hindi natin maibibigay kay Longtooth ang senyas!</string>
+    <string name="e0123" id="6000" flag="0">Ano ang nangyayari rito?</string>
+    <string name="e0124" id="6010" flag="0">Dalhin mo kami roon kaagad.</string>
+    <string name="e0125" id="6020" flag="0">Tatalunin natin ang mamamatay-taong Witches na ito at ililigtas si Gaihla!</string>
+    <string name="e0126" id="6030" flag="0">Ikaw siguro si Utara.</string>
+    <string name="e0127" id="6040" flag="0">Buhay pa si Gaihla? Saan niyo siya itinatago?</string>
+    <string name="e0128" id="6050" flag="0">Tatanungin kita nang isa pang beses -- saan nakakulong si Gaihla?</string>
+    <string name="e0129" id="6060" flag="0">Kung tutulungan mo kaming hanapin siya, palalayain kita.</string>
+    <string name="e0130" id="6070" flag="0">Nakakasuka ka. Umalis ka sa aking paningin.</string>
+    <string name="e0131" id="6080" flag="0">Wildeye, mahahanap mo ba ang laboratoryong ito?</string>
+    <string name="e0132" id="6100" flag="0">Nawasak ang Forest Temple…nabigo tayong protektahan ang Druidess Order.</string>
+    <string name="e0133" id="8000" flag="0">Ano? Wala akong naintindihan kahit isang salita roon!</string>
+    <string name="e0134" id="8010" flag="0">Sa tingin mo ba ay pinatay siya?</string>
+    <string name="e0135" id="8020" flag="0">Kung gayon, kailangan nating patuloy na maghanap.</string>
+    <string name="e0136" id="8030" flag="0">Tutungo ako sa direksyong ito…kayo namang dalawa ay patuloy na magmanman sa kabilang direksyon.</string>
+    <string name="e0137" id="8040" flag="0">Mag-ingat ka!</string>
+    <string name="e0138" id="8050" flag="0">Kailangan mo ba ng tulong, Wildeye?</string>
+    <string name="e0139" id="8060" flag="0">Pasensya na sa paghihintay mo.</string>
+    <string name="e0140" id="8070" flag="0">Hindi ka tatakbo mula sa mga bagay na iyon, hindi ba?</string>
+    <string name="e0141" id="8080" flag="0">Pumunta tayo sa mas ligtas na lugar. Marami tayong dapat pag-usapan.</string>
+    <string name="e0142" id="8100" flag="0">Isinakripisyo ng halimaw na iyon ang sarili niya para sa amin…</string>
+    <string name="e0143" id="8110" flag="0">Dadalhin natin siya sa ating Keep, at susubukang buhayin siya.</string>
+    <string name="e0144" id="9000" flag="0">Kaunti na lang ang layo ng baybayin ng lawa. Makikipagkita sa atin doon si Wildeye.</string>
+    <string name="e0145" id="9010" flag="0">Alam ko.</string>
+    <string name="e0146" id="9020" flag="0">Pinapatay ng blizzard ni Yvaine ang lupain. Habang namamatay ang lupain, gayundin si Gaihla.</string>
+    <string name="e0147" id="9030" flag="0">May nakita ka bang masisilungan sa malapit?</string>
+    <string name="e0148" id="9040" flag="0">Sa madaling salita, patibong ito.</string>
+    <string name="e0149" id="9050" flag="0">Wala tayong gaanong pagpipilian…tingnan natin ito.</string>
+    <string name="e0150" id="9055" flag="0">Wildeye, dalhin mo si Gaihla sa timog na panig ng lawa, kung saan mas ligtas.</string>
+    <string name="e0151" id="9060" flag="0">Magmamanman ako sa pangunahing daan at makikipagkita sa iyo sa Monastery.</string>
+    <string name="e0152" id="9070" flag="0">Kaya ikaw ang nasa likod ng kalokohang pananambang na ito.</string>
+    <string name="e0153" id="9080" flag="0">Sino ka? Hindi ka nakadamit tulad ng Monk.</string>
+    <string name="e0154" id="9090" flag="0">Tao, tutulungan mo ba kaming wasakin si Yvaine?</string>
+    <string name="e0155" id="9100" flag="0">Binuksan natin ang mga gate! Magtipon kayo sa akin, Wolves!</string>
+    <string name="e0156" id="9110" flag="0">Dapat ayusin niyan ang isa sa mga hadlang…</string>
+    <string name="e0157" id="9120" flag="0">Dapat bumagsak na ang huling hadlang -- tara na!</string>
+    <string name="e0158" id="10000" flag="0">Taro, ang blizzard na ito ay pangkukulam ni Yvaine -- narito rin kami para pigilan ito.</string>
+    <string name="e0159" id="10010" flag="0">Siya ay isang mayabang na paslit, pero hindi natin siya dapat patayin -- napakalakas ng kanyang ama.</string>
+    <string name="e0160" id="10020" flag="0">Sa palagay ko ay walang ibang daan upang lampasan ang hangal.</string>
+    <string name="e0161" id="10030" flag="0">Kapag naharap na natin ang kanyang Guardians, mas makikinig nang mabuti ang Prinsipe!</string>
+    <string name="e0162" id="10040" flag="0">Hindi ka pa patay.</string>
+    <string name="e0163" id="10050" flag="0">Umuwi ka sa iyong ama. Sabihin mo sa kanya na hindi ang Wolf Clan ang sanhi ng blizzard na ito.</string>
+    <string name="e0164" id="10060" flag="0">Ilagay ko ito nang ganito: kung gusto ko ng digmaan laban sa Serpent Empire, papatayin kita ngayon.</string>
+    <string name="e0165" id="10070" flag="0">Ang gusto ko lang ay ayusin ang usapan natin kay Yvaine bago tayong lahat mamatay sa lamig.</string>
+    <string name="e0166" id="10080" flag="0">Bakit hindi mo kami hayaang dumaan, at sabihin sa iyong ama na ikaw mismo ang pumigil sa blizzard?</string>
+    <string name="e0167" id="10090" flag="0">Kung gayon, maaari mong sabihin kay Panginoong Oja na ikaw lang ang pumatay sa masasamang rebeldeng Wolf.</string>
+    <string name="e0168" id="10100" flag="0">Kung may kahit kaunting talino ang iyong kapatid, mabubuhay siya nang mas matagal kaysa sa iyo, munting Prince.</string>
+    <string name="e0169" id="10200" flag="0">Isa na lang ang nabawas sa lungga ng mga ahas na manggugulo sa atin.</string>
+    <string name="e0170" id="10300" flag="0">Mas mabuting hanapin natin ang huling Academy…matutuklasan ni Taro ang aming ginawa sa lalong madaling panahon.</string>
+    <string name="e0171" id="11000" flag="0">Sigurado akong alam ni Yvaine na tinalo natin sina Issyl, Koril at Taro.</string>
+    <string name="e0172" id="11010" flag="0">Tinitipon niya ang kanyang kapangyarihan para sa huling labanan.</string>
+    <string name="e0173" id="11020" flag="0">Alinman kay Yvaine o sa Lord ng mga Wolf ang dapat mamatay ngayon.</string>
+    <string name="e0174" id="11030" flag="0">Babagsak sila kapag nawasak ang kanyang mga bayan. Hindi niya kayang bigyan ng kapangyarihan ang mga ito nang mag-isa.</string>
+    <string name="e0175" id="11040" flag="0">Hindi kung balak din niyang panatilihin ang bagyong ito.</string>
+    <string name="e0176" id="11050" flag="0">Kahit ang mga diyos ay maaaring mamatay. Halika na, may trabaho tayo.</string>
+    <string name="e0177" id="11060" flag="0">Ikaw ay...bababa ako roon nang mag-isa.</string>
+    <string name="e0178" id="11065" flag="0">Hindi ko alam kung matatalo natin si Yvaine -- hindi habang ginagamit niya ang totem na iyon.</string>
+    <string name="e0179" id="11070" flag="0">Kung kaya kong manalo sa labanang ito, mananalo ako.</string>
+    <string name="e0180" id="11080" flag="0">Kung itinakda akong mamatay, kayong dalawa ay dapat mabuhay upang pamunuan ang mga Wolf.</string>
+    <string name="e0181" id="11090" flag="0">Sa pagitan ng iyong likas na pakiramdam at talino ni Longtooth, sigurado akong mabubuhay ang ating Clan.</string>
+    <string name="e0182" id="11100" flag="0">Susubukan ko.</string>
+    <string name="e0183" id="11200" flag="0">Na-disable na natin ang unang hanay ng mga hadlang…</string>
+    <string name="e0184" id="11205" flag="0">Kailangan nating ituloy ang ating atake sa mga bayan sa itaas!</string>
+    <string name="e0185" id="11210" flag="0">Isa na namang harang ni Yvaine ang bumagsak.</string>
+    <string name="e0186" id="11220" flag="0">Dapat ayusin niyan ang isa pang hadlang.</string>
+    <string name="e0187" id="11300" flag="0">Binuksan natin ang daan patungo sa kuta ni Yvaine! Kailangan nating magmadali!</string>
+    <string name="e0188" id="12000" flag="0">Sige, Yvaine…saan ka nagtatago?</string>
+    <string name="e0189" id="12010" flag="0">Ang pang-aalipin, ang digmaan, ang taglamig…lahat ng iyong kasamaan ay malapit nang magwakas.</string>
+    <string name="e0190" id="12015" flag="0">Hindi kalayaan ang kaligtasan.</string>
+    <string name="e0191" id="12020" flag="0">Ano ang nangyari sa iyo?</string>
+    <string name="e0192" id="12030" flag="0">Winakasan ng Skull of the White Wolf ang iyong isip, Yvaine.</string>
+    <string name="e0193" id="12040" flag="0">Ang pagpatay sa iyo ay magiging gawa ng awa.</string>
+    <string name="e0194" id="13010" flag="0">Ano, at susuwayin ko ang aking mga utos?</string>
+    <string name="e0195" id="13020" flag="0">Marami ka pang kailangang matutunan, aking kaibigan!</string>
+    <string name="e0196" id="13030" flag="0">Salamat sa paniniwala mo sa akin.</string>
+    <string name="e0197" id="13040" flag="0">Nang mamatay si Yvaine, pinakawalan niya ang buong kapangyarihan ng White Wolf's Skull.</string>
+    <string name="e0198" id="13050" flag="0">Akala ko wawasakin tayong dalawa ng pagsabog, pero wala akong naramdamang sakit.</string>
+    <string name="e0199" id="13055" flag="0">Abo na lang ngayon si Yvaine at ang sirang totem.</string>
+    <string name="e0200" id="13060" flag="0">Hindi ko tadhana na mamatay ngayon.</string>
+    <string name="e0201" id="13070" flag="0">Kapag ginawa niya, handa na ang Wolves para sa kanya.</string>
+    <string name="e0202" id="20000" flag="0">Mmm…bigas.</string>
+    <string name="e0203" id="91010" flag="0">Noong unang panahon, mas mabuti ang buhay para sa Wolf Clan.</string>
+    <string name="e0204" id="91020" flag="0">Ang aming mga ninuno ay nanirahan sa isang malayong isla, nang payapa at magkakasundo.</string>
+    <string name="e0205" id="91030" flag="0">Inalagaan nila ang lupain, at ibinigay sa kanila ng lupain ang lahat ng kailangan nila.</string>
+    <string name="e0206" id="91040" flag="0">Simple at mabuti ang lahat…</string>
+    <string name="e0207" id="91050" flag="0">…hanggang dumating ang mga bagyo, at nilunod ang aming paraiso.</string>
+    <string name="e0208" id="91060" flag="0">Walang nagawa ang simpleng mahika ng aming mga ninuno para pigilan ang pagkawasak.</string>
+    <string name="e0209" id="91070" flag="0">Alam lang nilang kailangan nilang tumakas…o mamatay.</string>
+    <string name="e0210" id="91080" flag="0">Hindi nila kailanman naintindihan ang sakunang muntik nang sumira sa kanila.</string>
+    <string name="e0211" id="91090" flag="0">Sa kabilang panig ng mundo, ginamit ng tagapagtatag ng Serpent Clan ang kanyang Orb upang baguhin ang hugis ng mundo.</string>
+    <string name="e0212" id="91100" flag="0">Ang desperadong gawaing iyon ang gumambala sa balanse ng kalikasan, at sumira sa aming tahanan.</string>
+    <string name="e0213" id="91110" flag="0">Pero paano maiisip ng ating mga ninuno ang pinagmulan ng kanilang mga problema?</string>
+    <string name="e0214" id="91120" flag="0">At paano nila mahuhulaan kung saan sila dadalhin ng kanilang desperadong mga panalangin?</string>
+    <string name="e0215" id="91130" flag="0">Gamit ang pinakasagradong totem ng aming angkan, ang White Wolf's Skull, iniligtas kami ng aming Druidess Order mula sa kamatayan.</string>
+    <string name="e0216" id="91140" flag="0">Dinala tayo ng totem dito, sa lupain ng Serpent Empire.</string>
+    <string name="e0217" id="91150" flag="0">Nagpapasalamat sa aming kaligtasan, itinayo naming muli ang aming mga bayan at ang aming mga buhay.</string>
+    <string name="e0218" id="91160" flag="0">Ang aming mga bagong kapitbahay, ang tusong Serpent at walang-pusong Lotus, ay tinanggap kami bilang kaalyado at pinangakuan kami ng kaligtasan.</string>
+    <string name="e0219" id="91170" flag="0">Sa kasamaang-palad, pinagkatiwalaan natin sila.</string>
+    <string name="e0220" id="91180" flag="0">Sa loob ng maraming henerasyon, sinubukan ng ating Clan na bumalik sa simpleng buhay na iniwan nito.</string>
+    <string name="e0221" id="91190" flag="0">Dahan-dahang nakabawi ang aming bilang, at lumaki at umunlad ang aming mga nayon.</string>
+    <string name="e0222" id="91200" flag="0">Muling naging simple at mabuti ang lahat…</string>
+    <string name="e0223" id="91210" flag="0">Hanggang sa isang bagong sakuna ang bumagsak sa aming mga tao -- sakuna ng pagtataksil at apoy.</string>
+    <string name="e0224" id="91220" flag="0">Nakipagkasundo si Lord Zymeth ng Lotus Clan sa taksil na emperador ng Serpent, at sinalakay kami nang hindi inaasahan.</string>
+    <string name="e0225" id="91230" flag="0">Iniwasan ng Serpent ang tingin habang minasaker ng Lotus ang aming mga magsasaka at sinunog ang aming mga tahanan.</string>
+    <string name="e0226" id="91240" flag="0">Tulad ng iba ko pang mga kapatid, lumaban ako upang iligtas ang aming Clan, at hindi ko nagawa.</string>
+    <string name="e0227" id="91250" flag="0">Ang mga nakaligtas sa labanang iyon ay naging alipin sa shale mines ng Lotus mula noon.</string>
+    <string name="e0228" id="91260" flag="0">Sa loob ng pitong taon, nagtrabaho at namatay kami upang payamanin ang Lotus.</string>
+    <string name="e0229" id="91270" flag="0">Ang slavemaster ng Lotus, si Mistress Yvaine, ang namumuno sa aming Angkan sa pamamagitan ng takot.</string>
+    <string name="e0230" id="91280" flag="0">Naniniwala siyang nawala na natin ang kakayahang mangarap ng kalayaan.</string>
+    <string name="e0231" id="91290" flag="0">Mali siya.</string>
+    <string name="e0232" id="91300" flag="0">Ako si Grayback, huling tagapagmana sa trono ng Wolf Clan.</string>
+    <string name="e0233" id="91310" flag="0">Sa loob ng pitong taon, sinanay ko ang aking kapwa mga minero sa sining ng digmaan.</string>
+    <string name="e0234" id="91320" flag="0">Mga martilyo, piko at bato ang aming mga sandata…ang mga iyon, at ang aming walang katapusang galit.</string>
+    <string name="e0235" id="91330" flag="0">Paparating ang ikatlong sakuna -- isang sakuna para sa mga mamamatay-taong nangahas na kalabanin kami.</string>
+    <string name="e0236" id="91340" flag="0">Malapit nang bumangon muli ang Wolf Clan.</string>
+    <string name="e0237" id="92020" flag="0">Ito ang Skull of the White Wolf -- isang relikya ng espiritung tagapagbantay ng ating clan.</string>
+    <string name="e0238" id="92030" flag="0">Hanggang sa digmaan namin laban sa Lotus, ito ang aming pinakamalaking kayamanan.</string>
+    <string name="e0239" id="92040" flag="0">Tanging si Gaihla at ang kanyang Druidess Order ang nakakaalam kung paano gamitin ang kapangyarihan nito.</string>
+    <string name="e0240" id="92045" flag="0">Kung buhay sila, marahil masasabi nila sa atin kung paano pigilan ang Totem.</string>
+    <string name="e0241" id="92050" flag="0">Pero namatay sila sa huling labanan.</string>
+    <string name="e0242" id="92060" flag="0">Paano mangyayari iyon?</string>
+    <string name="e0243" id="92070" flag="0">Kung gayon, kailangan natin siyang hanapin.</string>
+    <string name="e0244" id="92080" flag="0">Tipunin ang mga kawal -- aalis tayo kaagad.</string>
+    <string name="e0245" id="92090" flag="0">Isa na namang matapang na lalaki ang bumagsak.</string>
+    <string name="e0246" id="92095" flag="0">Umaasa akong makakahanap siya ng kalayaan.</string>
+    <string name="e0247" id="92100" flag="0">Tama ka…mas mabuting patuloy tayong kumilos.</string>
+    <string name="e0248" id="93000" flag="0">Malugod na tinatanggap sa kampo ko ang sinumang kaaway ng Lotus.</string>
+    <string name="e0249" id="93010" flag="0">Lumalaban kasama natin ang Shale Lord.</string>
+    <string name="e0250" id="93020" flag="0">Kung gayon, kukunin ko sa kanya ang Skull of the White Wolf.</string>
+    <string name="e0251" id="93030" flag="0">Aasahan ako ni Yvaine…hindi ko hihilingin sa sinuman sa inyo na sumunod sa akin sa kanyang mga bitag.</string>
+    <string name="e0252" id="93040" flag="0">Hindi mo kailangang tawagin akong ganoon…</string>
+    <string name="e0253" id="93050" flag="0">Salamat, aking mga kaibigan.</string>
+</resources>

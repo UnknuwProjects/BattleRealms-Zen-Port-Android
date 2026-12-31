@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1010" flag="0">Sino ang nagpapasok sa inyong tamad na aso sa aking mga minahan?</string>
+    <string name="e0001" id="1015" flag="0">Balik sa trabaho!</string>
+    <string name="e0002" id="1020" flag="0">Oh, gutom na gutom na ba ang mga aso kaya nagising na?</string>
+    <string name="e0003" id="1030" flag="0">Ikaw, na may pick-axe, pumunta ka sa tunnel sa iyong kanan.</string>
+    <string name="e0004" id="1040" flag="0">May bunton ng shale roon sa ibaba, naghihintay lang na basagin.</string>
+    <string name="e0005" id="1050" flag="0">Tapusin mo ang gawaing iyon, bumalik ka sa akin, at bibigyan ko kayong dalawa ng bigas na paghahatian.</string>
+    <string name="e0006" id="1060" flag="0">Sakim, sakim…ipapasundo ko iyon sa lalong madaling panahon.</string>
+    <string name="e0007" id="1070" flag="0">Eh? Sino riyan?</string>
+    <string name="e0008" id="1080" flag="0">Siyempre! Nabubuhay lamang ang mga alipin ni Yvaine upang sundin ang kanyang mga utos.</string>
+    <string name="e0009" id="1090" flag="0">Wala kang makukuha. Ang mga kagustuhan ni Yvaine ang batas sa lupain ng Lotus.</string>
+    <string name="e0010" id="1100" flag="0">Hindi rin ang iyong walang katapusang pagdaing!</string>
+    <string name="e0011" id="1110" flag="0">Isang bunton ng shale sa timog-kanluran ang nabarahan ng gumuhong lupa.</string>
+    <string name="e0012" id="1120" flag="0">Isama mo ang kaibigan mong may martilyo -- kaya niyang basagin ang gumuhong iyon.</string>
+    <string name="e0013" id="1125" flag="0">Kung gayon, basagin mo ang bunton ng shale, at magmadaling bumalik.</string>
+    <string name="e0014" id="1130" flag="0">Kung gagawa ka ng mas maraming shale, baka makumbinsi ko ang Lotus na bigyan ka ng mas maraming bigas.</string>
+    <string name="e0015" id="1140" flag="0">Magtrabaho ka na ngayon -- maliban kung gutom ka sa aking latigo!</string>
+    <string name="e0016" id="1150" flag="0">Kahanga-hanga...inaasahan kong mas tatagal iyon.</string>
+    <string name="e0017" id="1160" flag="0">Mukhang hindi ka ganoon kahina dahil sa gutom, pagkatapos ng lahat.</string>
+    <string name="e0018" id="1170" flag="0">Kung saan ito ligtas. Tinutupad ko ang aking mga kasunduan, alipin.</string>
+    <string name="e0019" id="1180" flag="0">Isa na namang mensahero? Ano ang gusto mo?</string>
+    <string name="e0020" id="1190" flag="0">Paumanhin! Paano naglakas-loob ang mga aliping ito na mag-alok ng ganoong kasuklam-suklam na pagkain sa aming Mistress!</string>
+    <string name="e0021" id="1200" flag="0">Pakiusap, tanggapin mo ang huli kong bigas at ang aking mapagkumbabang paghingi ng tawad.</string>
+    <string name="e0022" id="1210" flag="0">Nangangamba akong kakainin ng maruruming salbaheng ito ang anumang bagay.</string>
+    <string name="e0023" id="1220" flag="0">Anong kasamaang pagkakamali ang ginawa mo, ibinigay kay Yvaine ang bulok na bigas na iyon.</string>
+    <string name="e0024" id="1230" flag="0">Kailangan mong magtrabaho nang doble ngayon para kumita ng hapunan mo.</string>
+    <string name="e0025" id="1240" flag="0">Pagsuway, mula sa isang maruming batang Wolf? Maaaring turuan ka ng aking latigo ng ilang asal!</string>
+    <string name="e0026" id="1250" flag="0">Pagsuway AT mga pagbabanta? Hindi katanggap-tanggap!</string>
+    <string name="e0027" id="1260" flag="0">Magkakaroon ng tatlumpung latigo ang kaibigan mo para sa maluwag mong dila!</string>
+    <string name="e0028" id="1270" flag="0">Maliban na lang, marahil, kung handa kang bumawi sa akin?</string>
+    <string name="e0029" id="1280" flag="0">Ipinagbawal ni Yvaine sa akin na magpadala ng mga manggagawa sa malalalim na tunnel.</string>
+    <string name="e0030" id="1290" flag="0">May itinatago siya roon sa ibaba, at ayaw ko ng mga lihim o sorpresa.</string>
+    <string name="e0031" id="1300" flag="0">Magpuslit ka roon sa ibaba, tingnan mo para sa akin, at baka kalimutan kong parusahan ka.</string>
+    <string name="e0032" id="1310" flag="0">Kumilos ka na ngayon bago ko baguhin ang isip ko!</string>
+    <string name="e0033" id="1320" flag="0">Umatras kayo, mga aso!</string>
+    <string name="e0034" id="3000" flag="0">Well, well…ang maliliit kong espiya ay naging mga rebelde. Ang cute.</string>
+    <string name="e0035" id="3010" flag="0">Kung kaya ng mahihinang Lotus na ito na pamahalaan ang sarili nilang mga alipin, wala sana ako rito.</string>
+    <string name="e0036" id="3020" flag="0">Lumuhod kayo! Walang sumusuway kay Budo!</string>
+    <string name="e0037" id="3030" flag="0">Trabaho kong panatilihin kang kontrolado. Sa akin ang usapan mo…</string>
+    <string name="e0038" id="3040" flag="0">…at ang Serpent Army!</string>
+    <string name="e0039" id="3050" flag="0">Nagpadala si Prinsipe Taro ng isang pangkat ng kanyang elite na Enforcers para tumulong na mapanatili ang kapayapaan.</string>
+    <string name="e0040" id="3060" flag="0">Tingnan natin kung kaya ng isang kawan ng gutom na alipin ang tunay na mga mandirigma!</string>
+    <string name="e0041" id="3070" flag="0">Minaliit kita, alipin. Hindi ka kasingtanga ng hitsura mo.</string>
+    <string name="e0042" id="3080" flag="0">Hindi ko inaasahang matatalo mo ang mga paboritong tauhan ni Prince Taro.</string>
+    <string name="e0043" id="3090" flag="0">Hindi siya matutuwa roon.</string>
+    <string name="e0044" id="3100" flag="0">Dahil hindi ka natatakot pumatay ng mga Serpent, tingnan natin kung natutuwa kang pumatay ng sarili mong mga tao!</string>
+    <string name="e0045" id="3110" flag="0">Kamangha-mangha kung ano ang mabibili ng ilang butil ng bigas, hindi ba?</string>
+    <string name="e0046" id="11010" flag="0">Sigurado kang nakarating sila rito nang ganito kalayo?</string>
+    <string name="e0047" id="11020" flag="0">Akala ko pipigilan ng aming hukbo ang mga Wolf sa ibaba.</string>
+    <string name="e0048" id="11030" flag="0">Ang rebelyong ito ay nagbabanta sa lahat ng naging angkan ng Serpent.</string>
+    <string name="e0049" id="11040" flag="0">Kung hindi papatayin ni Taro si Grayback, ako mismo ang gagawa!</string>
+    <string name="e0050" id="11050" flag="0">Pakainin man ako ni Oja sa kanyang mga aso, basta mamatay si Grayback sa ilalim ng latigo ko.</string>
+    <string name="e0051" id="11060" flag="0">Itabi mo iyan para kay Grayback, aking kaakit-akit na mamamatay-tao.</string>
+    <string name="e0052" id="11070" flag="0">Ngayon, panahon na para bitagin natin ang isang Wolf.</string>
+</resources>

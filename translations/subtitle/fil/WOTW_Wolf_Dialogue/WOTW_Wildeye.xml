@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="1000" flag="0">Ngayon hindi ko na maipaghihiganti ang aking pinatay na pamilya…</string>
+    <string name="e0001" id="5000" flag="0">Sakit, ha? May maituturo ako sa iyo tungkol diyan…</string>
+    <string name="e0002" id="5004" flag="0">Oo, mabuting makakita ng palakaibigang mukha rito.</string>
+    <string name="e0003" id="5005" flag="0">Wolf nga ako, pero hindi pa ako nakapasok sa mababahong minahan na iyon.</string>
+    <string name="e0004" id="5010" flag="0">Itinago ako nang mabuti ng aking mga kaalyado sa kagubatan pagkatapos ng digmaan.</string>
+    <string name="e0005" id="5015" flag="0">Winakasan ng Lotus ang aking pamilya at tahanan, pero hindi nila nahuli si Wildeye!</string>
+    <string name="e0006" id="5020" flag="0">Sinusundan at pinapatay ko na ang mga demonyong iyon mula noon.</string>
+    <string name="e0007" id="5030" flag="0">Nagbibiro ka ba? Pitong taon kong hinintay na marinig ang mga salitang iyon!</string>
+    <string name="e0008" id="5040" flag="0">Ikaw ang mamamatay ngayon, mangkukulam!</string>
+    <string name="e0009" id="5050" flag="0">Pitong taon na ang nakalipas, pinatay mo ang aking asawa at ang aking mga anak.</string>
+    <string name="e0010" id="5060" flag="0">Pero hindi mo iyon maaalala, hindi ba?</string>
+    <string name="e0011" id="6000" flag="0">Huli na tayo! Paano tayo naunahan dito ng Lotus?</string>
+    <string name="e0012" id="6002" flag="0">Ano? Nagyelo na ang Sanctuary ni Gaihla?</string>
+    <string name="e0013" id="6004" flag="0">Pero palaging pinoprotektahan ng mahika ni Gaihla ang kanyang mga lupain mula sa taglamig…</string>
+    <string name="e0014" id="6010" flag="0">Ha! Anong ginang!</string>
+    <string name="e0015" id="6020" flag="0">Patayin ka? Akala namin ibibigay ka namin sa mga Dryad.</string>
+    <string name="e0016" id="6025" flag="0">Sigurado silang makukumbinsi ka nilang baguhin ang iyong masasamang paraan.</string>
+    <string name="e0017" id="6030" flag="0">At handa silang gumugol ng napakahabang panahon sa paggawa niyon…</string>
+    <string name="e0018" id="6040" flag="0">Binubuksan siya?</string>
+    <string name="e0019" id="6050" flag="0">Kayang hanapin ng aking mga lobo ang anumang bagay. Tara na!</string>
+    <string name="e0020" id="6060" flag="0">…Iniisip ko kung ano ang ibig sabihin ni Utara sa 'mga kasuklam-suklam na nilalang'…?</string>
+    <string name="e0021" id="8000" flag="0">Sinasabi niya ang parehong bagay na sinasabi sa akin ng aking mga lobo…na dito nagtatapos ang bakas ni Gaihla.</string>
+    <string name="e0022" id="8010" flag="0">Hindi, maaamoy ng mga lobo ang kanyang dugo.</string>
+    <string name="e0023" id="8020" flag="0">May paparating sa kagubatan!</string>
+    <string name="e0024" id="8030" flag="0">Ha? Saan nanggaling ang Wolf Clansman na ito?</string>
+    <string name="e0025" id="8040" flag="0">May nakakatakot na nangyayari rito…</string>
+    <string name="e0026" id="8050" flag="0">Mas mabuting sundan ko ang dalawang ito at tingnan kung dadalhin nila ako kay Gaihla.</string>
+    <string name="e0027" id="8060" flag="0">Hindi nila ako maaaring makita, o hindi ko malalaman kung saan sila patungo!</string>
+    <string name="e0028" id="8065" flag="0">Sumpa…nawala natin sila! Hindi na natin mahahanap si Gaihla!</string>
+    <string name="e0029" id="8070" flag="0">Walang anuman dito. Baliw ba sila?</string>
+    <string name="e0030" id="8080" flag="0">Hindi kapani-paniwala! Nagtayo ang Lotus ng invisible na bayan para sa kanilang sarili!</string>
+    <string name="e0031" id="8090" flag="0">Ipupusta ko ang aking bigote na nasa ibaba roon si Gaihla sa kung saan.</string>
+    <string name="e0032" id="8100" flag="0">Tama ka...paano kung mawala na naman ang lugar na ito?</string>
+    <string name="e0033" id="8110" flag="0">Pustahan, ang mahikang tore na iyon ang dahilan kung bakit hindi nakikita ang bayang ito.</string>
+    <string name="e0034" id="8120" flag="0">Kung maaari lamang nating wasakin ito bago muling magamit ng Lotus…</string>
+    <string name="e0035" id="8130" flag="0">Magandang ideya! Kung gugulungin natin ang mga malalaking bato patungo sa kanilang mga gusali, tiyak na magpapanic sila!</string>
+    <string name="e0036" id="8140" flag="0">Magbibigay iyan ng sapat na oras para marinig ni Grayback ang ingay at mahanap tayo.</string>
+    <string name="e0037" id="8150" flag="0">Alam niya kung ano ang gagawin.</string>
+    <string name="e0038" id="8151" flag="0">Ha? Ano ang mali?</string>
+    <string name="e0039" id="8152" flag="0">Ano sa mundo ang bagay na iyan? Halimaw iyan!</string>
+    <string name="e0040" id="8153" flag="0">Gah! Pinalibutan tayo ng mas marami pang kasuklam-suklam na halimaw na iyon!</string>
+    <string name="e0041" id="8154" flag="0">Hindi natin sila maaaring hayaang pigilan tayo…panahon na para magpagulong ng mga bato!</string>
+    <string name="e0042" id="8155" flag="0">Hoy, mukhang inaatake nito ang mahikang tore na iyon!</string>
+    <string name="e0043" id="8160" flag="0">Anong paraan ng pagkamatay…pinagpira-piraso ng pangkat ng maliliit na tao.</string>
+    <string name="e0044" id="8170" flag="0">Siyempre hindi!</string>
+    <string name="e0045" id="8180" flag="0">Iligtas natin si Gaihla!</string>
+    <string name="e0046" id="8190" flag="0">Lady Gaihla? Ayos ka lang ba?</string>
+    <string name="e0047" id="8200" flag="0">Nawala natin sila…hindi na natin mahahanap si Gaihla!</string>
+    <string name="e0048" id="8300" flag="0">Isang maluwalhating labanan, pero wala nang natitirang susundan…hindi na natin mahahanap si Gaihla ngayon!</string>
+    <string name="e0049" id="8400" flag="0">Mamamatay na ako…patawarin mo ako, Gaihla…</string>
+    <string name="e0050" id="8500" flag="0">Nawala na naman ang bayan! Nawala ang pagkakataon nating iligtas si Gaihla!</string>
+    <string name="e0051" id="8600" flag="0">Hindi dapat lumapit nang husto hangga't hindi dumarating si Grayback…mas mabuting patuloy ko na lang itulak ang mga bato.</string>
+    <string name="e0052" id="9000" flag="0">Lady Gaihla! Ang sama ng hitsura mo!</string>
+    <string name="e0053" id="9020" flag="0">Grayback, ano ang nangyayari sa kanya?</string>
+    <string name="e0054" id="9030" flag="0">May abandonadong monasteryo, pero may masama akong pakiramdam tungkol doon…</string>
+    <string name="e0055" id="9040" flag="0">Walang kaluluwa ang nakikita, pero maayos ang pag-aalaga sa mga hardin.</string>
+    <string name="e0056" id="9050" flag="0">Oo, at ito rin ang tanging silungan sa milya-milya sa paligid.</string>
+    <string name="e0057" id="9060" flag="0">Sundan mo ako, ginang…malapit na tayo sa kaligtasan.</string>
+    <string name="e0058" id="9065" flag="0">Ano ang nangyari sa mga mongheng nanirahan dito?</string>
+    <string name="e0059" id="9070" flag="0">Nagpapahinga si Gaihla sa Monastery -- nangako ang mga Monk na pagagalingin siya.</string>
+    <string name="e0060" id="9080" flag="0">Pero ayaw akong tantanan ng kakaibang lalaking ito…</string>
+    <string name="e0061" id="9090" flag="0">Pero hindi mo nga naprotektahan ang mga Monk mula sa mga mersenaryo ni Utara!</string>
+    <string name="e0062" id="9100" flag="0">At sa tingin ko ay tuluyan ka nang nababaliw!</string>
+    <string name="e0063" id="10000" flag="0">Ang aming pangkukulam? Gawa ito ni Yvaine, tanga!</string>
+    <string name="e0064" id="10010" flag="0">Pustahan, tatakbo nang sumisigaw ang baklang iyon mula sa tunay na labanan.</string>
+    <string name="e0065" id="10020" flag="0">Gibain natin ang kanyang mga Royal Academy…hindi siya magiging ganoon katigas kung wala ang kanyang mga bodyguard.</string>
+    <string name="e0066" id="10030" flag="0">Mahina ang depensa ng Academies, basta umiwas tayo sa pangunahing puwersa ni Taro.</string>
+    <string name="e0067" id="10040" flag="0">Kung wawasakin natin ang lahat ng tatlong Academy, malalaman ni Taro na seryoso tayo.</string>
+    <string name="e0068" id="10050" flag="0">Tanga ka ba? Tingnan mo kami! Nagyeyelo na kami rito sa labas!</string>
+    <string name="e0069" id="10060" flag="0">Talaga bang iniisip mong ang maruruming salbahe na tulad namin ay nakakaalam ng ganoong makapangyarihang mga salamangka?</string>
+    <string name="e0070" id="10070" flag="0">Hindi kami salamangkero, minero kami, tanga!</string>
+    <string name="e0071" id="10080" flag="0">Tapusin natin ito.</string>
+    <string name="e0072" id="11000" flag="0">Sa ngalan ng lahat ng diyos, ang lamig! Hindi ko na nga maramdaman ang bigote ko!</string>
+    <string name="e0073" id="11010" flag="0">Ano ang mangyayari kapag narating natin si Yvaine? Papatayin na lang ba natin siya?</string>
+    <string name="e0074" id="11020" flag="0">Hindi ka namin iiwan ngayon!</string>
+    <string name="e0075" id="11030" flag="0">Kami? Mga pinuno? Baliw ka.</string>
+    <string name="e0076" id="11040" flag="0">Sana alam niya ang ginagawa niya…</string>
+    <string name="e0077" id="13010" flag="0">Tama si Gaihla, aking kaibigan.</string>
+    <string name="e0078" id="13020" flag="0">Hindi natin dapat dungisan ang huling utos ni Grayback.</string>
+    <string name="e0079" id="13030" flag="0">Tingnan mo! Humihinto na ang niyebe!</string>
+    <string name="e0080" id="13040" flag="0">Ano ang pagsabog na iyon? Akala namin patay ka na!</string>
+    <string name="e0081" id="13050" flag="0">At ang kabilang kalahati ay maaaring maghintay hanggang Tagsibol!</string>
+    <string name="e0082" id="13060" flag="0">Mabuhay ang Lord ng mga Wolf!</string>
+    <string name="e0083" id="92000" flag="0">Sa lahat ng taon ko, hindi pa ako nakakakita ng blizzard na tulad nito.</string>
+    <string name="e0084" id="92005" flag="0">Hindi ko iniinda ang kaunting niyebe, pero ang lamig nito ay parang kamatayan!</string>
+    <string name="e0085" id="92010" flag="0">Ha ha! Hindi ikaw ang unang nag-isip niyan!</string>
+    <string name="e0086" id="92020" flag="0">Hindi lahat ng nawala sa labanang iyon ay nawala, Grayback.</string>
+    <string name="e0087" id="92030" flag="0">Buhay si Gaihla, at ang kanyang mga Druidess din!</string>
+    <string name="e0088" id="92040" flag="0">May mga paraan ang mga woods-walker para magtago sa kanilang mga kaaway.</string>
+    <string name="e0089" id="92050" flag="0">Nakatira pa rin sila sa mga lumang latian, naghihintay na bumalik tayo.</string>
+    <string name="e0090" id="92060" flag="0">Mas marami siyang alam sa mga sinaunang paraan kaysa sinumang buhay na Wolf.</string>
+    <string name="e0091" id="92070" flag="0">Kung hindi malaman ni Gaihla kung paano pigilan ang masamang panahong ito, walang sinuman ang makakagawa.</string>
+    <string name="e0092" id="93000" flag="0">Lumalaban siya tulad ng isang behemoth! Sabi ko, maswerte tayong nasa panig natin siya.</string>
+    <string name="e0093" id="93010" flag="0">Ang itim-pusong sorceress na iyon ay may utang pa sa aking dugo. Paparating na ako.</string>
+    <string name="e0094" id="93020" flag="0">Tama si Gaihla. Kami ang iyong kawan.</string>
+    <string name="e0095" id="93030" flag="0">At lalaban kami sa iyong tabi hanggang sa wakas.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Hindi ko gagawin!</string>
+    <string name="e0001" id="210" flag="0">Hindi mandirigma ang mga golem, Koril!</string>
+    <string name="e0002" id="220" flag="0">Hindi, hindi, isang libong beses na hindi!</string>
+    <string name="e0003" id="230" flag="0">Hindi ko isasakripisyo ang aking mga munting anak sa mga baliw na plano ni Zymeth!</string>
+    <string name="e0004" id="240" flag="0">Mas gugustuhin ko pang sumali sa Serpent!</string>
+    <string name="e0005" id="250" flag="0">Iyan na!</string>
+    <string name="e0006" id="260" flag="0">Tapos na ako sa iyo at sa kaawa-awa mong clan!</string>
+</resources>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Kenji!</string>
+    <string name="e0001" id="210" flag="0">Akala namin patay ka na.</string>
+    <string name="e0002" id="220" flag="0">Pitong taon kong hinintay na paglingkuran ka, Lord Oja.</string>
+    <string name="e0003" id="230" flag="0">Iniligtas niya ang aming mga buhay!</string>
+    <string name="e0004" id="240" flag="0">Hindi siya nagsasalita para sa nayon.</string>
+    <string name="e0005" id="250" flag="0">Magtsaa ang Anak ng Serpent sa aking bahay.</string>
+    <string name="e0006" id="260" flag="0">Namumuno siya sa mga lalawigan sa hilaga, at mamumuno rin sana sa isang ito kung kaya niya.</string>
+    <string name="e0007" id="270" flag="0">Hinahangad niyang muling itayo ang clan, pero ang kanyang mga paraan ay...kaduda-duda.</string>
+    <string name="e0008" id="280" flag="0">Natikman na niya ang kapangyarihan, at hindi niya ito basta bibitawan.</string>
+    <string name="e0009" id="290" flag="0">Pero namumuno lamang si Shinja dahil walang ibang tatayo laban sa ibang mga clan.</string>
+    <string name="e0010" id="300" flag="0">Pinagwawatak-watak ng Wolf at Lotus ang natitira sa imperyo ng iyong ama.</string>
+    <string name="e0011" id="310" flag="0">Kailangan ng mga tao ng pinunong may dugong Oja.</string>
+    <string name="e0012" id="320" flag="0">Kung gayon, kailangan mo siyang talunin.</string>
+    <string name="e0013" id="330" flag="0">Pinamumunuan ni Shinja ang dalawang lalawigan mula sa isang lumang kuta ng Serpent, dito.</string>
+    <string name="e0014" id="340" flag="0">Kinukuha ng kanyang mga maniningil ng buwis ang karamihan sa pag-aari ng nayong ito...</string>
+    <string name="e0015" id="350" flag="0">...habang ang mga inupahan niyang mamamana ay nag-aabang sa silangang daan, ninanakaw ang kaunting natitira.</string>
+    <string name="e0016" id="360" flag="0">Wasakin mo ang mga puwersa ni Shinja at mawawalan siya ng loob na lumaban.</string>
+    <string name="e0017" id="370" flag="0">Wala kaming sundalo, pero handang maglingkod ang mga taganayon.</string>
+    <string name="e0018" id="380" flag="0">Ano ang dapat nating gawin?</string>
+    <string name="e0019" id="390" flag="0">At gayon pa man ay patuloy kang lumaban.</string>
+    <string name="e0020" id="400" flag="0">Magpakita ka ng respeto!</string>
+    <string name="e0021" id="410" flag="0">Hindi kailanman ibibigay ni Lord Oja ang Orb sa mga geisha!</string>
+    <string name="e0022" id="420" flag="0">Ang bawat kamatayan dito ngayon ay nakapagligtas ng dalawa.</string>
+    <string name="e0023" id="430" flag="0">Walang sinuman ang maaaring humingi pa ng higit.</string>
+    <string name="e0024" id="440" flag="0">Lumalaban sila dahil takot sila sa angkan ng Serpent.</string>
+    <string name="e0025" id="450" flag="0">May mas masahol pang lalaki na maaari mong maging.</string>
+    <string name="e0026" id="460" flag="0">Pinatay mo ba siya?</string>
+    <string name="e0027" id="470" flag="0">Hindi sa akin.</string>
+    <string name="e0028" id="480" flag="0">Alam mo ang mga alamat.</string>
+    <string name="e0029" id="490" flag="0">Siya na lang ang meron tayo.</string>
+    <string name="e0030" id="500" flag="0">Hindi pa ako nakakakita ng sinumang gumalaw nang ganyan.</string>
+    <string name="e0031" id="510" flag="0">Imposible!  Winawasak ng Lotus clan ang Serpentholm nang bato-bato sa paghahanap sa Orb!</string>
+    <string name="e0032" id="520" flag="0">Tama siya, Panginoon.</string>
+    <string name="e0033" id="530" flag="0">Kung iiwan natin ang mga taganayon, mamamatay sila.</string>
+    <string name="e0034" id="540" flag="0">Ligtas ang Orb sa loob ng pitong taon.</string>
+    <string name="e0035" id="550" flag="0">Tanging ang mga geisha ang nakakaalam kung nasaan ito.</string>
+    <string name="e0036" id="560" flag="0">Isama natin sila, at mananatiling ligtas ang Orb.</string>
+    <string name="e0037" id="570" flag="0">Usok mula sa Dragon's Spire.</string>
+    <string name="e0038" id="580" flag="0">May nayon doon.</string>
+    <string name="e0039" id="590" flag="0">Kung nanloloob ang mga sundalo ng Lotus nang ganoon kalayo sa timog, nakuha na nila ang Serpentholm.</string>
+    <string name="e0040" id="600" flag="0">Ano?</string>
+    <string name="e0041" id="610" flag="0">Sinasabi sa atin ng dragon na magmadali.</string>
+    <string name="e0042" id="620" flag="0">Dumating na ang ibang angkan.</string>
+    <string name="e0043" id="630" flag="0">Ang dami nila.</string>
+    <string name="e0044" id="640" flag="0">Isang linggo na ang nakalipas, mga magsasakang peasant ang mga lalaking ito.</string>
+    <string name="e0045" id="650" flag="0">Ginawa mo silang mga mandirigma, pero beterano ang mga sundalo ng Lotus at Wolf.</string>
+    <string name="e0046" id="660" flag="0">Mas mabuti iyon kaysa pitong taong pagnanakaw sa mismong mga peasant na nagtiwala sa atin upang protektahan sila!</string>
+    <string name="e0047" id="670" flag="0">Iyan...ano iyan?</string>
+    <string name="e0048" id="680" flag="0">Wala na.</string>
+    <string name="e0049" id="690" flag="0">Sinubukan naming sumunod...</string>
+    <string name="e0050" id="700" flag="0">Sigurado ka ba?</string>
+    <string name="e0051" id="710" flag="0">Bakit niya gusto ang Orb?</string>
+    <string name="e0052" id="720" flag="0">Shinja...</string>
+    <string name="e0053" id="730" flag="0">Bakit hindi ko iyon nakita noon?</string>
+    <string name="e0054" id="740" flag="0">Mahihimasmasan siya, Panginoon.</string>
+    <string name="e0055" id="750" flag="0">Hayaan mong sumama ako sa iyo.</string>
+    <string name="e0056" id="760" flag="0">Sinabi ni Kenji...</string>
+    <string name="e0057" id="770" flag="0">Hindi...natalo na ang Wolf clan.</string>
+    <string name="e0058" id="780" flag="0">Ang mga salamangkero ng Lotus ang tunay na kaaway.</string>
+    <string name="e0059" id="790" flag="0">Hindi natin dapat hayaang makatakas ang kanilang hukbo pabalik sa mataas na talampas.</string>
+    <string name="e0060" id="800" flag="0">Salakayin mo sila habang nakatalikod sila sa dagat, at tatapusin natin sila nang tuluyan.</string>
+    <string name="e0061" id="810" flag="0">Mabubuhay ako.</string>
+    <string name="e0062" id="820" flag="0">Kung may sasabihin ka...</string>
+    <string name="e0063" id="830" flag="0">Papatayin ka ni Kenji dahil dito.</string>
+    <string name="e0064" id="840" flag="0">Magpakita ka ng respeto!</string>
+    <string name="e0065" id="850" flag="0">Kahit pagkatapos ng kamatayan ng iyong ama, itinuturing na hindi maaaring galawin ang mga geisha...</string>
+    <string name="e0066" id="860" flag="0">Marahil ligtas pa rin ang Orb.</string>
+    <string name="e0067" id="870" flag="0">Huwag kang makinig sa kanya, panginoon - ito ang pinakaligtas na daan.</string>
+    <string name="e0068" id="880" flag="0">Kahit na nagtayo ang Lotus ng isang outpost doon, dapat itago ng makakapal na kakahuyan ang ating pagdaan.</string>
+    <string name="e0069" id="890" flag="0">Pinapatay ang mga apoy.</string>
+    <string name="e0070" id="900" flag="0">Kabaliwan ito, Kenji.</string>
+    <string name="e0071" id="910" flag="0">Pinalayas natin ang mga taong ito sa kanilang mga tahanan.</string>
+    <string name="e0072" id="920" flag="0">Tunog kang tulad ng iyong ama.</string>
+    <string name="e0073" id="930" flag="0">Guho na ang Serpentholm.</string>
+    <string name="e0074" id="940" flag="0">Giniba ito ng mga salamangkero ng Lotus nang mamatay ang Serpent.</string>
+    <string name="e0075" id="950" flag="0">Kenji, hindi mahalaga.</string>
+    <string name="e0076" id="960" flag="0">Akala ng aming mga kaaway ay narito ito.</string>
+    <string name="e0077" id="970" flag="0">Maaari tayong tumuloy sa Serpentholm.</string>
+    <string name="e0078" id="980" flag="0">At ang geisha?</string>
+    <string name="e0079" id="990" flag="0">Ano?  Hindi namin kaya...</string>
+    <string name="e0080" id="1000" flag="0">Pero panginoon...marami sila at kakaunti tayo.</string>
+    <string name="e0081" id="1010" flag="0">Marahil dapat tayong umatras.</string>
+    <string name="e0082" id="1020" flag="0">Nawala.</string>
+    <string name="e0083" id="1030" flag="0">Sinubukan naming sumunod...</string>
+    <string name="e0084" id="1040" flag="0">Hindi ito tao.  Nakita mo...</string>
+    <string name="e0085" id="1050" flag="0">Baliw ka!</string>
+    <string name="e0086" id="1060" flag="0">Hindi mo ba nakikita?</string>
+    <string name="e0087" id="1070" flag="0">Tinalikuran niya ang sarili niyang mga tao!</string>
+    <string name="e0088" id="1080" flag="0">Ilan pa ang maaari mong patayin bago mawasak ang clan?</string>
+    <string name="e0089" id="1090" flag="0">Iyan...</string>
+    <string name="e0090" id="1100" flag="0">Pinaglilingkuran ko ang clan.</string>
+    <string name="e0091" id="1110" flag="0">Pakiusap...hayaan mong tulungan kitang magsimula ng nayon.</string>
+    <string name="e0092" id="1120" flag="0">Ito si Sperri, isa sa mga magsasakang iniligtas mo sa huling lalawigan.</string>
+    <string name="e0093" id="1130" flag="0">Piliin siya.</string>
+    <string name="e0094" id="1140" flag="0">Ang nakikita mo ngayon sa ibaba ng screen ay ang mga gusaling maaaring itayo.</string>
+    <string name="e0095" id="1150" flag="0">Kubo lang ng magsasaka ang maaari mong itayo ngayon.</string>
+    <string name="e0096" id="1160" flag="0">I-left-click ang peasant hut icon, pagkatapos ay ilagay ang kubo sa pamamagitan ng pag-right-click sa kung saan sa lupa.</string>
+    <string name="e0097" id="1170" flag="0">Kung magpasya kang ayaw mo munang itayo ang hut ngayon, mag-left-click upang kanselahin o pumili ng iba.</string>
+    <string name="e0098" id="1180" flag="0">Maaari ka lang magtayo sa medyo patag na lupain, kaya magplano kang maingat.</string>
+    <string name="e0099" id="1190" flag="0">Mahusay!</string>
+    <string name="e0100" id="1200" flag="0">Tandaan, ang left-click ay laging kanselahin o pumili, at ang right-click ay laging gumagawa ng aksyon.</string>
+    <string name="e0101" id="1210" flag="0">Tingnan mo!  Isang bagong peasant ang lumabas mula sa kubong itinayo natin.</string>
+    <string name="e0102" id="1220" flag="0">Ngayon kailangan ng iyong mga tao ng pagkain.</string>
+    <string name="e0103" id="1230" flag="0">Mag-ani tayo ng ilang bigas mula sa palayan doon.</string>
+    <string name="e0104" id="1240" flag="0">Ang bigas ang salapi ng lupaing ito at ginagamit sa lahat ng konstruksyon at pagsasanay.</string>
+    <string name="e0105" id="1250" flag="0">I-left-click ang isa sa mga peasant, mag-scroll patungo sa palayan at i-right-click ang palayan.</string>
+    <string name="e0106" id="1260" flag="0">Mahalaga nga ang bigas, pero kakailanganin mo rin ng tubig.</string>
+    <string name="e0107" id="1270" flag="0">Ang lawa o batis na tulad niyon ay ayos na ayos.</string>
+    <string name="e0108" id="1280" flag="0">Pumili ng magsasaka, pagkatapos ay mag-scroll sa lawa at i-right-click ito.</string>
+    <string name="e0109" id="1290" flag="0">Mahusay!  Halos handa na tayong simulan ang pagbuo ng ating hukbo!</string>
+    <string name="e0110" id="1300" flag="0">Para magsanay ng mga mandirigma, kakailanganin natin ng Dojo.</string>
+    <string name="e0111" id="1310" flag="0">Pumili ng magsasaka.</string>
+    <string name="e0112" id="1320" flag="0">Pansinin mong available na ngayon ang Dojo sa build menu.</string>
+    <string name="e0113" id="1330" flag="0">Humanap ng magandang lugar at itayo ang Dojo tulad ng pagtayo mo sa peasant hut.</string>
+    <string name="e0114" id="1340" flag="0">Ngayon, sanayin ang iyong unang Spearman.</string>
+    <string name="e0115" id="1350" flag="0">Pumili ng magsasaka at i-right-click ang Dojo.</string>
+    <string name="e0116" id="1360" flag="0">Ang pagsasanay ng Spearmen ay magkakahalaga sa iyo ng bigas at tubig, kaya tiyaking patuloy na nag-aani ang ilang magsasaka.</string>
+    <string name="e0117" id="1370" flag="0">Magaling - papunta na tayo!</string>
+    <string name="e0118" id="1380" flag="0">Ang mga bandido siguro ang nagpalayas sa mga taong ito.</string>
+    <string name="e0119" id="1390" flag="0">Pero tingnan mo - may nakatayo pa ring peasant hut!</string>
+    <string name="e0120" id="1400" flag="0">Dapat itayo nating muli ang nayong ito at gawin itong atin.</string>
+    <string name="e0121" id="1410" flag="0">Iyan na ang huli sa kanila.</string>
+    <string name="e0122" id="1420" flag="0">Ano?</string>
+    <string name="e0123" id="1430" flag="0">Hindi, pero...</string>
+    <string name="e0124" id="1440" flag="0">Nanirahan ang aking tiyuhin sa nayong ito.</string>
+    <string name="e0125" id="1450" flag="0">Ang angkan ng Lotus.</string>
+    <string name="e0126" id="1530" flag="0">Tingnan mo ang kagubatan...ang kakaiba.</string>
+    <string name="e0127" id="1540" flag="0">Kenji...ikaw ba iyan?</string>
+    <string name="e0128" id="1550" flag="0">Tumanda ka na.</string>
+    <string name="e0129" id="1560" flag="0">Inaabuso niya ang mga tao ng iyong ama.</string>
+    <string name="e0130" id="1570" flag="0">Kinukuha ng kanyang mga maniningil ng buwis ang lahat ng hindi nakapako, at...</string>
+    <string name="e0131" id="1580" flag="0">Mula nang mamatay ang iyong ama, nagkawatak-watak ang angkan.</string>
+    <string name="e0132" id="1590" flag="0">Para iligtas lang ang mga magsasaka mula sa...</string>
+    <string name="e0133" id="1600" flag="0">Ayon sa iyong utos.</string>
+    <string name="e0134" id="1610" flag="0">Pinalayas ng mga bandido ni Shinja ang mga taong ito.</string>
+    <string name="e0135" id="1620" flag="0">Pero tingnan mo - may isa pang peasant hut na buo pa!</string>
+    <string name="e0136" id="1630" flag="0">Sa iyong pahintulot, aangkinin ko ito para sa angkan.</string>
+    <string name="e0137" id="1640" flag="0">Isang bagong peasant ang kalalabas lang mula sa peasant hut.</string>
+    <string name="e0138" id="1650" flag="0">Piliin siya.</string>
+    <string name="e0139" id="1660" flag="0">Ngayon nakikita mo na ang mga gusaling maaaring itayo ng peasant para sa iyo.</string>
+    <string name="e0140" id="1670" flag="0">Sa ngayon, maaari ka lamang magtayo ng isa pang peasant hut o ng target range.</string>
+    <string name="e0141" id="1680" flag="0">I-left-click ang target range icon, pagkatapos ay mag-right-click sa lupa upang ilagay ang bagong gusali.</string>
+    <string name="e0142" id="1690" flag="0">Kakailanganin mo ng karagdagang bigas at tubig para magtayo ng mas maraming gusali at magsanay ng hukbo.</string>
+    <string name="e0143" id="1700" flag="0">Pumili ng isang magsasaka, pagkatapos ay i-right-click ang palayang iyon sa kanluran ng nayon para simulan ang pag-aani ng bigas.</string>
+    <string name="e0144" id="1710" flag="0">May batis din sa hilaga kung saan maaari tayong kumuha ng sariwang tubig.</string>
+    <string name="e0145" id="1720" flag="0">Magpadala ka rin ng magsasaka doon.</string>
+    <string name="e0146" id="1730" flag="0">Ngayong may imbak na tayo ng bigas at tubig, dapat na tayong magsimulang magsanay ng ilang mamamana.</string>
+    <string name="e0147" id="1740" flag="0">Pumili ng magsasaka, pagkatapos ay i-right-click ang target range.</string>
+    <string name="e0148" id="1750" flag="0">Mahusay!</string>
+    <string name="e0149" id="1760" flag="0">Kailangan nating mag-ingat.</string>
+    <string name="e0150" id="1770" flag="0">Mas madali ang paglalakbay sa mataas na daan, pero tiyak na makikita tayo.</string>
+    <string name="e0151" id="1780" flag="0">Itatago ng kagubatan ang ating mga galaw hanggang handa na tayong umatake.</string>
+    <string name="e0152" id="1790" flag="0">Lumabas ka, ikaw na baliw!</string>
+    <string name="e0153" id="1800" flag="0">Harapin mo ako!</string>
+    <string name="e0154" id="1810" flag="0">Anak ka ng iyong ama...</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="10000" flag="0">Nakikita kong nagsabi ng totoo sina Budo at Utara…</string>
+    <string name="e0001" id="10010" flag="0">…nagwawala ang Wolf Clan sa buong lupain.</string>
+    <string name="e0002" id="10020" flag="0">Ako si Prince Taro, tagapagmana sa trono ng Serpent.</string>
+    <string name="e0003" id="10030" flag="0">Ipinadala ako ng aking ama upang ibalik ang kaayusan at tapusin ang taglamig na ito.</string>
+    <string name="e0004" id="10040" flag="0">Ang iyong barbarong pangkukulam ay ginugutom ang aming mga magsasaka!</string>
+    <string name="e0005" id="10050" flag="0">Huwag mo akong subukang lituhin ng iyong mga hangal na kasinungalingan!</string>
+    <string name="e0006" id="10060" flag="0">Tatawagin mo ako sa aking tamang titulo!</string>
+    <string name="e0007" id="10070" flag="0">Paano mo nagawang subukang ilayo ako sa aking mga kaibigan?</string>
+    <string name="e0008" id="10080" flag="0">Binabalaan kita -- umalis ka na ngayon, o harapin ang aking galit!</string>
+    <string name="e0009" id="10090" flag="0">Kayo, maruruming bandido, pinatay ninyo ang aking mga bodyguard!</string>
+    <string name="e0010" id="10095" flag="0">Huwag mo akong hawakan -- ipaghihiganti ng aking ama ang aking kamatayan!</string>
+    <string name="e0011" id="10100" flag="0">Hindi ko sasabihin ang iyong mga kasinungalingan kay Lord Oja…mapaparusahan nang malupit ang aking kabiguan!</string>
+    <string name="e0012" id="10110" flag="0">Hmm…baka may punto ka.</string>
+    <string name="e0013" id="10120" flag="0">Medyo marumi ka.</string>
+    <string name="e0014" id="10130" flag="0">At kung patayin kayong lahat ni Mistress Yvaine?</string>
+    <string name="e0015" id="10140" flag="0">Ang talas ng isip…naaalala mo sa akin ang aking kapatid.</string>
+    <string name="e0016" id="10150" flag="0">Sige…pinapayagan ka ng Prinsipe ng Serpent Empire na dumaan.</string>
+    <string name="e0017" id="10160" flag="0">Magsaya kayo sa inyong pagkawasak, mga alipin!</string>
+</resources>

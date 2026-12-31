@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Lord Kenji...</string>
+    <string name="e0001" id="220" flag="0">Ako...kinailangan kitang balaan, Panginoon...</string>
+    <string name="e0002" id="230" flag="0">Pinagtaksilan tayo...</string>
+    <string name="e0003" id="240" flag="0">Kahit ngayon, paparating siya para sa iyo...</string>
+    <string name="e0004" id="250" flag="0">Ang Wolf...sumama siya sa Wolf...</string>
+    <string name="e0005" id="260" flag="0">Mukhang ang mga bandido na inupahan ni Lord Shinja.</string>
+    <string name="e0006" id="270" flag="0">Hayaan mo sila - hindi sila nakakapinsalang pangkat.</string>
+    <string name="e0007" id="280" flag="0">...Kanluran.</string>
+    <string name="e0008" id="290" flag="0">Magsasalita ako!  Nasa timog siya!</string>
+    <string name="e0009" id="300" flag="0">Hoy...halika rito.</string>
+    <string name="e0010" id="310" flag="0">Sasabihin ko sa iyo kung paano simulan ang pagbuo ng iyong imperyo.</string>
+    <string name="e0011" id="320" flag="0">Ito si Sperri, isa sa maliliit na magsasakang dinakip namin papunta rito.</string>
+    <string name="e0012" id="330" flag="0">Piliin siya.</string>
+    <string name="e0013" id="340" flag="0">Ipinapakita ng mga icon sa ibaba ng screen kung ano ang maaari mong itayo.</string>
+    <string name="e0014" id="350" flag="0">Kubo lang ng magsasaka ang maaari mong itayo ngayon - hindi pa maaaring itayo ang iba.</string>
+    <string name="e0015" id="360" flag="0">Tandaan din na maaari ka lamang magtayo sa patag na lupa.</string>
+    <string name="e0016" id="370" flag="0">Piliin ang kubo ng magsasaka, pagkatapos ay i-right-click kung saan mo gustong itayo ito ng magsasaka.</string>
+    <string name="e0017" id="380" flag="0">Tandaan, ang left click ay pumipili, at ang right click ay gumagawa ng aksyon.</string>
+    <string name="e0018" id="400" flag="0">Hoy tingnan mo!  Isang bagong peasant!</string>
+    <string name="e0019" id="410" flag="0">Hayaan mong ang isang ito ang kumuha sa atin ng pagkain.</string>
+    <string name="e0020" id="420" flag="0">Narito ang ilang bigas.</string>
+    <string name="e0021" id="430" flag="0">Ang bigas ang salapi ng lupain.</string>
+    <string name="e0022" id="440" flag="0">Ginagastos mo ito tuwing nagtatayo ka ng isang bagay o nagsasanay ng isang tao.</string>
+    <string name="e0023" id="450" flag="0">Piliin ang magsasaka, igalaw ang tanaw sa palayan, at i-right-click ang palayan.</string>
+    <string name="e0024" id="460" flag="0">Ito ang magpapagtrabaho sa kanya.</string>
+    <string name="e0025" id="470" flag="0">Maganda ang bigas, pero kakailanganin din natin ng tubig!</string>
+    <string name="e0026" id="480" flag="0">Sapat na ang lawang ito.</string>
+    <string name="e0027" id="490" flag="0">Bumalik ka sa peasant, piliin mo siya, pagkatapos ay i-right-click ang lawa.</string>
+    <string name="e0028" id="500" flag="0">Mahusay - magiging iyo ang lupaing ito sa lalong madaling panahon!</string>
+    <string name="e0029" id="510" flag="0">Talagang kailangan ko ng inumin...at kakailanganin din natin ng mas maraming sundalo.</string>
+    <string name="e0030" id="520" flag="0">Mukhang kailangan natin ng tavern.</string>
+    <string name="e0031" id="530" flag="0">Pumili ng magsasaka.</string>
+    <string name="e0032" id="540" flag="0">Maaari ka nang magtayo ng tavern ngayon.</string>
+    <string name="e0033" id="550" flag="0">Piliin ang tavern, pagkatapos ay ilagay ito.</string>
+    <string name="e0034" id="560" flag="0">Pumili ng magsasaka at i-right-click ang tavern - papapasukin siya nito para magsanay.</string>
+    <string name="e0035" id="570" flag="0">Tandaan na ang pagsasanay ay nagkakahalaga ng bigas at tubig.</string>
+    <string name="e0036" id="580" flag="0">Kita mo?  Madali lang.</string>
+</resources>

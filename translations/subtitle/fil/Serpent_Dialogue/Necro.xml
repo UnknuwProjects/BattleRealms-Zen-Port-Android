@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="200" flag="0">Matalas ang obserbasyon.</string>
+    <string name="e0001" id="210" flag="0">Sigurado akong darating si Kenji upang hanapin ang mahalagang dragon ng kanyang clan.</string>
+    <string name="e0002" id="220" flag="0">Nasaan siya?</string>
+    <string name="e0003" id="230" flag="0">Ako, ang Necromancer.</string>
+    <string name="e0004" id="240" flag="0">Matutulungan ko siya.</string>
+    <string name="e0005" id="250" flag="0">Huwag mo akong pangaralan, taong ahas.</string>
+    <string name="e0006" id="260" flag="0">Nasiyahan ka ba sa mga sigaw ng geisha nang tuhugin mo siya?</string>
+    <string name="e0007" id="270" flag="0">Nasasayang ang oras.</string>
+    <string name="e0008" id="280" flag="0">Nasa Wolf na ang Orb.</string>
+    <string name="e0009" id="290" flag="0">Nakikipag-usap sa akin ang mga patay.</string>
+    <string name="e0010" id="300" flag="0">Kaya bumalik na siya sa Serpentholm.</string>
+    <string name="e0011" id="310" flag="0">Kung saan pumupunta si Kenji, nagkalat ang mga sariwang bangkay sa lupa.</string>
+    <string name="e0012" id="320" flag="0">Ito ay...napakakasiya-siya.</string>
+    <string name="e0013" id="330" flag="0">Manguna ka kung gayon.</string>
+    <string name="e0014" id="340" flag="0">Napakakasiya-siya...</string>
+    <string name="e0015" id="350" flag="0">Sino iyan?</string>
+    <string name="e0016" id="360" flag="0">Kilala ka ba nila?</string>
+    <string name="e0017" id="370" flag="0">Ah...mabuti...</string>
+    <string name="e0018" id="380" flag="0">Mas maraming kaibigang makakalaro...</string>
+    <string name="e0019" id="390" flag="0">Napakakasiya-siya...</string>
+</resources>

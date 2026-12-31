@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="5000" flag="0">Walang paraan para labanan natin ang isang hukbo!</string>
+    <string name="e0001" id="5005" flag="0">Pero paano niya tayo mahahanap?</string>
+    <string name="e0002" id="5010" flag="0">(masiglang pagbubunyi)</string>
+    <string name="e0003" id="92000" flag="0">Ang lamig…</string>
+</resources>

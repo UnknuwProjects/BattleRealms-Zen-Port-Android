@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Mag-ingat kung saan ka tumatapak, marangal.</string>
+    <string name="e0001" id="220" flag="0">Hangga't nagniningas ang Soul Flame, malaya ang mga ninja na gawin ang gusto nila.</string>
+    <string name="e0002" id="230" flag="0">Sino ako para guluhin ang balanse?</string>
+    <string name="e0003" id="240" flag="0">Nasusunog nang malalim sa latian ang mga kaluluwa ng kanilang mga biktima.</string>
+    <string name="e0004" id="250" flag="0">Ang sinumang mamumuno sa mga ninja ay dapat patayin ang apoy.</string>
+    <string name="e0005" id="260" flag="0">Ako si Tao.</string>
+    <string name="e0006" id="270" flag="0">Ako ay kapwa madilim at maliwanag.</string>
+    <string name="e0007" id="280" flag="0">Kung babayaran ako.</string>
+    <string name="e0008" id="290" flag="0">Doon - ang Soul Flame.</string>
+    <string name="e0009" id="300" flag="0">Oo, sasama ako sa iyo.</string>
+    <string name="e0010" id="310" flag="0">Ano ang gusto mong gawin ko?</string>
+</resources>

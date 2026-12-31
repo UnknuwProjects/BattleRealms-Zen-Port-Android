@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="3000" flag="0">Siya ang aming pinuno! Salamat, Grayback!</string>
+    <string name="e0001" id="5000" flag="0">Grayback, akala namin patay ka na!</string>
+    <string name="e0002" id="5010" flag="0">Masyado tayong kakaunti!</string>
+    <string name="e0003" id="5015" flag="0">Walang problema, boss!</string>
+    <string name="e0004" id="5020" flag="0">Hintay…may papalapit mula sa Silangan…</string>
+    <string name="e0005" id="5030" flag="0">Oo, si Longtooth iyan! At may buong hukbo ng Wolves sa likuran niya!</string>
+    <string name="e0006" id="5040" flag="0">May maliit na bayan sa timog-kanluran…nakikita ko ang mga alipin sa mga bukid.</string>
+    <string name="e0007" id="5050" flag="0">At may isang malaking kuta sa timog-silangan, na humaharang sa daanan sa kabundukan.</string>
+</resources>

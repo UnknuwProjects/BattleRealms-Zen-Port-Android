@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="210" flag="0">Kenji!  Salamat sa kalangitan!</string>
+    <string name="e0001" id="220" flag="0">Sakto ang dating mo.</string>
+    <string name="e0002" id="230" flag="0">Nasa mga tulay ang Lotus, at isinama nila ang ninja.</string>
+    <string name="e0003" id="240" flag="0">Sabik silang magbayad ng mga lumang utang.</string>
+    <string name="e0004" id="250" flag="0">Utang namin sa iyo ang aming buhay, Panginoong Dragon.</string>
+    <string name="e0005" id="260" flag="0">Hindi.</string>
+    <string name="e0006" id="270" flag="0">Kailangan nating umikot pabalik at dumaan sa kabundukan para marating sila.</string>
+    <string name="e0007" id="280" flag="0">Tigil!</string>
+    <string name="e0008" id="290" flag="0">Hindi ka dapat magbuhos ng dugo sa banal na lupa!</string>
+    <string name="e0009" id="300" flag="0">Naalala namin ang iyong ama, at ang kanyang ama bago siya.</string>
+    <string name="e0010" id="310" flag="0">Mas madilim ka pa.</string>
+    <string name="e0011" id="320" flag="0">Hindi mahalaga sa amin ang iyong digmaan.</string>
+    <string name="e0012" id="330" flag="0">Maaari mong wasakin ang gusali, pero hindi mo maaaring wasakin ang aming pananampalataya.</string>
+    <string name="e0013" id="340" flag="0">Narinig kita.</string>
+</resources>

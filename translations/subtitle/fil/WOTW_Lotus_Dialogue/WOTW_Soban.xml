@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="8000" flag="0">Kayo, maruruming halimaw, alam ba ninyo ang ginawa ninyo?</string>
+    <string name="e0001" id="8010" flag="0">Winakasan mo ang pananaliksik na nagkakahalaga sa amin ng daan-daang malulusog na alipin!</string>
+    <string name="e0002" id="8020" flag="0">Susunod ay susubukan mong nakawin sa akin ang babaeng Gaihla na iyon.</string>
+    <string name="e0003" id="8030" flag="0">Hindi pa ako nagkaroon ng pagkakataong paghiwa-hiwalayin ang isa sa mga woods-walker…</string>
+    <string name="e0004" id="8040" flag="0">Sabik na sabik si Yvaine na malaman kung paano siya gumagana!</string>
+    <string name="e0005" id="8050" flag="0">Wasakin sila, aking mga golem!</string>
+    <string name="e0006" id="8060" flag="0">Ang aking mahalagang laboratoryo…magagalit si Zymeth!</string>
+</resources>
