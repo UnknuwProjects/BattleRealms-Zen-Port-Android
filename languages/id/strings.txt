@@ -3,7 +3,7 @@
 # Edit the text after " = ". Never rename a label.
 # Escapes: \\ \n \t \r, and \s for an edge space.
 
-[meta]
+[language]
 code = id
 name = Indonesian
 ui = complete
