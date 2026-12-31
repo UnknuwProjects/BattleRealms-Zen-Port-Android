@@ -95,8 +95,8 @@ Estes termos ficam exatamente como estão escritos em todos os idiomas:
 - Termos do jogo: Yin, Yang, Arroz e Água ficam com as palavras do
   próprio jogo neste idioma; não invente nomes novos para os recursos.
 - Termos do port, traduzidos uma vez e mantidos de forma consistente
-  em cada idioma: Painel Sistema, Spawn aleatório, Enviar log,
-  Ligado/Desligado, Relatar um bug.
+  em cada idioma: painel Sistema, Spawn aleatório,
+  Enviar log agora, Ligado/Desligado, Relatar um bug, Ajuste.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision e
   UnknuwProjects nunca são traduzidos.
 

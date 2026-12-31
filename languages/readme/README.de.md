@@ -92,7 +92,7 @@ Diese Begriffe bleiben immer in derselben Form:
 
 - Clan-, Einheiten- und Personennamen: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback und jeder andere Eigenname, genau so geschrieben.
 - Spielbegriffe: Yin, Yang, Reis und Wasser behalten die Formulierung des Spiels auf Deutsch; erfinde keine neuen Ressourcennamen.
-- Portbegriffe, einmal übersetzt und dann überall gleich: System-Panel, Zufällige Startpositionen, Log senden, An/Aus, Bug melden.
+- Portbegriffe, einmal übersetzt und dann überall gleich: System-Panel, Zufällige Startpositionen, Log jetzt senden, An/Aus, Bug melden, Anpassung.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision und UnknuwProjects werden nie übersetzt.
 
 Anredeformen folgen dem Sprecher: Älteste und Clanführer werden in Sprachen, die das markieren, respektvoll angesprochen, und der indonesische Referenztext zeigt, wo das zählt.

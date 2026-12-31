@@ -96,8 +96,9 @@ Estos términos se quedan tal como están escritos en todos los idiomas:
   palabras propias del juego en este idioma; no inventes nombres
   nuevos para los recursos.
 - Términos del port, traducidos una vez y mantenidos de forma
-  coherente en cada idioma: Panel Sistema, Aparición aleatoria,
-  Enviar registro, Activado/Desactivado, Reportar un error.
+  coherente en cada idioma: panel Sistema, Aparición aleatoria,
+  Enviar registro ahora, Activado/Desactivado,
+  Reportar un error, Ajuste.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision y
   UnknuwProjects nunca se traducen.
 

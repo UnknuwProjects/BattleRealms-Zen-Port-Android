@@ -95,7 +95,8 @@ Istilah ini tetap persis seperti tertulis di semua bahasa:
 - Istilah game: Yin, Yang, Beras, dan Air tetap memakai kata game
   itu sendiri untuk bahasa ini; jangan mengarang nama resource baru.
 - Istilah port, diterjemahkan sekali lalu dijaga konsisten per
-  bahasa: Panel Sistem, Spawn Acak, Kirim Log, Nyala/Mati, Lapor Bug.
+  bahasa: Panel Sistem, Spawn Acak, Kirim Log Sekarang,
+  Nyala/Mati, Lapor Bug, Penyesuaian.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision, dan
   UnknuwProjects tidak pernah diterjemahkan.
 

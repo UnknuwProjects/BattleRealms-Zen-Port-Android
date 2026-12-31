@@ -95,7 +95,8 @@ These terms stay exactly as written in every language:
 - Game terms: Yin, Yang, Rice and Water stay in the game's own
   wording for that language; do not invent new resource names.
 - Port terms, translated once and then kept consistent per language:
-  System panel, Random spawn, Send Log, On/Off, Report a Bug.
+  System panel, Random spawn, Send Log Now, On/Off,
+  Report a Bug, Adjustment.
 - Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision and
   UnknuwProjects are never translated.
 
