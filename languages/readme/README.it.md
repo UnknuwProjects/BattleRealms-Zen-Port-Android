@@ -14,9 +14,9 @@ Qui non ci sono risorse di gioco. Niente audio, immagini o file originali del gi
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
-Un set completo ha 7.240 testi: 917 di launcher e pannello, 4.206 di gioco e 2.117 righe di sottotitoli. «In questo pack» conta il testo salvato qui e «Visibile in gioco» conta tutto ciò che vede il giocatore. Tutti i pack tranne l'inglese sono completi, con 7.240 testi ciascuno; il pack inglese contiene i 917 testi di launcher e pannello.
+Un set completo ha 7.240 testi: 917 di launcher e pannello, 4.206 di gioco e 2.117 righe di sottotitoli. «In questo pack» conta il testo salvato qui e «Totale» conta tutto ciò che vede il giocatore. Tutti i pack tranne l'inglese sono completi, con 7.240 testi ciascuno; il pack inglese contiene i 917 testi di launcher e pannello.
 
-| Lingua | Launcher e pannello | Testo di gioco | Sottotitoli | Visibile in gioco |
+| Lingua | Launcher e pannello | Testo di gioco | Sottotitoli | Totale |
 | --- | ---: | ---: | ---: | ---: |
 | [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4.206 | 2.117 | 7.240 |
 | [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4.206 | 2.117 | 7.240 |

@@ -14,9 +14,9 @@ Hier sind keine Spiel-Assets. Kein Audio, kein Bild und keine Originaldatei des 
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
-Ein vollständiger Satz hat 7.240 Texte: 917 für Launcher und Panel, 4.206 Spieltexte und 2.117 Untertitelzeilen. „In diesem Pack“ zählt den hier gespeicherten Text, „Im Spiel sichtbar“ alles, was der Spieler sieht. Alle Packs außer Englisch sind vollständig und enthalten je 7.240 Texte; das englische Pack enthält die 917 Launcher- und Paneltexte.
+Ein vollständiger Satz hat 7.240 Texte: 917 für Launcher und Panel, 4.206 Spieltexte und 2.117 Untertitelzeilen. „In diesem Pack“ zählt den hier gespeicherten Text, „Gesamt“ alles, was der Spieler sieht. Alle Packs außer Englisch sind vollständig und enthalten je 7.240 Texte; das englische Pack enthält die 917 Launcher- und Paneltexte.
 
-| Sprache | Launcher & Panel | Spieltext | Untertitel | Im Spiel sichtbar |
+| Sprache | Launcher & Panel | Spieltext | Untertitel | Gesamt |
 | --- | ---: | ---: | ---: | ---: |
 | [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4.206 | 2.117 | 7.240 |
 | [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4.206 | 2.117 | 7.240 |

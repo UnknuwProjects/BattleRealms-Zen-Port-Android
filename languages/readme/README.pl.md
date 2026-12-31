@@ -14,9 +14,9 @@ Nie ma tu zasobów gry. Żadnego audio, obrazów ani oryginalnych plików gry w 
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
-Pełny zestaw ma 7 240 tekstów: 917 launchera i panelu, 4 206 tekstu gry i 2 117 linii napisów. „W tym packu” liczy tekst zapisany tutaj, a „Widoczne w grze” wszystko, co widzi gracz. Wszystkie packi poza angielskim są kompletne i mają po 7 240 tekstów; angielski pack zawiera 917 tekstów launchera i panelu.
+Pełny zestaw ma 7 240 tekstów: 917 launchera i panelu, 4 206 tekstu gry i 2 117 linii napisów. „W tym packu” liczy tekst zapisany tutaj, a „Razem” wszystko, co widzi gracz. Wszystkie packi poza angielskim są kompletne i mają po 7 240 tekstów; angielski pack zawiera 917 tekstów launchera i panelu.
 
-| Język | Launcher i panel | Tekst gry | Napisy | Widoczne w grze |
+| Język | Launcher i panel | Tekst gry | Napisy | Razem |
 | --- | ---: | ---: | ---: | ---: |
 | [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4 206 | 2 117 | 7 240 |
 | [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4 206 | 2 117 | 7 240 |
