@@ -84,7 +84,18 @@ Edytuj tylko tekst po ` = `. Zostaw placeholdery jak `%s`, `%d` i `%1$s` bez zmi
 
 Skopiuj folder `en/` i zmień nazwę kopii na kod swojego języka (na przykład `ja/` dla japońskiego). W kopii ustaw `code` i `name` w sekcji `[language]` na górze, potem przetłumacz tekst po każdym `=` w `[ui]`. Dla tekstu gry i napisów możesz zacząć od `game = fallback-stock` i `subtitle = fallback-stock` w `[language]` oraz znacznika `!untranslated fallback=stock-game` w `[game]` i `[subtitle]`: oznacza to, że te obszary nie mają jeszcze własnego tłumaczenia w nowym packu i port pokazuje oryginalny tekst z plików gry gracza. Gdy obszar będzie gotowy, zastąp znacznik jego przetłumaczonymi sekcjami i oznacz go jako `complete`. Dodaj linię swojego języka do `index.txt` i otwórz pull request, jeden język na zgłoszenie. Nowy język launchera potrzebuje też pozycji menu, dodajemy ją przy łączeniu tłumaczenia.
 
-[`glossary.md`](../glossary.md) wymienia terminy, które muszą zostać bez zmian, a [`tools/validate.py`](../tools/validate.py) to sprawdzacz uruchamiany przez CI na każdym pull requeście.
+[`tools/validate.py`](../tools/validate.py) to sprawdzacz uruchamiany przez CI na każdym pull requeście.
+
+## Glosariusz
+
+Te terminy zawsze zachowują tę samą formę:
+
+- Nazwy klanów, jednostek i osób: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback i każda inna nazwa własna, bez zmian.
+- Terminy gry: Yin, Yang, Ryż i Woda zachowują polskie brzmienie z gry; nie wymyślaj nowych nazw zasobów.
+- Terminy portu, przetłumaczone raz i potem wszędzie takie same: panel System, Losowe pozycje startowe, Wyślij log, Wł./Wył., Zgłoś błąd.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision i UnknuwProjects nigdy nie są tłumaczone.
+
+Formy zwracania się zależą od mówiącego: do starszych i przywódców klanów mówi się z szacunkiem w językach, które to zaznaczają, a indonezyjski tekst referencyjny pokazuje, gdzie to ma znaczenie.
 
 ## Współtwórcy
 

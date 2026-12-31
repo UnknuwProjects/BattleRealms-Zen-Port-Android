@@ -84,7 +84,24 @@ Edit hanya teks sesudah ` = `. Pertahankan placeholder seperti `%s`, `%d`, dan `
 
 Salin folder `en/` dan ganti nama salinannya dengan kode bahasamu (misalnya `ja/` untuk bahasa Jepang). Di salinan itu, isi `code` dan `name` di section `[language]` di atas, lalu terjemahkan teks sesudah tiap `=` di `[ui]`. Penanda `[game]` dan `[subtitle]` boleh tetap dulu — `!untranslated` di situ artinya area itu belum diterjemahkan dan port menampilkan teks asli dari game pemain. Untuk menerjemahkan area itu juga, ganti penanda dengan section `[game:<file>]` dan `[subtitle:<folder>/<file>]` memakai label yang sama seperti pack lengkap, lalu ubah status area itu menjadi `complete` (lengkap diterjemahkan) di `[language]` dan `index.txt`. Tambah satu baris bahasamu ke `index.txt`, lalu buka pull request, satu bahasa per request. Bahasa launcher baru juga perlu entri menu, kami tambahkan saat terjemahannya digabung.
 
-[`glossary.md`](../glossary.md) mendaftar istilah yang harus tetap, dan [`tools/validate.py`](../tools/validate.py) adalah pemeriksa yang dijalankan CI di tiap pull request.
+[`tools/validate.py`](../tools/validate.py) adalah pemeriksa yang dijalankan CI di tiap pull request.
+
+## Glosarium
+
+Istilah ini tetap persis seperti tertulis di semua bahasa:
+
+- Nama klan dan unit: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo,
+  Shinja, Zymeth, Grayback, dan semua nama diri lainnya.
+- Istilah game: Yin, Yang, Beras, dan Air tetap memakai kata game
+  itu sendiri untuk bahasa ini; jangan mengarang nama resource baru.
+- Istilah port, diterjemahkan sekali lalu dijaga konsisten per
+  bahasa: Panel Sistem, Spawn Acak, Kirim Log, Nyala/Mati, Lapor Bug.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision, dan
+  UnknuwProjects tidak pernah diterjemahkan.
+
+Sapaan mengikuti pembicara: tetua dan pemimpin klan disapa dengan
+hormat di bahasa yang menandainya, dan teks referensi Bahasa
+Indonesia menunjukkan di mana hal itu penting.
 
 ## Kontributor
 

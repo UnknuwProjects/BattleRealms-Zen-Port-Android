@@ -84,7 +84,18 @@ e0000@210:0 = Alors, nos chemins se croisent à nouveau.
 
 Copiez le dossier `en/` et renommez la copie avec le code de votre langue (par exemple `ja/` pour le japonais). Dans la copie, renseignez `code` et `name` dans la section `[language]` en haut, puis traduisez le texte après chaque `=` dans `[ui]`. Pour le jeu et les sous-titres, vous pouvez commencer avec `game = fallback-stock` et `subtitle = fallback-stock` dans `[language]`, et le marqueur `!untranslated fallback=stock-game` dans `[game]` et `[subtitle]` : cela signifie que ces zones n'ont pas encore de traduction propre dans le nouveau pack, et le port affiche le texte original des fichiers du jeu du joueur. Quand une zone est terminée, remplacez le marqueur par ses sections traduites et marquez-la `complete`. Ajoutez une ligne pour votre langue dans `index.txt`, puis ouvrez une pull request, une langue par demande. Une nouvelle langue du launcher a aussi besoin d’une entrée de menu, que nous ajoutons à la fusion de la traduction.
 
-[`glossary.md`](../glossary.md) liste les termes qui doivent rester tels quels, et [`tools/validate.py`](../tools/validate.py) est le vérificateur que la CI lance sur chaque pull request.
+[`tools/validate.py`](../tools/validate.py) est le vérificateur que la CI lance sur chaque pull request.
+
+## Glossaire
+
+Ces termes gardent toujours la même forme :
+
+- Noms de clans, d'unités et de personnes : Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback, et tout autre nom propre, tels quels.
+- Termes du jeu : Yin, Yang, Riz et Eau gardent la formulation du jeu en français ; n'inventez pas de nouveaux noms de ressources.
+- Termes du port, traduits une fois puis gardés tels quels partout : panneau Système, Positions de départ aléatoires, Envoyer le log, Activé/Désactivé, Signaler un bug.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision et UnknuwProjects ne se traduisent jamais.
+
+Les formes d'adresse suivent le locuteur : on parle aux anciens et aux chefs de clan avec respect dans les langues qui le marquent, et le texte de référence indonésien montre où cela compte.
 
 ## Contributeurs
 

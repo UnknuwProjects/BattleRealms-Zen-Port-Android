@@ -85,7 +85,18 @@ Upravujte jen text za ` = `. Placeholdery jako `%s`, `%d` a `%1$s` nechte přesn
 
 Zkopírujte složku `en/` a kopii přejmenujte kódem svého jazyka (například `ja/` pro japonštinu). V kopii nastavte `code` a `name` v sekci `[language]` nahoře — `name` je název jazyka v jeho vlastním jazyce — a přeložte text za každým `=` v `[ui]`. Značky `[game]` a `[subtitle]` mohou zůstat, dokud není přeložený i text hry a titulky; jejich význam vysvětluje část Formát packu výše. K dokončení packu nahraďte značky sekcemi z kompletního packu, přeložte je a nastavte `ui`, `game` i `subtitle` na `complete` v `[language]` a v `index.txt`. Přidejte řádek svého jazyka do `index.txt` a otevřete pull request, jeden jazyk na žádost. Nový jazyk launcheru potřebuje i položku menu, přidáme ji při sloučení překladu.
 
-[`glossary.md`](../glossary.md) uvádí termíny, které musí zůstat, a [`tools/validate.py`](../tools/validate.py) je kontrola, kterou CI spouští na každém pull requestu.
+[`tools/validate.py`](../tools/validate.py) je kontrola, kterou CI spouští na každém pull requestu.
+
+## Glosář
+
+Tyto termíny zůstávají v každém jazyce přesně tak, jak jsou napsané:
+
+- Názvy klanů, jednotek a osob: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback a všechna ostatní vlastní jména.
+- Herní termíny: Yin a Yang zůstávají beze změny; pro Rice a Water se používá znění tohoto packu, Rýže a Voda. Nevymýšlejte nové názvy surovin.
+- Termíny portu, přeložené jednou a pak v češtině stále stejné: panel Systém, Náhodné startovní pozice, Odeslat log nyní, Zap/Vyp, Nahlásit chybu.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision a UnknuwProjects se nikdy nepřekládají.
+
+Oslovení se řídí mluvčím: starší a vůdci klanů se oslovují s úctou (vykání) a indonéský referenční text ukazuje, kde na tom záleží.
 
 ## Přispěvatelé
 

@@ -84,7 +84,25 @@ Edite só o texto depois de ` = `. Mantenha marcadores como `%s`, `%d` e `%1$s` 
 
 Copie a pasta `en/` e renomeie a cópia com o código do seu idioma (por exemplo `ja/` para japonês). Na cópia, defina `code` e `name` na seção `[language]` no topo e traduza o texto depois de cada `=` em `[ui]`. Os marcadores `[game]` e `[subtitle]` podem ficar no início — `!untranslated` ali significa que essa área ainda não foi traduzida e o port mostra o texto original do jogo do jogador. Para traduzir também essa área, troque os marcadores pelas seções `[game:<file>]` e `[subtitle:<folder>/<file>]`, com os mesmos rótulos de um pack completo, e ponha essa área em `complete` (tradução completa) em `[language]` e `index.txt`. Adicione uma linha do seu idioma ao `index.txt` e abra um pull request, um idioma por pedido. Um idioma novo do launcher também precisa de item de menu, que adicionamos ao incorporar a tradução.
 
-[`glossary.md`](../glossary.md) lista os termos que devem ficar como estão, e [`tools/validate.py`](../tools/validate.py) é o verificador que o CI roda em cada pull request.
+[`tools/validate.py`](../tools/validate.py) é o verificador que o CI roda em cada pull request.
+
+## Glossário
+
+Estes termos ficam exatamente como estão escritos em todos os idiomas:
+
+- Nomes de clãs e unidades: Dragon, Lotus, Serpent, Wolf, Kenji,
+  Otomo, Shinja, Zymeth, Grayback e todos os outros nomes próprios.
+- Termos do jogo: Yin, Yang, Arroz e Água ficam com as palavras do
+  próprio jogo neste idioma; não invente nomes novos para os recursos.
+- Termos do port, traduzidos uma vez e mantidos de forma consistente
+  em cada idioma: Painel Sistema, Spawn aleatório, Enviar log,
+  Ligado/Desligado, Relatar um bug.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision e
+  UnknuwProjects nunca são traduzidos.
+
+As formas de tratamento seguem quem fala: os mais velhos e os líderes
+de clã são tratados com respeito nos idiomas que marcam isso, e o
+texto de referência em indonésio mostra onde isso importa.
 
 ## Contribuidores
 

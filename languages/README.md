@@ -84,7 +84,24 @@ Edit only the text after ` = `. Keep placeholders such as `%s`, `%d` and `%1$s` 
 
 Copy the `en/` folder and rename the copy with your language code (for example `ja/` for Japanese). In the copy, set `code` and `name` in the `[language]` section at the top, then translate the text after each `=` in `[ui]`. The `[game]` and `[subtitle]` markers can stay at first — `!untranslated` there means that area is not translated yet and the port shows the original text from the player's game. To translate that area too, replace the markers with the `[game:<file>]` and `[subtitle:<folder>/<file>]` sections, using the same labels as a complete pack, and set that area to `complete` (fully translated) in `[language]` and `index.txt`. Add one line for your language to `index.txt`, then open a pull request, one language per request. A new launcher language also needs a menu entry, which we add when the translation is merged.
 
-[`glossary.md`](glossary.md) lists terms that must stay as they are, and [`tools/validate.py`](tools/validate.py) is the checker CI runs on every pull request.
+[`tools/validate.py`](tools/validate.py) is the checker CI runs on every pull request.
+
+## Glossary
+
+These terms stay exactly as written in every language:
+
+- Clan and unit names: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo,
+  Shinja, Zymeth, Grayback, and every other proper name.
+- Game terms: Yin, Yang, Rice and Water stay in the game's own
+  wording for that language; do not invent new resource names.
+- Port terms, translated once and then kept consistent per language:
+  System panel, Random spawn, Send Log, On/Off, Report a Bug.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision and
+  UnknuwProjects are never translated.
+
+Forms of address follow the speaker: elders and clan leaders are
+spoken to with respect in languages that mark it, and the Indonesian
+reference text shows where that matters.
 
 ## Contributors
 

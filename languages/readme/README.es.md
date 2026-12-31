@@ -84,7 +84,26 @@ Edita solo el texto después de ` = `. Mantén los marcadores como `%s`, `%d` y 
 
 Copia la carpeta `en/` y renombra la copia con el código de tu idioma (por ejemplo `ja/` para japonés). En la copia, pon `code` y `name` en la sección `[language]` de arriba y traduce el texto después de cada `=` en `[ui]`. Los marcadores `[game]` y `[subtitle]` pueden quedarse al principio: `!untranslated` ahí significa que esa zona aún no está traducida y el port muestra el texto original del juego del jugador. Para traducir también esa zona, sustituye los marcadores por las secciones `[game:<file>]` y `[subtitle:<folder>/<file>]`, con las mismas etiquetas que un pack completo, y pon esa zona en `complete` (traducción completa) en `[language]` e `index.txt`. Añade una línea para tu idioma en `index.txt` y abre un pull request, un idioma por solicitud. Un idioma nuevo del launcher también necesita una entrada de menú, que añadimos al fusionar la traducción.
 
-[`glossary.md`](../glossary.md) enumera los términos que deben quedarse como están, y [`tools/validate.py`](../tools/validate.py) es el comprobador que CI ejecuta en cada pull request.
+[`tools/validate.py`](../tools/validate.py) es el comprobador que CI ejecuta en cada pull request.
+
+## Glosario
+
+Estos términos se quedan tal como están escritos en todos los idiomas:
+
+- Nombres de clanes y unidades: Dragon, Lotus, Serpent, Wolf, Kenji,
+  Otomo, Shinja, Zymeth, Grayback y cualquier otro nombre propio.
+- Términos del juego: Yin, Yang, Arroz y Agua se quedan con las
+  palabras propias del juego en este idioma; no inventes nombres
+  nuevos para los recursos.
+- Términos del port, traducidos una vez y mantenidos de forma
+  coherente en cada idioma: Panel Sistema, Aparición aleatoria,
+  Enviar registro, Activado/Desactivado, Reportar un error.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision y
+  UnknuwProjects nunca se traducen.
+
+Las formas de tratamiento siguen a quien habla: a los ancianos y a
+los líderes de clan se les habla con respeto en los idiomas que lo
+marcan, y el texto de referencia en indonesio muestra dónde importa.
 
 ## Contribuidores
 

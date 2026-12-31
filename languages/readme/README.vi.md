@@ -85,7 +85,18 @@ Chỉ sửa văn bản sau ` = `. Giữ nguyên placeholder như `%s`, `%d` và 
 
 Sao chép thư mục `en/` và đổi tên bản sao theo mã ngôn ngữ của bạn (ví dụ `ja/` cho tiếng Nhật). Trong bản sao, đặt `code` và `name` ở section `[language]` trên cùng — `name` là tên ngôn ngữ bằng chính ngôn ngữ đó — rồi dịch văn bản sau mỗi `=` trong `[ui]`. Dấu `[game]` và `[subtitle]` có thể giữ nguyên cho tới khi văn bản game và phụ đề cũng được dịch; phần Định dạng pack ở trên giải thích ý nghĩa của chúng. Để hoàn thành pack, thay các dấu bằng các section từ một pack đầy đủ, dịch chúng, và đặt `ui`, `game` và `subtitle` thành `complete` trong `[language]` và `index.txt`. Thêm một dòng cho ngôn ngữ của bạn vào `index.txt`, rồi mở pull request, một ngôn ngữ mỗi yêu cầu. Ngôn ngữ launcher mới cũng cần mục menu, chúng tôi thêm khi bản dịch được gộp.
 
-[`glossary.md`](../glossary.md) liệt kê thuật ngữ phải giữ nguyên, và [`tools/validate.py`](../tools/validate.py) là trình kiểm tra CI chạy trên mỗi pull request.
+[`tools/validate.py`](../tools/validate.py) là trình kiểm tra CI chạy trên mỗi pull request.
+
+## Thuật ngữ
+
+Các thuật ngữ này giữ nguyên đúng như viết trong mọi ngôn ngữ:
+
+- Tên clan, đơn vị và nhân vật: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback và mọi tên riêng khác.
+- Thuật ngữ game: Yin và Yang giữ nguyên; với Rice và Water, dùng cách gọi của pack này, Gạo và Nước. Không tự đặt tên tài nguyên mới.
+- Thuật ngữ của port, dịch một lần rồi giữ nhất quán trong tiếng Việt: panel Hệ thống, Vị trí xuất phát ngẫu nhiên, Gửi log ngay, Bật/Tắt, Báo lỗi.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision và UnknuwProjects không bao giờ được dịch.
+
+Cách xưng hô theo người nói: nói với người lớn tuổi và thủ lĩnh clan bằng lời lẽ kính trọng, và văn bản tham chiếu tiếng Indonesia cho thấy chỗ nào điều đó quan trọng.
 
 ## Người đóng góp
 

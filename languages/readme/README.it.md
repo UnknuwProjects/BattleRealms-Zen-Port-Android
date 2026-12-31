@@ -84,7 +84,18 @@ Modifica solo il testo dopo ` = `. Mantieni segnaposto come `%s`, `%d` e `%1$s` 
 
 Copia la cartella `en/` e rinomina la copia con il codice della tua lingua (per esempio `ja/` per il giapponese). Nella copia imposta `code` e `name` nella sezione `[language]` in alto, poi traduci il testo dopo ogni `=` in `[ui]`. Per testo di gioco e sottotitoli puoi iniziare con `game = fallback-stock` e `subtitle = fallback-stock` in `[language]`, e con il marcatore `!untranslated fallback=stock-game` in `[game]` e `[subtitle]`: significa che quelle aree non hanno ancora una traduzione propria nel nuovo pack e il port mostra il testo originale dai file di gioco del giocatore. Quando un'area è finita, sostituisci il marcatore con le sue sezioni tradotte e segnala come `complete`. Aggiungi una riga per la tua lingua in `index.txt`, poi apri una pull request, una lingua per richiesta. Una nuova lingua del launcher ha bisogno anche di una voce di menu, che aggiungiamo quando la traduzione viene unita.
 
-[`glossary.md`](../glossary.md) elenca i termini che devono restare come sono, e [`tools/validate.py`](../tools/validate.py) è il controllo che la CI esegue su ogni pull request.
+[`tools/validate.py`](../tools/validate.py) è il controllo che la CI esegue su ogni pull request.
+
+## Glossario
+
+Questi termini restano sempre nella stessa forma:
+
+- Nomi di clan, unità e persone: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback e ogni altro nome proprio, così come sono.
+- Termini di gioco: Yin, Yang, Riso e Acqua mantengono la formulazione del gioco in italiano; non inventare nuovi nomi per le risorse.
+- Termini del port, tradotti una volta e poi uguali ovunque: pannello Sistema, Posizioni di partenza casuali, Invia log, Attivo/Disattivo, Segnala un bug.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision e UnknuwProjects non si traducono mai.
+
+Le forme di cortesia seguono chi parla: agli anziani e ai capi clan ci si rivolge con rispetto nelle lingue che lo segnano, e il testo di riferimento indonesiano mostra dove conta.
 
 ## Contributori
 

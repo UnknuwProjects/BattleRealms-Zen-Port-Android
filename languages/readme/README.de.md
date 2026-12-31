@@ -84,7 +84,18 @@ Bearbeite nur den Text nach ` = `. Lass Platzhalter wie `%s`, `%d` und `%1$s` ge
 
 Kopiere den Ordner `en/` und benenne die Kopie mit deinem Sprachcode um (zum Beispiel `ja/` für Japanisch). Setze in der Kopie `code` und `name` im Abschnitt `[language]` oben und übersetze den Text nach jedem `=` in `[ui]`. Für Spieltext und Untertitel kannst du mit `game = fallback-stock` und `subtitle = fallback-stock` in `[language]` sowie der Markierung `!untranslated fallback=stock-game` in `[game]` und `[subtitle]` beginnen: Das bedeutet, dass diese Bereiche im neuen Pack noch keine eigene Übersetzung haben und der Port den Originaltext aus den Spieldateien des Spielers zeigt. Ist ein Bereich fertig, ersetze die Markierung durch seine übersetzten Abschnitte und markiere ihn als `complete`. Füge eine Zeile für deine Sprache in `index.txt` hinzu und öffne einen Pull Request, eine Sprache pro Anfrage. Eine neue Launchersprache braucht auch einen Menüeintrag, den wir beim Merge der Übersetzung hinzufügen.
 
-[`glossary.md`](../glossary.md) listet Begriffe, die so bleiben müssen, und [`tools/validate.py`](../tools/validate.py) ist der Prüfer, den die CI bei jedem Pull Request laufen lässt.
+[`tools/validate.py`](../tools/validate.py) ist der Prüfer, den die CI bei jedem Pull Request laufen lässt.
+
+## Glossar
+
+Diese Begriffe bleiben immer in derselben Form:
+
+- Clan-, Einheiten- und Personennamen: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback und jeder andere Eigenname, genau so geschrieben.
+- Spielbegriffe: Yin, Yang, Reis und Wasser behalten die Formulierung des Spiels auf Deutsch; erfinde keine neuen Ressourcennamen.
+- Portbegriffe, einmal übersetzt und dann überall gleich: System-Panel, Zufällige Startpositionen, Log senden, An/Aus, Bug melden.
+- Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision und UnknuwProjects werden nie übersetzt.
+
+Anredeformen folgen dem Sprecher: Älteste und Clanführer werden in Sprachen, die das markieren, respektvoll angesprochen, und der indonesische Referenztext zeigt, wo das zählt.
 
 ## Beitragende
 

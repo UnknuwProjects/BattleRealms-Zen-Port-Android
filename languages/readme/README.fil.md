@@ -85,7 +85,18 @@ I-edit lang ang teksto pagkatapos ng ` = `. Panatilihin nang eksakto ang placeho
 
 Kopyahin ang folder na `en/` at palitan ang pangalan ng kopya ng code ng wika mo (halimbawa `ja/` para sa Japanese). Sa kopya, ilagay ang `code` at `name` sa section na `[language]` sa itaas — ang `name` ay pangalan ng wika sa sarili nitong wika — tapos isalin ang teksto pagkatapos ng bawat `=` sa `[ui]`. Puwedeng manatili ang marker na `[game]` at `[subtitle]` hanggang maisalin din ang teksto sa laro at subtitle; ipinaliliwanag ng bahaging Format ng pack sa itaas ang kahulugan ng mga ito. Para makumpleto ang pack, palitan ang mga marker ng mga section mula sa isang kumpletong pack, isalin ang mga ito, at ilagay ang `ui`, `game`, at `subtitle` sa `complete` sa `[language]` at `index.txt`. Magdagdag ng isang linya para sa wika mo sa `index.txt`, tapos magbukas ng pull request, isang wika bawat request. Kailangan din ng menu entry ang bagong launcher language, idadagdag namin pag na-merge ang salin.
 
-Inililista ng [`glossary.md`](../glossary.md) ang mga terminong dapat manatili, at ang [`tools/validate.py`](../tools/validate.py) ang checker na pinapatakbo ng CI sa bawat pull request.
+Ang [`tools/validate.py`](../tools/validate.py) ang checker na pinapatakbo ng CI sa bawat pull request.
+
+## Glosaryo
+
+Mananatiling eksakto ang mga terminong ito sa bawat wika:
+
+- Pangalan ng mga clan, unit, at tao: Dragon, Lotus, Serpent, Wolf, Kenji, Otomo, Shinja, Zymeth, Grayback, at lahat ng iba pang proper name.
+- Termino sa laro: mananatili ang Yin at Yang; para sa Rice at Water, gamitin ang salita ng pack na ito, Bigas at Tubig. Huwag mag-imbento ng bagong pangalan ng resource.
+- Termino ng port, isinalin nang minsan at panatilihing pareho sa Filipino: System panel, Random na panimulang posisyon, Ipadala ang Log Ngayon, Naka-on/Naka-off, Mag-ulat ng Bug.
+- Hindi kailanman isinasalin ang Multiplayer, Skirmish, LAN, Steam, GitHub, APKVision, at UnknuwProjects.
+
+Sumusunod ang pananalita sa nagsasalita: magalang ang pakikipag-usap sa nakatatanda at pinuno ng clan (may po), at ipinapakita ng Indonesian reference text kung saan ito mahalaga.
 
 ## Mga nag-ambag
 
