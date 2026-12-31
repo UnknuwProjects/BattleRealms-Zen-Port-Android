@@ -67,6 +67,14 @@ FPS del registro del dispositivo (236 muestras; rango sin picos de carga).
 
 [Ayúdanos a completar la lista de rendimiento por dispositivo](../../../../issues/new?template=upload-device-log.yml): sube tu registro, leemos desde el modelo de tu teléfono hasta sus FPS y lo añadimos a la lista de dispositivos probados.
 
+## Traducciones
+
+Todo el texto del port vive en [languages](../../languages/): un archivo por
+idioma con el lanzador, el panel, el texto del juego y los
+subtítulos. Corrige una traducción o añade un idioma con un pull
+request; los traductores reciben crédito en la
+[guía de idiomas](../../languages/README.md) y en las notas de versión.
+
 ## Créditos
 
 - Base de recompilación: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)

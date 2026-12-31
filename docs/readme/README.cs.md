@@ -62,6 +62,14 @@ FPS z protokolu zařízení (236 vzorků; rozsah bez špiček načítání).
 
 [Pomozte nám naplnit seznam výkonu zařízení](../../../../issues/new?template=upload-device-log.yml) — nahrajte log, přečteme vše od modelu telefonu po FPS a přidáme ho do seznamu otestovaných zařízení.
 
+## Překlady
+
+Veškerý text portu je v [languages](../../languages/) — jeden soubor pro každý
+jazyk, zahrnující launcher, panel, text ve hře i titulky. Opravte
+překlad nebo přidejte nový jazyk přes pull request; překladatelé
+jsou uvedeni v [jazykovém průvodci](../../languages/README.md) a v poznámkách
+k vydání.
+
 ## Poděkování
 
 - Základ rekompilace: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)

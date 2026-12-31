@@ -66,6 +66,14 @@ FPS aus dem Geräteprotokoll (236 Messwerte; Bereich ohne Lade-Spitzen).
 
 [Hilf uns, die Geräte-Performance-Liste zu füllen](../../../../issues/new?template=upload-device-log.yml) — lade dein Log hoch, wir lesen vom Handymodell bis zu den FPS alles aus und tragen es in die Liste getesteter Geräte ein.
 
+## Übersetzungen
+
+Der gesamte Text des Ports liegt in [languages](../../languages/) — eine Datei
+pro Sprache für Launcher, Panel, Spieltext und Untertitel.
+Korrigiere eine Übersetzung oder füge per Pull Request eine neue
+Sprache hinzu; Übersetzer werden in der
+[Sprachanleitung](../../languages/README.md) und den Versionshinweisen genannt.
+
 ## Credits
 
 - Rekompilierungsbasis: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)

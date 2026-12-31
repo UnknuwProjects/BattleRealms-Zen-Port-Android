@@ -67,6 +67,14 @@ FPS từ nhật ký thiết bị (236 mẫu; khoảng đã loại bỏ đột bi
 
 [Hãy giúp chúng tôi điền danh sách hiệu năng thiết bị](../../../../issues/new?template=upload-device-log.yml) — tải lên log của bạn, chúng tôi đọc từ mẫu điện thoại đến FPS và thêm vào danh sách thiết bị đã kiểm tra.
 
+## Bản dịch
+
+Toàn bộ văn bản của bản port nằm trong [languages](../../languages/) — một tệp
+cho mỗi ngôn ngữ, gồm launcher, bảng điều khiển, văn bản trong
+game và phụ đề. Sửa bản dịch hoặc thêm ngôn ngữ mới bằng pull
+request; người dịch được ghi công trong
+[hướng dẫn ngôn ngữ](../../languages/README.md) và ghi chú phát hành.
+
 ## Ghi công
 
 - Nền tảng biên dịch lại: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)

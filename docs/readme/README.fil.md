@@ -66,6 +66,14 @@ FPS mula sa log ng device (236 sample; saklaw na tinanggal ang loading spikes).
 
 [Tulungan kaming punan ang listahan ng performance ng device](../../../../issues/new?template=upload-device-log.yml) — i-upload ang log mo, babasahin namin mula modelo ng phone mo hanggang FPS nito at idadagdag sa listahan ng nasubok na device.
 
+## Mga Salin
+
+Nasa [languages](../../languages/) ang lahat ng teksto ng port — isang file
+bawat wika para sa launcher, panel, teksto sa laro, at subtitle.
+Ayusin ang salin o magdagdag ng bagong wika sa pamamagitan ng pull
+request; kinikilala ang mga tagasalin sa
+[gabay sa wika](../../languages/README.md) at sa release notes.
+
 ## Mga Credit
 
 - Base ng recompilation: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)

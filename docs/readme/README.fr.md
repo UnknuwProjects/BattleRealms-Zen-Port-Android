@@ -67,6 +67,14 @@ FPS du journal de l’appareil (236 échantillons ; plage sans pics de chargemen
 
 [Aidez-nous à compléter la liste de performances par appareil ](../../../../issues/new?template=upload-device-log.yml): envoyez votre log, nous lisons du modèle de votre téléphone à ses FPS et l'ajoutons à la liste des appareils testés.
 
+## Traductions
+
+Tout le texte du port se trouve dans [languages](../../languages/) — un fichier
+par langue couvrant le lanceur, le panneau, le texte en jeu et les
+sous-titres. Corrigez une traduction ou ajoutez une langue via une
+pull request ; les traducteurs sont crédités dans le
+[guide des langues](../../languages/README.md) et les notes de version.
+
 ## Crédits
 
 - Base de recompilation : [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)

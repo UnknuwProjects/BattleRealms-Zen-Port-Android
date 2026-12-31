@@ -63,6 +63,14 @@ FPS z dziennika urządzenia (236 próbek; zakres bez skoków ładowania).
 
 [Pomóż nam uzupełnić listę wydajności urządzeń](../../../../issues/new?template=upload-device-log.yml) — prześlij log, odczytamy wszystko od modelu telefonu po FPS i dodamy go do listy przetestowanych urządzeń.
 
+## Tłumaczenia
+
+Cały tekst portu znajduje się w [languages](../../languages/) — jeden plik na
+język, obejmujący launcher, panel, tekst w grze i napisy. Popraw
+tłumaczenie lub dodaj nowy język przez pull request; tłumacze są
+wymieniani w [przewodniku językowym](../../languages/README.md) i informacjach
+o wydaniu.
+
 ## Podziękowania
 
 - Baza rekompilacji: [eendor](https://github.com/eendor) — [Ko-fi](https://ko-fi.com/X0E22BZ8QV)
