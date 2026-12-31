@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0">Tujuh tahun jauh dari tanah itu telah mengubahnya.  Saat dia bicara, dia selalu didengar, dan ke mana dia berjalan, rakyat mengikutinya.</string>
+    <string name="e0001" id="1" flag="0">-- "Kembalinya Dragon," dari "Kulit Serpent: Sejarah Klan"</string>
+    <string name="e0002" id="10" flag="0">Kamu akan lebih berguna bagiku, Otomo, jika kamu orang yang kejam.</string>
+    <string name="e0003" id="11" flag="0">-- Lord Oja</string>
+    <string name="e0004" id="20" flag="0">Menunduk pada anak itu? Tak akan pernah!</string>
+    <string name="e0005" id="21" flag="0">-- Shinja, Kapten Pengawal Serpent</string>
+    <string name="e0006" id="30" flag="0">Negeri kami subur, kaya dan baik.  Klan Serpent sungguh diberkati.</string>
+    <string name="e0007" id="31" flag="0">-- Otomo</string>
+    <string name="e0008" id="40" flag="0">Pelayan, tuan, lalu pelayan lagi - ah, begitulah jalannya kehidupan.</string>
+    <string name="e0009" id="41" flag="0">-- Shinja</string>
+    <string name="e0010" id="50" flag="0">Astaga - orang itu mati!  Apa game ini tidak punya aturan?</string>
+    <string name="e0011" id="51" flag="0">-- Lady Oja di Turnamen Wolfball</string>
+    <string name="e0012" id="60" flag="0">Kapan dan bagaimana penyihir Lotus datang ke negeri ini adalah misteri besar.  Tapi begitu mereka di sini, mereka ada di mana-mana, berbisik di telinga bangsawan Serpent yang paling tak penting sekalipun.</string>
+    <string name="e0013" id="61" flag="0">-- "The Wizards" dari "Serpent's Skin"</string>
+    <string name="e0014" id="71" flag="0">Kuda?  Kuda?  Tentu saja, tentu saja!</string>
+    <string name="e0015" id="72" flag="0">-- Garrin, kepala kandang kuda Lord Oja</string>
+    <string name="e0016" id="80" flag="0">Jika penambang bisa menghindari cambuk kita, kita belum mempekerjakan mereka cukup keras.</string>
+    <string name="e0017" id="81" flag="0">-- Shinja</string>
+    <string name="e0018" id="90" flag="0">Minum, menari, dan gadis-gadis manis di Swan's Pool - apa lagi yang ada dalam hidup?</string>
+    <string name="e0019" id="91" flag="0">-- Kazan</string>
+    <string name="e0020" id="100" flag="0">Jauhi Dragon's Spire, anak-anak.  Tidak ada apa-apa selain kematian di atas sana.</string>
+    <string name="e0021" id="101" flag="0">-- Grayback, Penguasa Klan Wolf</string>
+    <string name="e0022" id="110" flag="0">Dataran tinggi itu, di samping sungai - di sanalah kita akan membangun Serpentholm.</string>
+    <string name="e0023" id="111" flag="0">-- Tarrant yang Muda</string>
+    <string name="e0024" id="120" flag="0">Wolf adalah budak yang buruk, seperti yang cepat disadari Lotus - mereka terlalu ingin tahu.</string>
+    <string name="e0025" id="121" flag="0">"The Miners," dari "Serpent's Skin"</string>
+    <string name="e0026" id="130" flag="0">Jika dewa kita membutuhkan semua batu cantik ini, kenapa dia menguburnya begitu dalam?</string>
+    <string name="e0027" id="131" flag="0">-- Ucapan Penambang Wolf</string>
+    <string name="e0028" id="140" flag="0">Halus, rapuh, selalu penurut dan menjilat - siapa sangka mereka ancaman? Hanya ketika kapal-kapal Armada Besar membusuk di pantai timur dan sihir busuk mencemari pasir, sifat asli mereka terungkap.</string>
+    <string name="e0029" id="141" flag="0">-- "The Wizards," dari "Serpent's Skin"</string>
+    <string name="e0030" id="150" flag="0">Jika Pohon menghendakinya, aku akan menghabiskan seumur hidup melayani atasanku.  Untungnya, aku tidak punya atasan.</string>
+    <string name="e0031" id="151" flag="0">-- Zymeth, Penyihir Agung</string>
+    <string name="e0032" id="160" flag="0">Hati-hati bicara denganku, Otomo, atau kamu bisa membangunkan Dragon.</string>
+    <string name="e0033" id="161" flag="0">-- Lord Oja</string>
+    <string name="e0034" id="170" flag="0">Para pengecut dan lemah sudah pergi sekarang.</string>
+    <string name="e0035" id="171" flag="0">-- Shinja</string>
+    <string name="e0036" id="180" flag="0">Dia lebih tenang daripada ayahnya, diam bahkan saat marah.  Mata kecil dan bibir tipis ciri garis keturunan Oja telah hilang.  Dia adalah Tarrant yang terlahir kembali.</string>
+    <string name="e0037" id="181" flag="0">-- "The Dragon's Return," dari Serpent's Skin</string>
+    <string name="e0038" id="190" flag="0">Monk celaka dan perang terkutuk mereka - kacau sekali!  Apa pun akan kuberikan untuk menyingkirkan mereka!</string>
+    <string name="e0039" id="191" flag="0">-- Lord Oja</string>
+    <string name="e0040" id="200" flag="0">Ninja celaka dan perang terkutuk mereka - kacau sekali!  Apa pun akan kuberikan untuk menyingkirkan mereka!</string>
+    <string name="e0041" id="201" flag="0">-- Lord Oja</string>
+    <string name="e0042" id="210" flag="0">Seorang Oja memimpin pasukan?  Kali ini, kita akan menghabisi mereka!</string>
+    <string name="e0043" id="211" flag="0">-- Zymeth</string>
+    <string name="e0044" id="220" flag="0">Biarkan para penyihir memiliki dataran tinggi. Mereka boleh meremehkan kita sesuka mereka, asal mereka ingat siapa tuan mereka.</string>
+    <string name="e0045" id="221" flag="0">-- Shinja</string>
+    <string name="e0046" id="1010" flag="0">Anak-anakku, anak-anakku...betapa miripnya denganku.</string>
+    <string name="e0047" id="1011" flag="0">-- Lord Oja</string>
+    <string name="e0048" id="1020" flag="0">Buktikan dirimu, Putra Serpent.</string>
+    <string name="e0049" id="1021" flag="0">-- Shinja, Kapten Pengawal Serpent</string>
+    <string name="e0050" id="1030" flag="0">Negeri kami subur, kaya dan baik.  Klan Serpent sungguh diberkati.</string>
+    <string name="e0051" id="1031" flag="0">-- Otomo</string>
+    <string name="e0052" id="1040" flag="0">Pelayan, tuan, lalu pelayan lagi - ah, begitulah jalannya kehidupan.</string>
+    <string name="e0053" id="1041" flag="0">-- Shinja</string>
+    <string name="e0054" id="1050" flag="0">Aku tidak mau berurusan dengan orang-orang Wolf yang kasar itu.</string>
+    <string name="e0055" id="1051" flag="0">-- Lord Oja</string>
+    <string name="e0056" id="1060" flag="0">Lembut, rapuh, selalu penurut dan menjilat - siapa sangka mereka ancaman?</string>
+    <string name="e0057" id="1061" flag="0">-- "The Wizards" dari "Serpent's Skin"</string>
+    <string name="e0058" id="1071" flag="0">Pegang tanganku, cantik.  Tidak ada lagi orang tak bersalah di tanah ini.</string>
+    <string name="e0059" id="1072" flag="0">-- Vetkin</string>
+    <string name="e0060" id="1080" flag="0">Jika penambang bisa menghindari cambuk kita, kita belum mempekerjakan mereka cukup keras.</string>
+    <string name="e0061" id="1081" flag="0">-- Shinja</string>
+    <string name="e0062" id="1090" flag="0">Seni percakapan tidak mudah dikuasai pria.</string>
+    <string name="e0063" id="1091" flag="0">-- pepatah Geisha</string>
+    <string name="e0064" id="1110" flag="0">Kastel, kuda, dan baja - kekuatan Serpent!</string>
+    <string name="e0065" id="1111" flag="0">-- Otomo</string>
+    <string name="e0066" id="1120" flag="0">Wolf adalah budak yang buruk, seperti yang cepat disadari Lotus - mereka terlalu ingin tahu.</string>
+    <string name="e0067" id="1121" flag="0">"The Miners," dari "Serpent's Skin"</string>
+    <string name="e0068" id="1130" flag="0">Jika dewa kita membutuhkan semua batu cantik ini, kenapa dia menguburnya begitu dalam?</string>
+    <string name="e0069" id="1131" flag="0">-- Ucapan Penambang Wolf</string>
+    <string name="e0070" id="1140" flag="0">Tarrant menghancurkan dunia karena dia takut. Aku akan membangun Armada Besar karena aku tidak takut.</string>
+    <string name="e0071" id="1141" flag="0">-- Lord Oja</string>
+    <string name="e0072" id="1150" flag="0">Serpent memiliki lembah, dan Lotus memiliki dataran tinggi. Apakah kita kurang layak? Berikan kami tanah kami sendiri!</string>
+    <string name="e0073" id="1151" flag="0">-- Grayback</string>
+    <string name="e0074" id="1160" flag="0">Aku bisa bersabar.  Kalian semua akan datang padaku pada akhirnya.</string>
+    <string name="e0075" id="1161" flag="0">-- The Necromancer</string>
+    <string name="e0076" id="1170" flag="0">Lebih baik tidak ada klan sama sekali daripada klan yang diinginkan Kenji!</string>
+    <string name="e0077" id="1171" flag="0">-- Otomo</string>
+    <string name="e0078" id="1180" flag="0">Ia ayahnya yang terlahir kembali.</string>
+    <string name="e0079" id="1181" flag="0">-- "Kembalinya Serpent," dari Kulit Serpent</string>
+    <string name="e0080" id="1190" flag="0">Monk celaka dan perang terkutuk mereka - kacau sekali!  Apa pun akan kuberikan untuk menyingkirkan mereka!</string>
+    <string name="e0081" id="1191" flag="0">-- Lord Oja</string>
+    <string name="e0082" id="1200" flag="0">Ninja celaka dan perang terkutuk mereka - kacau sekali!  Apa pun akan kuberikan untuk menyingkirkan mereka!</string>
+    <string name="e0083" id="1201" flag="0">-- Lord Oja</string>
+    <string name="e0084" id="1210" flag="0">Ceria namun pekerja keras, mereka bangsa yang bangga - terlalu bangga untuk melayani tuan mana pun lama-lama.</string>
+    <string name="e0085" id="1211" flag="0">-- "The Miners," dari Serpent's Skin</string>
+    <string name="e0086" id="1220" flag="0">Angkat senjata, saudara-saudara!  Kita takkan jadi budak Serpent lagi!</string>
+    <string name="e0087" id="1221" flag="0">-- Grayback</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0">&lt;PlayerName&gt; kalah dalam pertempuran!</string>
+    <string name="e0001" id="1" flag="0">Perjuangan bertahan hidup &lt;PlayerName&gt; telah berakhir.</string>
+    <string name="e0002" id="2" flag="0">Perang telah menelan korban lain - &lt;PlayerName&gt; sudah tiada.</string>
+    <string name="e0003" id="3" flag="0">Pasukan &lt;PlayerName&gt; telah dibersihkan.</string>
+    <string name="e0004" id="4" flag="0">Pasukan &lt;PlayerName&gt; telah dihancurkan!</string>
+    <string name="e0005" id="5" flag="0">Kamu kalah!</string>
+    <string name="e0006" id="6" flag="0">Kamu kalah!</string>
+    <string name="e0007" id="7" flag="0">Pasukanmu telah dimusnahkan!</string>
+    <string name="e0008" id="8" flag="0">Klanmu telah jatuh ke tangan musuh.</string>
+    <string name="e0009" id="9" flag="0">PERMAINAN SELESAI</string>
+    <string name="e0010" id="10" flag="0">Pasukan &lt;PlayerName&gt; telah menaklukkan semuanya!</string>
+    <string name="e0011" id="11" flag="0">Tak ada yang tersisa menentang kekuatan &lt;PlayerName&gt;!</string>
+    <string name="e0012" id="12" flag="0">Pasukan &lt;PlayerName&gt; adalah pemenangnya!</string>
+    <string name="e0013" id="13" flag="0">&lt;PlayerName&gt; telah membersihkan semua musuh dari tanah ini.</string>
+    <string name="e0014" id="14" flag="0">Berkah kemenangan milik &lt;PlayerName&gt;!</string>
+    <string name="e0015" id="15" flag="0">Pasukanmu menang dalam pertempuran!</string>
+    <string name="e0016" id="16" flag="0">Kamu telah menghancurkan lawan!</string>
+    <string name="e0017" id="17" flag="0">Kehormatan kemenangan adalah milikmu!</string>
+    <string name="e0018" id="18" flag="0">Bergembiralah! &lt;PlayerName&gt; kini berkuasa tertinggi!</string>
+    <string name="e0019" id="19" flag="0">KAMU MENANG!</string>
+    <string name="e0020" id="20" flag="0">Hancurkan bangunan ini?</string>
+    <string name="e0021" id="21" flag="0">Menunggu pemain lain...</string>
+    <string name="e0022" id="22" flag="0">Kamu adalah pemain</string>
+    <string name="e0023" id="23" flag="0">di tim</string>
+    <string name="e0024" id="24" flag="0">Kemajuan Petani</string>
+    <string name="e0025" id="25" flag="0">Kirim ke:</string>
+    <string name="e0026" id="26" flag="0">Sekutu</string>
+    <string name="e0027" id="27" flag="0">Semua</string>
+    <string name="e0028" id="28" flag="0">Game Dijeda</string>
+    <string name="e0029" id="29" flag="0">Masukkan CD Battle Realms.</string>
+    <string name="e0030" id="30" flag="0">Suara obrolan</string>
+    <string name="e0031" id="31" flag="0">Air tidak cukup untuk melatih unit</string>
+    <string name="e0032" id="32" flag="0">Beras tidak cukup untuk melatih unit</string>
+    <string name="e0033" id="33" flag="0">Bangunan selesai</string>
+</resources>

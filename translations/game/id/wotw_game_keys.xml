@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0"></string>
+    <string name="e0001" id="1" flag="0">Kontrol Permainan</string>
+    <string name="e0002" id="2" flag="0">OK</string>
+    <string name="e0003" id="3" flag="0">Batal</string>
+    <string name="e0004" id="4" flag="0">Terapkan</string>
+    <string name="e0005" id="5" flag="0">Atur Ulang</string>
+    <string name="e0006" id="6" flag="0">Grup Hotkey</string>
+    <string name="e0007" id="7" flag="0">Hotkey</string>
+    <string name="e0008" id="900" flag="0">Perintah Unit</string>
+    <string name="e0009" id="901" flag="0">Perintah Game</string>
+    <string name="e0010" id="902" flag="0">Perintah Antarmuka</string>
+    <string name="e0011" id="903" flag="0">Perintah Bangunan</string>
+    <string name="e0012" id="904" flag="0">Perintah Grup</string>
+    <string name="e0013" id="1000" flag="0">Alihkan battle gear</string>
+    <string name="e0014" id="1001" flag="0">Pertempuran di sini</string>
+    <string name="e0015" id="1002" flag="0">Turunkan unit</string>
+    <string name="e0016" id="1003" flag="0">Berganti peringatan kebakaran bangunan</string>
+    <string name="e0017" id="1004" flag="0">Serangan paksa tanah, unit, bangunan, objek</string>
+    <string name="e0018" id="1005" flag="0">Jaga lokasi, bangunan, atau unit</string>
+    <string name="e0019" id="1006" flag="0">Putar melalui pondok petani</string>
+    <string name="e0020" id="1007" flag="0">Putar petani yang menganggur</string>
+    <string name="e0021" id="1008" flag="0">Lihat di sini</string>
+    <string name="e0022" id="1009" flag="0">Putar melalui peringatan pertempuran</string>
+    <string name="e0023" id="1010" flag="0">Bertahan di tempat</string>
+    <string name="e0024" id="1011" flag="0">Tidak menyerang, kecuali diserang</string>
+    <string name="e0025" id="1012" flag="0">Jeda game</string>
+    <string name="e0026" id="1013" flag="0">Alihkan kursor perbaikan untuk petani</string>
+    <string name="e0027" id="1014" flag="0">Hentikan unit</string>
+    <string name="e0028" id="1015" flag="0">Pohon teknologi</string>
+    <string name="e0029" id="1016" flag="0">Alihkan kursor air beras untuk petani</string>
+    <string name="e0030" id="1017" flag="0">Tetapkan grup 1</string>
+    <string name="e0031" id="1018" flag="0">Tetapkan grup 2</string>
+    <string name="e0032" id="1019" flag="0">Tetapkan grup 3</string>
+    <string name="e0033" id="1020" flag="0">Tetapkan grup 4</string>
+    <string name="e0034" id="1021" flag="0">Tetapkan grup 5</string>
+    <string name="e0035" id="1022" flag="0">Tetapkan grup 6</string>
+    <string name="e0036" id="1023" flag="0">Tetapkan grup 7</string>
+    <string name="e0037" id="1024" flag="0">Tetapkan grup 8</string>
+    <string name="e0038" id="1025" flag="0">Tetapkan grup 9</string>
+    <string name="e0039" id="1026" flag="0">Pilih grup 1</string>
+    <string name="e0040" id="1027" flag="0">Pilih grup 2</string>
+    <string name="e0041" id="1028" flag="0">Pilih grup 3</string>
+    <string name="e0042" id="1029" flag="0">Pilih grup 4</string>
+    <string name="e0043" id="1030" flag="0">Pilih grup 5</string>
+    <string name="e0044" id="1031" flag="0">Pilih grup 6</string>
+    <string name="e0045" id="1032" flag="0">Pilih grup 7</string>
+    <string name="e0046" id="1033" flag="0">Pilih grup 8</string>
+    <string name="e0047" id="1034" flag="0">Pilih grup 9</string>
+    <string name="e0048" id="1035" flag="0">Pilih dan pindah ke grup 1</string>
+    <string name="e0049" id="1036" flag="0">Pilih dan pindah ke grup 2</string>
+    <string name="e0050" id="1037" flag="0">Pilih dan pindah ke grup 3</string>
+    <string name="e0051" id="1038" flag="0">Pilih dan pindah ke grup 4</string>
+    <string name="e0052" id="1039" flag="0">Pilih dan pindah ke grup 5</string>
+    <string name="e0053" id="1040" flag="0">Pilih dan pindah ke grup 6</string>
+    <string name="e0054" id="1041" flag="0">Pilih dan pindah ke grup 7</string>
+    <string name="e0055" id="1042" flag="0">Pilih dan pindah ke grup 8</string>
+    <string name="e0056" id="1043" flag="0">Pilih dan pindah ke grup 9</string>
+    <string name="e0057" id="1044" flag="0">Tambahkan unit terpilih ke grup 1</string>
+    <string name="e0058" id="1045" flag="0">Tambah unit terpilih ke grup 2</string>
+    <string name="e0059" id="1046" flag="0">Tambahkan unit terpilih ke grup 3</string>
+    <string name="e0060" id="1047" flag="0">Tambahkan unit terpilih ke grup 4</string>
+    <string name="e0061" id="1048" flag="0">Tambahkan unit terpilih ke grup 5</string>
+    <string name="e0062" id="1049" flag="0">Tambahkan unit terpilih ke grup 6</string>
+    <string name="e0063" id="1050" flag="0">Tambahkan unit terpilih ke grup 7</string>
+    <string name="e0064" id="1051" flag="0">Tambah unit terpilih ke grup 8</string>
+    <string name="e0065" id="1052" flag="0">Tambahkan unit terpilih ke grup 9</string>
+    <string name="e0066" id="1053" flag="0">Kosongkan grup unit terpilih</string>
+    <string name="e0067" id="1054" flag="0">Atur penanda lokasi 1</string>
+    <string name="e0068" id="1055" flag="0">Atur penanda lokasi 2</string>
+    <string name="e0069" id="1056" flag="0">Atur penanda lokasi 3</string>
+    <string name="e0070" id="1057" flag="0">Atur penanda lokasi 4</string>
+    <string name="e0071" id="1058" flag="0">Atur penanda lokasi 5</string>
+    <string name="e0072" id="1059" flag="0">Ke penanda lokasi 1</string>
+    <string name="e0073" id="1060" flag="0">Ke penanda lokasi 2</string>
+    <string name="e0074" id="1061" flag="0">Ke penanda lokasi 3</string>
+    <string name="e0075" id="1062" flag="0">Ke penanda lokasi 4</string>
+    <string name="e0076" id="1063" flag="0">Ke penanda lokasi 5</string>
+    <string name="e0077" id="1064" flag="0">Simpan cepat</string>
+    <string name="e0078" id="1065" flag="0">Muat cepat</string>
+    <string name="e0079" id="1066" flag="0">Naikkan volume</string>
+    <string name="e0080" id="1067" flag="0">Kecilkan volume</string>
+    <string name="e0081" id="1068" flag="0">Putar trek musik berikutnya</string>
+    <string name="e0082" id="1069" flag="0">Putar trek musik sebelumnya</string>
+    <string name="e0083" id="1070" flag="0">Mulai chat</string>
+    <string name="e0084" id="1071" flag="0">Buka menu opsi dalam game</string>
+    <string name="e0085" id="1072" flag="0">Berpindah antar lokasi pesan terbaru</string>
+    <string name="e0086" id="1073" flag="0">Ke objek terpilih</string>
+    <string name="e0087" id="1074" flag="0">Gulir layar ke kiri</string>
+    <string name="e0088" id="1075" flag="0">Geser layar ke kanan</string>
+    <string name="e0089" id="1076" flag="0">Geser layar ke atas</string>
+    <string name="e0090" id="1077" flag="0">Gulir layar ke bawah</string>
+    <string name="e0091" id="1078" flag="0">Alihkan opsi chat</string>
+    <string name="e0092" id="1079" flag="0">Kunci kamera pada unit</string>
+    <string name="e0093" id="1080" flag="0">Aktif/nonaktifkan pembuatan petani</string>
+    <string name="e0094" id="1081" flag="0">Hancurkan bangunan</string>
+    <string name="e0095" id="1082" flag="0">Beli teknik 1</string>
+    <string name="e0096" id="1083" flag="0">Beli teknik 2</string>
+    <string name="e0097" id="1084" flag="0">Beli teknik 3</string>
+    <string name="e0098" id="1085" flag="0">Batalkan pelatihan</string>
+    <string name="e0099" id="1086" flag="0">Batalkan penempatan bangunan</string>
+    <string name="e0100" id="1087" flag="0">Pilih semua unit di layar</string>
+    <string name="e0101" id="1088" flag="0">Atur penanda lokasi 6</string>
+    <string name="e0102" id="1089" flag="0">Atur penanda lokasi 7</string>
+    <string name="e0103" id="1090" flag="0">Atur penanda lokasi 8</string>
+    <string name="e0104" id="1091" flag="0">Atur penanda lokasi 9</string>
+    <string name="e0105" id="1092" flag="0">Ke penanda lokasi 6</string>
+    <string name="e0106" id="1093" flag="0">Ke penanda lokasi 7</string>
+    <string name="e0107" id="1094" flag="0">Ke penanda lokasi 8</string>
+    <string name="e0108" id="1095" flag="0">Ke penanda lokasi 9</string>
+    <string name="e0109" id="1096" flag="0">Gunakan perlengkapan perang untuk unit 1</string>
+    <string name="e0110" id="1097" flag="0">Gunakan perlengkapan tempur unit 2</string>
+    <string name="e0111" id="1098" flag="0">Gunakan battle gear untuk unit 3</string>
+    <string name="e0112" id="1099" flag="0">Pakai battle gear untuk unit 4</string>
+    <string name="e0113" id="1100" flag="0">Gunakan battle gear untuk unit 5</string>
+    <string name="e0114" id="1101" flag="0">Pakai perlengkapan tempur unit 6</string>
+    <string name="e0115" id="1102" flag="0">Gunakan perlengkapan perang untuk unit 7</string>
+    <string name="e0116" id="1103" flag="0">Gunakan perlengkapan tempur unit 8</string>
+    <string name="e0117" id="1104" flag="0">Atur patroli</string>
+    <string name="e0118" id="1105" flag="0">Gulir ke potret unit sebelumnya</string>
+    <string name="e0119" id="1106" flag="0">Gulir ke potret unit berikutnya</string>
+    <string name="e0120" id="1107" flag="0">Pilih semua unit tempur di layar</string>
+    <string name="e0121" id="1108" flag="0">Pilih semua petani menganggur</string>
+    <string name="e0122" id="2000" flag="0">Bangun Pondok Alkemis Dragon</string>
+    <string name="e0123" id="2001" flag="0">Bangun Pemandian Dragon</string>
+    <string name="e0124" id="2002" flag="0">Bangun Dojo Dragon</string>
+    <string name="e0125" id="2003" flag="0">Bangun Monumen Naga Dragon</string>
+    <string name="e0126" id="2004" flag="0">Bangun Pabrik Kembang Api Dragon</string>
+    <string name="e0127" id="2005" flag="0">Bangun Benteng Dragon</string>
+    <string name="e0128" id="2006" flag="0">Bangun Pondok Petani Dragon</string>
+    <string name="e0129" id="2007" flag="0">Bangun Kuil Dragon</string>
+    <string name="e0130" id="2008" flag="0">Bangun Kandang Kuda Dragon</string>
+    <string name="e0131" id="2009" flag="0">Bangun Lapangan Panahan Dragon</string>
+    <string name="e0132" id="2010" flag="0">Bangun Alun-alun Kota Dragon</string>
+    <string name="e0133" id="2011" flag="0">Bangun Menara Pengawas Dragon</string>
+    <string name="e0134" id="2012" flag="0">Bangun Sumur Dragon</string>
+    <string name="e0135" id="2025" flag="0">Bangun Pondok Alkemis Serpent</string>
+    <string name="e0136" id="2026" flag="0">Bangun Pemandian Serpent</string>
+    <string name="e0137" id="2027" flag="0">Bangun Benteng Serpent</string>
+    <string name="e0138" id="2028" flag="0">Bangun Bengkel Logam Serpent</string>
+    <string name="e0139" id="2029" flag="0">Bangun Takhta Necromancer Serpent</string>
+    <string name="e0140" id="2030" flag="0">Bangun Pondok Petani Serpent</string>
+    <string name="e0141" id="2031" flag="0">Bangun Perkumpulan Penembak Jitu Serpent</string>
+    <string name="e0142" id="2032" flag="0">Bangun Kandang Kuda Serpent</string>
+    <string name="e0143" id="2033" flag="0">Bangun Kedai Serpent</string>
+    <string name="e0144" id="2034" flag="0">Bangun Serikat Pencuri Serpent</string>
+    <string name="e0145" id="2035" flag="0">Bangun Alun-alun Kota Serpent</string>
+    <string name="e0146" id="2036" flag="0">Bangun Menara Pengawas Serpent</string>
+    <string name="e0147" id="2037" flag="0">Bangun Sumur Serpent</string>
+    <string name="e0148" id="2050" flag="0">Bangun Kandang Burung Lotus</string>
+    <string name="e0149" id="2051" flag="0">Bangun Taman Pedang Lotus</string>
+    <string name="e0150" id="2052" flag="0">Bangun Makam Lotus</string>
+    <string name="e0151" id="2053" flag="0">Bangun Bengkel Tempa Lotus</string>
+    <string name="e0152" id="2054" flag="0">Bangun Benteng Lotus</string>
+    <string name="e0153" id="2055" flag="0">Bangun Pondok Petani Lotus</string>
+    <string name="e0154" id="2056" flag="0">Bangun Kandang Kuda Lotus</string>
+    <string name="e0155" id="2057" flag="0">Bangun Alun-alun Kota Lotus</string>
+    <string name="e0156" id="2058" flag="0">Bangun Lapangan Latihan Lotus</string>
+    <string name="e0157" id="2059" flag="0">Bangun Menara Warlock Lotus</string>
+    <string name="e0158" id="2060" flag="0">Bangun Menara Pengawas Lotus</string>
+    <string name="e0159" id="2061" flag="0">Bangun Sumur Lotus</string>
+    <string name="e0160" id="2075" flag="0">Bangun Lapangan Balistik Wolf</string>
+    <string name="e0161" id="2076" flag="0">Bangun Tugu Batu Wolf</string>
+    <string name="e0162" id="2077" flag="0">Bangun Arena Tarung Wolf</string>
+    <string name="e0163" id="2078" flag="0">Bangun Benteng Wolf</string>
+    <string name="e0164" id="2079" flag="0">Bangun Pondok Petani Wolf</string>
+    <string name="e0165" id="2080" flag="0">Bangun Tambang Batu Wolf</string>
+    <string name="e0166" id="2081" flag="0">Bangun Shalery Wolf</string>
+    <string name="e0167" id="2082" flag="0">Bangun Alun-alun Kota Wolf</string>
+    <string name="e0168" id="2083" flag="0">Bangun Taman Vitalitas Wolf</string>
+    <string name="e0169" id="2084" flag="0">Bangun Menara Pengawas Wolf</string>
+    <string name="e0170" id="2085" flag="0">Bangun Sumur Wolf</string>
+    <string name="e0171" id="2086" flag="0">Bangun Sarang Serigala Wolf</string>
+</resources>

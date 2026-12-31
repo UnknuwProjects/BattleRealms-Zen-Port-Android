@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0">Tidak dapat memuat Models.H2O.</string>
+    <string name="e0001" id="1" flag="0">Tidak dapat memuat Effects.H2O.</string>
+    <string name="e0002" id="2" flag="0">Tidak bisa memuat Levels_Single.H2O.</string>
+    <string name="e0003" id="3" flag="0">Tidak dapat memuat Levels_Multi.H2O.</string>
+    <string name="e0004" id="4" flag="0">Tidak bisa memuat Interface.H2O.</string>
+    <string name="e0005" id="5" flag="0">Tidak dapat memuat Textures.H2O.</string>
+    <string name="e0006" id="6" flag="0">Tidak dapat menemukan CD.</string>
+    <string name="e0007" id="7" flag="0">Tidak dapat menemukan mode tampilan yang didukung.</string>
+    <string name="e0008" id="8" flag="0">Tidak dapat menginisialisasi mode tampilan.</string>
+    <string name="e0009" id="9" flag="0">Tidak bisa menginisialisasi API rasterizer.</string>
+    <string name="e0010" id="10" flag="0">Error saat membaca file INI.</string>
+    <string name="e0011" id="11" flag="0">Tidak bisa membaca file DAT.</string>
+    <string name="e0012" id="12" flag="0">Tidak bisa menginisialisasi sistem input.</string>
+    <string name="e0013" id="13" flag="0">Inisialisasi suara gagal.</string>
+    <string name="e0014" id="14" flag="0">Tidak bisa menginisialisasi pengelola grafis.</string>
+    <string name="e0015" id="15" flag="0">Tidak bisa menginisialisasi manajer game.</string>
+    <string name="e0016" id="16" flag="0">Error</string>
+    <string name="e0017" id="17" flag="0">battlerealms_logo.bmp</string>
+    <string name="e0018" id="18" flag="0">Battle Realms.ico</string>
+    <string name="e0019" id="19" flag="0">DRAGONCL.TTF</string>
+    <string name="e0020" id="20" flag="0">Data.Cab</string>
+</resources>

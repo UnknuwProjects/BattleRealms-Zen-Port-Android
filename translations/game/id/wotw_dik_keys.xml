@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0">None</string>
+    <string name="e0001" id="1" flag="0">Esc</string>
+    <string name="e0002" id="2" flag="0">1</string>
+    <string name="e0003" id="3" flag="0">2</string>
+    <string name="e0004" id="4" flag="0">3</string>
+    <string name="e0005" id="5" flag="0">4</string>
+    <string name="e0006" id="6" flag="0">5</string>
+    <string name="e0007" id="7" flag="0">6</string>
+    <string name="e0008" id="8" flag="0">7</string>
+    <string name="e0009" id="9" flag="0">8</string>
+    <string name="e0010" id="10" flag="0">9</string>
+    <string name="e0011" id="11" flag="0">0</string>
+    <string name="e0012" id="12" flag="0">-</string>
+    <string name="e0013" id="13" flag="0">=</string>
+    <string name="e0014" id="14" flag="0">BkSpc</string>
+    <string name="e0015" id="15" flag="0">Tab</string>
+    <string name="e0016" id="16" flag="0">Q</string>
+    <string name="e0017" id="17" flag="0">W</string>
+    <string name="e0018" id="18" flag="0">E</string>
+    <string name="e0019" id="19" flag="0">R</string>
+    <string name="e0020" id="20" flag="0">T</string>
+    <string name="e0021" id="21" flag="0">Y</string>
+    <string name="e0022" id="22" flag="0">U</string>
+    <string name="e0023" id="23" flag="0">I</string>
+    <string name="e0024" id="24" flag="0">O</string>
+    <string name="e0025" id="25" flag="0">P</string>
+    <string name="e0026" id="26" flag="0">[</string>
+    <string name="e0027" id="27" flag="0">]</string>
+    <string name="e0028" id="28" flag="0">Enter</string>
+    <string name="e0029" id="29" flag="0">L Ctrl</string>
+    <string name="e0030" id="30" flag="0">A</string>
+    <string name="e0031" id="31" flag="0">S</string>
+    <string name="e0032" id="32" flag="0">D</string>
+    <string name="e0033" id="33" flag="0">F</string>
+    <string name="e0034" id="34" flag="0">G</string>
+    <string name="e0035" id="35" flag="0">H</string>
+    <string name="e0036" id="36" flag="0">J</string>
+    <string name="e0037" id="37" flag="0">K</string>
+    <string name="e0038" id="38" flag="0">L</string>
+    <string name="e0039" id="39" flag="0">;</string>
+    <string name="e0040" id="40" flag="0">'</string>
+    <string name="e0041" id="41" flag="0">`</string>
+    <string name="e0042" id="42" flag="0">L Shift</string>
+    <string name="e0043" id="43" flag="0">\</string>
+    <string name="e0044" id="44" flag="0">Z</string>
+    <string name="e0045" id="45" flag="0">X</string>
+    <string name="e0046" id="46" flag="0">C</string>
+    <string name="e0047" id="47" flag="0">V</string>
+    <string name="e0048" id="48" flag="0">B</string>
+    <string name="e0049" id="49" flag="0">N</string>
+    <string name="e0050" id="50" flag="0">M</string>
+    <string name="e0051" id="51" flag="0">,</string>
+    <string name="e0052" id="52" flag="0">.</string>
+    <string name="e0053" id="53" flag="0">/</string>
+    <string name="e0054" id="54" flag="0">R Shift</string>
+    <string name="e0055" id="55" flag="0">Num *</string>
+    <string name="e0056" id="56" flag="0">L Alt</string>
+    <string name="e0057" id="57" flag="0">Spc</string>
+    <string name="e0058" id="58" flag="0">Caps</string>
+    <string name="e0059" id="59" flag="0">F1</string>
+    <string name="e0060" id="60" flag="0">F2</string>
+    <string name="e0061" id="61" flag="0">F3</string>
+    <string name="e0062" id="62" flag="0">F4</string>
+    <string name="e0063" id="63" flag="0">F5</string>
+    <string name="e0064" id="64" flag="0">F6</string>
+    <string name="e0065" id="65" flag="0">F7</string>
+    <string name="e0066" id="66" flag="0">F8</string>
+    <string name="e0067" id="67" flag="0">F9</string>
+    <string name="e0068" id="68" flag="0">F10</string>
+    <string name="e0069" id="69" flag="0">NumLk</string>
+    <string name="e0070" id="70" flag="0">ScrollLk</string>
+    <string name="e0071" id="71" flag="0">Num 7</string>
+    <string name="e0072" id="72" flag="0">Num 8</string>
+    <string name="e0073" id="73" flag="0">Num 9</string>
+    <string name="e0074" id="74" flag="0">Num -</string>
+    <string name="e0075" id="75" flag="0">Num 4</string>
+    <string name="e0076" id="76" flag="0">Num 5</string>
+    <string name="e0077" id="77" flag="0">Num 6</string>
+    <string name="e0078" id="78" flag="0">Num +</string>
+    <string name="e0079" id="79" flag="0">Num 1</string>
+    <string name="e0080" id="80" flag="0">Num 2</string>
+    <string name="e0081" id="81" flag="0">Num 3</string>
+    <string name="e0082" id="82" flag="0">Num 0</string>
+    <string name="e0083" id="83" flag="0">Num .</string>
+    <string name="e0084" id="84" flag="0">&lt;&gt;|</string>
+    <string name="e0085" id="85" flag="0">F11</string>
+    <string name="e0086" id="86" flag="0">F12</string>
+    <string name="e0087" id="100" flag="0">F13</string>
+    <string name="e0088" id="101" flag="0">F14</string>
+    <string name="e0089" id="102" flag="0">F15</string>
+    <string name="e0090" id="112" flag="0">Kana</string>
+    <string name="e0091" id="115" flag="0">/</string>
+    <string name="e0092" id="121" flag="0">Konversi</string>
+    <string name="e0093" id="123" flag="0">NoConvert</string>
+    <string name="e0094" id="125" flag="0">Yen</string>
+    <string name="e0095" id="126" flag="0">Num .</string>
+    <string name="e0096" id="141" flag="0">Num =</string>
+    <string name="e0097" id="144" flag="0">PrevTrk</string>
+    <string name="e0098" id="145" flag="0">@</string>
+    <string name="e0099" id="146" flag="0">:</string>
+    <string name="e0100" id="147" flag="0">_</string>
+    <string name="e0101" id="148" flag="0">Kanji</string>
+    <string name="e0102" id="149" flag="0">Berhenti</string>
+    <string name="e0103" id="150" flag="0">Tidak Diketahui</string>
+    <string name="e0104" id="151" flag="0">Tidak Diketahui</string>
+    <string name="e0105" id="153" flag="0">NextTrk</string>
+    <string name="e0106" id="156" flag="0">Num Enter</string>
+    <string name="e0107" id="157" flag="0">R Ctrl</string>
+    <string name="e0108" id="160" flag="0">Mute</string>
+    <string name="e0109" id="161" flag="0">Calc</string>
+    <string name="e0110" id="162" flag="0">Play </string>
+    <string name="e0111" id="164" flag="0">Berhenti</string>
+    <string name="e0112" id="174" flag="0">Vol Dn</string>
+    <string name="e0113" id="176" flag="0">Vol Up</string>
+    <string name="e0114" id="178" flag="0">WebHome</string>
+    <string name="e0115" id="179" flag="0">Num ,</string>
+    <string name="e0116" id="181" flag="0">Num /</string>
+    <string name="e0117" id="183" flag="0">PrtScr</string>
+    <string name="e0118" id="184" flag="0">R Alt</string>
+    <string name="e0119" id="197" flag="0">Jeda</string>
+    <string name="e0120" id="199" flag="0">Home</string>
+    <string name="e0121" id="200" flag="0">Up</string>
+    <string name="e0122" id="201" flag="0">PgUp</string>
+    <string name="e0123" id="203" flag="0">Left</string>
+    <string name="e0124" id="205" flag="0">Right</string>
+    <string name="e0125" id="207" flag="0">End</string>
+    <string name="e0126" id="208" flag="0">Bawah</string>
+    <string name="e0127" id="209" flag="0">PgDn</string>
+    <string name="e0128" id="210" flag="0">Ins</string>
+    <string name="e0129" id="211" flag="0">Del</string>
+    <string name="e0130" id="219" flag="0">L Win</string>
+    <string name="e0131" id="220" flag="0">R Win</string>
+    <string name="e0132" id="221" flag="0">Menu</string>
+    <string name="e0133" id="222" flag="0">Power</string>
+    <string name="e0134" id="223" flag="0">Sleep</string>
+    <string name="e0135" id="227" flag="0">Wake</string>
+    <string name="e0136" id="229" flag="0">Srch</string>
+    <string name="e0137" id="230" flag="0">Fav</string>
+    <string name="e0138" id="231" flag="0">Refresh</string>
+    <string name="e0139" id="232" flag="0">Berhenti</string>
+    <string name="e0140" id="233" flag="0">Fwd</string>
+    <string name="e0141" id="234" flag="0">Kembali</string>
+    <string name="e0142" id="235" flag="0">Computer</string>
+    <string name="e0143" id="236" flag="0">Mail</string>
+    <string name="e0144" id="237" flag="0">Media </string>
+    <string name="e0145" id="300" flag="0">Ctrl Alt Shift</string>
+    <string name="e0146" id="301" flag="0">Ctrl Alt</string>
+    <string name="e0147" id="302" flag="0">Ctrl Shift</string>
+    <string name="e0148" id="303" flag="0">Alt Shift</string>
+    <string name="e0149" id="304" flag="0">Ctrl</string>
+    <string name="e0150" id="305" flag="0">Alt</string>
+    <string name="e0151" id="306" flag="0">Shift</string>
+</resources>

@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="e0000" id="0" flag="0"></string>
+    <string name="e0001" id="1" flag="0">Permainan Baru</string>
+    <string name="e0002" id="2" flag="0">Muat Game</string>
+    <string name="e0003" id="3" flag="0">Multiplayer</string>
+    <string name="e0004" id="4" flag="0">Opsi</string>
+    <string name="e0005" id="5" flag="0">Keluar</string>
+    <string name="e0006" id="6" flag="0">LAN</string>
+    <string name="e0007" id="7" flag="0">Internet</string>
+    <string name="e0008" id="8" flag="0">Perjalanan Kenji</string>
+    <string name="e0009" id="9" flag="0">Skirmish</string>
+    <string name="e0010" id="10" flag="0">Kembali</string>
+    <string name="e0011" id="11" flag="0">Satu Pemain</string>
+    <string name="e0012" id="12" flag="0">Pembuatan Game</string>
+    <string name="e0013" id="13" flag="0">Nama Game</string>
+    <string name="e0014" id="14" flag="0">Petani Awal</string>
+    <string name="e0015" id="15" flag="0">Kota Awal</string>
+    <string name="e0016" id="16" flag="0">Sumber Daya Awal</string>
+    <string name="e0017" id="17" flag="0">Kuda</string>
+    <string name="e0018" id="18" flag="0">Populasi</string>
+    <string name="e0019" id="19" flag="0">Laju Pertumbuhan Beras</string>
+    <string name="e0020" id="20" flag="0">Kata Sandi</string>
+    <string name="e0021" id="21" flag="0">Tipe Permainan</string>
+    <string name="e0022" id="22" flag="0">Jumlah Pemain</string>
+    <string name="e0023" id="23" flag="0">Batas Waktu</string>
+    <string name="e0024" id="24" flag="0">Obrolan</string>
+    <string name="e0025" id="25" flag="0">Peta</string>
+    <string name="e0026" id="26" flag="0">Kembali</string>
+    <string name="e0027" id="27" flag="0">None</string>
+    <string name="e0028" id="28" flag="0">Rendah</string>
+    <string name="e0029" id="29" flag="0">Sedang</string>
+    <string name="e0030" id="30" flag="0">Tinggi</string>
+    <string name="e0031" id="31" flag="0">Kecil</string>
+    <string name="e0032" id="32" flag="0">Besar</string>
+    <string name="e0033" id="33" flag="0">Lambat</string>
+    <string name="e0034" id="34" flag="0">Normal</string>
+    <string name="e0035" id="35" flag="0">Cepat</string>
+    <string name="e0036" id="36" flag="0">Rebut Bendera</string>
+    <string name="e0037" id="37" flag="0">Orang Terakhir Bertahan</string>
+    <string name="e0038" id="38" flag="0">Nama Game</string>
+    <string name="e0039" id="39" flag="0">Pemain</string>
+    <string name="e0040" id="40" flag="0">Nama Pemain</string>
+    <string name="e0041" id="41" flag="0">Kata Sandi Tidak Valid</string>
+    <string name="e0042" id="42" flag="0">Batal</string>
+    <string name="e0043" id="43" flag="0">Buat Permainan</string>
+    <string name="e0044" id="44" flag="0">Gabung Game</string>
+    <string name="e0045" id="45" flag="0">Lobi</string>
+    <string name="e0046" id="46" flag="0">Nama Pemain</string>
+    <string name="e0047" id="47" flag="0">Ping</string>
+    <string name="e0048" id="48" flag="0">Klan</string>
+    <string name="e0049" id="49" flag="0">Monk/Ninja</string>
+    <string name="e0050" id="50" flag="0">Warna</string>
+    <string name="e0051" id="51" flag="0">Tim</string>
+    <string name="e0052" id="52" flag="0">Keluarkan</string>
+    <string name="e0053" id="53" flag="0">Pengaturan Game</string>
+    <string name="e0054" id="54" flag="0">Petani Awal:</string>
+    <string name="e0055" id="55" flag="0">Kota Awal:</string>
+    <string name="e0056" id="56" flag="0">Sumber Daya Awal:</string>
+    <string name="e0057" id="57" flag="0">Kuda:</string>
+    <string name="e0058" id="58" flag="0">Populasi:</string>
+    <string name="e0059" id="59" flag="0">Laju Pertumbuhan Beras:</string>
+    <string name="e0060" id="60" flag="0">Tipe Permainan:</string>
+    <string name="e0061" id="61" flag="0">Batas Waktu:</string>
+    <string name="e0062" id="62" flag="0">Batal</string>
+    <string name="e0063" id="63" flag="0">Siap!</string>
+    <string name="e0064" id="64" flag="0">Mulai Game</string>
+    <string name="e0065" id="65" flag="0">Buka</string>
+    <string name="e0066" id="66" flag="0">Tertutup</string>
+    <string name="e0067" id="67" flag="0">Computer</string>
+    <string name="e0068" id="68" flag="0">Dragon</string>
+    <string name="e0069" id="69" flag="0">Serpent</string>
+    <string name="e0070" id="70" flag="0">Lotus</string>
+    <string name="e0071" id="71" flag="0">Wolf</string>
+    <string name="e0072" id="72" flag="0">Biksu</string>
+    <string name="e0073" id="73" flag="0">Ninja</string>
+    <string name="e0074" id="74" flag="0">Biru</string>
+    <string name="e0075" id="75" flag="0">Merah</string>
+    <string name="e0076" id="76" flag="0">Hijau</string>
+    <string name="e0077" id="77" flag="0">Kuning</string>
+    <string name="e0078" id="78" flag="0">Oranye</string>
+    <string name="e0079" id="79" flag="0">Ungu</string>
+    <string name="e0080" id="80" flag="0">Toska</string>
+    <string name="e0081" id="81" flag="0">Salmon</string>
+    <string name="e0082" id="82" flag="0">-</string>
+    <string name="e0083" id="83" flag="0">1</string>
+    <string name="e0084" id="84" flag="0">2</string>
+    <string name="e0085" id="85" flag="0">3</string>
+    <string name="e0086" id="86" flag="0">4</string>
+    <string name="e0087" id="87" flag="0">Dewasa</string>
+    <string name="e0088" id="88" flag="0">Kedewasaan</string>
+    <string name="e0089" id="89" flag="0">Kesulitan</string>
+    <string name="e0090" id="90" flag="0">OK</string>
+    <string name="e0091" id="91" flag="0">Resolusi</string>
+    <string name="e0092" id="92" flag="0">640x480</string>
+    <string name="e0093" id="93" flag="0">800x600</string>
+    <string name="e0094" id="94" flag="0">1024x768</string>
+    <string name="e0095" id="95" flag="0">1280x1024</string>
+    <string name="e0096" id="96" flag="0">Kedalaman Warna</string>
+    <string name="e0097" id="97" flag="0">Kecerahan</string>
+    <string name="e0098" id="98" flag="0">Tingkat Detail</string>
+    <string name="e0099" id="99" flag="0">LOD</string>
+    <string name="e0100" id="100" flag="0">Pengaturan Game</string>
+    <string name="e0101" id="101" flag="0">Opsi Video</string>
+    <string name="e0102" id="102" flag="0">Opsi Suara</string>
+    <string name="e0103" id="103" flag="0">Volume</string>
+    <string name="e0104" id="104" flag="0">Master</string>
+    <string name="e0105" id="105" flag="0">Efek Suara</string>
+    <string name="e0106" id="106" flag="0">SFX</string>
+    <string name="e0107" id="107" flag="0">Musik</string>
+    <string name="e0108" id="108" flag="0">Dialog</string>
+    <string name="e0109" id="109" flag="0">Mute</string>
+    <string name="e0110" id="110" flag="0">Daftar Putar</string>
+    <string name="e0111" id="111" flag="0">Main Acak</string>
+    <string name="e0112" id="112" flag="0">Statistik Game</string>
+    <string name="e0113" id="113" flag="0">Statistik Permainan</string>
+    <string name="e0114" id="114" flag="0">Pemain</string>
+    <string name="e0115" id="115" flag="0">Tampilkan Replay</string>
+    <string name="e0116" id="116" flag="0">Replay</string>
+    <string name="e0117" id="117" flag="0">Menu Utama</string>
+    <string name="e0118" id="118" flag="0">Kontrol</string>
+    <string name="e0119" id="119" flag="0">Skor</string>
+    <string name="e0120" id="120" flag="0">Pembunuhan</string>
+    <string name="e0121" id="121" flag="0">Unit Hilang</string>
+    <string name="e0122" id="122" flag="0">Bangunan Hancur</string>
+    <string name="e0123" id="123" flag="0">Bangunan Hilang</string>
+    <string name="e0124" id="124" flag="0">Petani Dihasilkan</string>
+    <string name="e0125" id="125" flag="0">Yin/Yang Didapat</string>
+    <string name="e0126" id="126" flag="0">Beras Dikumpulkan</string>
+    <string name="e0127" id="127" flag="0">Air Terkumpul</string>
+    <string name="e0128" id="128" flag="0">Teknik Dipelajari</string>
+    <string name="e0129" id="129" flag="0">Perlengkapan Tempur Didapat</string>
+    <string name="e0130" id="130" flag="0">Unit Dilatih</string>
+    <string name="e0131" id="131" flag="0">Kuda Dikumpulkan</string>
+    <string name="e0132" id="132" flag="0">Pembunuhan Hero</string>
+    <string name="e0133" id="133" flag="0">Pahlawan Dipanggil</string>
+    <string name="e0134" id="134" flag="0">Internet - IP Langsung</string>
+    <string name="e0135" id="135" flag="0">Internet - GameSpy</string>
+    <string name="e0136" id="136" flag="0">Yakin ingin keluar dari Battle Realms?</string>
+    <string name="e0137" id="137" flag="0">Keluar</string>
+    <string name="e0138" id="138" flag="0">Game Over</string>
+    <string name="e0139" id="139" flag="0">Edit Profil</string>
+    <string name="e0140" id="140" flag="0">Buat</string>
+    <string name="e0141" id="141" flag="0">Edit</string>
+    <string name="e0142" id="142" flag="0">Hapus</string>
+    <string name="e0143" id="143" flag="0">Buat Pemain</string>
+    <string name="e0144" id="144" flag="0">Konfirmasi Kata Sandi</string>
+    <string name="e0145" id="145" flag="0">Edit Pemain</string>
+    <string name="e0146" id="146" flag="0">Hapus Pemain</string>
+    <string name="e0147" id="147" flag="0">Yakin ingin menghapus pemain ini?</string>
+    <string name="e0148" id="148" flag="0">Simpan</string>
+    <string name="e0149" id="149" flag="0">Pengaturan Klan</string>
+    <string name="e0150" id="150" flag="0">Abu-abu</string>
+    <string name="e0151" id="151" flag="0">Hijau</string>
+    <string name="e0152" id="152" flag="0">Putih</string>
+    <string name="e0153" id="153" flag="0">Bertahan Hidup</string>
+    <string name="e0154" id="154" flag="0">Penghancuran</string>
+    <string name="e0155" id="155" flag="0">10:00</string>
+    <string name="e0156" id="156" flag="0">15:00</string>
+    <string name="e0157" id="157" flag="0">20:00</string>
+    <string name="e0158" id="158" flag="0">Kredit</string>
+    <string name="e0159" id="159" flag="0">16 bpp</string>
+    <string name="e0160" id="160" flag="0">32 bpp</string>
+    <string name="e0161" id="161" flag="0">Mudah</string>
+    <string name="e0162" id="162" flag="0">Sulit</string>
+    <string name="e0163" id="163" flag="0">Kecepatan Gulir</string>
+    <string name="e0164" id="164" flag="0">Kecepatan Game</string>
+    <string name="e0165" id="165" flag="0">Sampah</string>
+    <string name="e0166" id="166" flag="0">&lt;PlayerName&gt; kalah dalam pertempuran!</string>
+    <string name="e0167" id="167" flag="0">Perjuangan bertahan hidup &lt;PlayerName&gt; telah berakhir.</string>
+    <string name="e0168" id="168" flag="0">Perang telah menelan korban lain - &lt;PlayerName&gt; sudah tiada.</string>
+    <string name="e0169" id="169" flag="0">Pasukan &lt;PlayerName&gt; telah dibersihkan.</string>
+    <string name="e0170" id="170" flag="0">Pasukan &lt;PlayerName&gt; telah dihancurkan!</string>
+    <string name="e0171" id="171" flag="0">Kamu kalah!</string>
+    <string name="e0172" id="172" flag="0">Kamu kalah!</string>
+    <string name="e0173" id="173" flag="0">Pasukanmu telah dimusnahkan!</string>
+    <string name="e0174" id="174" flag="0">Klanmu telah jatuh ke tangan musuh.</string>
+    <string name="e0175" id="175" flag="0">PERMAINAN SELESAI</string>
+    <string name="e0176" id="176" flag="0">Pasukan &lt;PlayerName&gt; telah menaklukkan semuanya!</string>
+    <string name="e0177" id="177" flag="0">Tak ada yang tersisa menentang kekuatan &lt;PlayerName&gt;!</string>
+    <string name="e0178" id="178" flag="0">Pasukan &lt;PlayerName&gt; adalah pemenangnya!</string>
+    <string name="e0179" id="179" flag="0">&lt;PlayerName&gt; telah membersihkan semua musuh dari tanah ini.</string>
+    <string name="e0180" id="180" flag="0">Berkah kemenangan milik &lt;PlayerName&gt;!</string>
+    <string name="e0181" id="181" flag="0">Pasukanmu menang dalam pertempuran!</string>
+    <string name="e0182" id="182" flag="0">Kamu telah menghancurkan lawan!</string>
+    <string name="e0183" id="183" flag="0">Kehormatan kemenangan adalah milikmu!</string>
+    <string name="e0184" id="184" flag="0">Bergembiralah! &lt;PlayerName&gt; kini berkuasa tertinggi!</string>
+    <string name="e0185" id="185" flag="0">KAMU MENANG!</string>
+    <string name="e0186" id="186" flag="0">Hancurkan bangunan ini?</string>
+    <string name="e0187" id="187" flag="0">Menunggu pemain lain...</string>
+    <string name="e0188" id="188" flag="0">Kamu adalah pemain</string>
+    <string name="e0189" id="189" flag="0">di tim</string>
+    <string name="e0190" id="190" flag="0">Pelatihan selesai.</string>
+    <string name="e0191" id="191" flag="0">tidak ada!</string>
+    <string name="e0192" id="192" flag="0">telah meninggalkan game.</string>
+    <string name="e0193" id="193" flag="0">Error Sinkronisasi: Terputus</string>
+    <string name="e0194" id="194" flag="0">AKHIR LOG</string>
+    <string name="e0195" id="195" flag="0">WAKTU HABIS</string>
+    <string name="e0196" id="196" flag="0">PERMAINAN SELESAI</string>
+    <string name="e0197" id="197" flag="0">Computer</string>
+    <string name="e0198" id="198" flag="0">Menunggu pemain:</string>
+    <string name="e0199" id="199" flag="0">Memutuskan pemain</string>
+    <string name="e0200" id="200" flag="0">karena lag berlebihan.</string>
+    <string name="e0201" id="201" flag="0">Pesan terkirim ke</string>
+    <string name="e0202" id="202" flag="0">TS_SUCCESS:</string>
+    <string name="e0203" id="203" flag="0">TS_NOT_INITIALIZED</string>
+    <string name="e0204" id="204" flag="0">TS_SYNTAX_ERROR</string>
+    <string name="e0205" id="205" flag="0">TS_INVALID_FUNCTION</string>
+    <string name="e0206" id="206" flag="0">TS_INVALID_PARAMETER</string>
+    <string name="e0207" id="207" flag="0">TS_INVALID_PARAMETER_TYPE</string>
+    <string name="e0208" id="208" flag="0">TS_TOO_FEW_PARAMETERS</string>
+    <string name="e0209" id="209" flag="0">TS_TOO_MANY_PARAMETERS</string>
+    <string name="e0210" id="210" flag="0">TS_BUFFER_TOO_SMALL</string>
+    <string name="e0211" id="211" flag="0">Hasil skrip tidak diketahui.</string>
+    <string name="e0212" id="212" flag="0">byte</string>
+    <string name="e0213" id="213" flag="0">telah berganti nama menjadi</string>
+    <string name="e0214" id="214" flag="0">telah bergabung ke permainan</string>
+    <string name="e0215" id="215" flag="0">Host telah mengganti map ke</string>
+    <string name="e0216" id="216" flag="0">siap!</string>
+    <string name="e0217" id="217" flag="0">belum siap</string>
+    <string name="e0218" id="218" flag="0">INFO</string>
+    <string name="e0219" id="219" flag="0">telah dikeluarkan</string>
+    <string name="e0220" id="220" flag="0">Tanpa Nama</string>
+    <string name="e0221" id="221" flag="0">AI</string>
+    <string name="e0222" id="222" flag="0">Simpan Replay</string>
+    <string name="e0223" id="223" flag="0">Sekutu di Dekat</string>
+    <string name="e0224" id="224" flag="0">Izinkan Handicap</string>
+    <string name="e0225" id="225" flag="0">Handicap</string>
+    <string name="e0226" id="226" flag="0">Rekam Game</string>
+    <string name="e0227" id="227" flag="0">Hancurkan semua unit musuh dan pondok petani.</string>
+    <string name="e0228" id="228" flag="0">Hancurkan semua bangunan musuh.</string>
+    <string name="e0229" id="229" flag="0">Handicap</string>
+    <string name="e0230" id="230" flag="0">Keunggulan Besar</string>
+    <string name="e0231" id="231" flag="0">Keunggulan Kecil</string>
+    <string name="e0232" id="232" flag="0">Standar</string>
+    <string name="e0233" id="233" flag="0">Kerugian Kecil</string>
+    <string name="e0234" id="234" flag="0">Kerugian Besar</string>
+    <string name="e0235" id="235" flag="0">Pengaturan Pemain</string>
+    <string name="e0236" id="236" flag="0">Host mengizinkan handicap diatur.</string>
+    <string name="e0237" id="237" flag="0">Host telah melarang handicap diatur.</string>
+    <string name="e0238" id="238" flag="0">Host telah mengatur sekutu di dekat.</string>
+    <string name="e0239" id="239" flag="0">Host telah mengatur penempatan pemain acak.</string>
+    <string name="e0240" id="240" flag="0">Jumlah Pemain:</string>
+    <string name="e0241" id="241" flag="0">Akun/E-mail</string>
+    <string name="e0242" id="242" flag="0">Profil</string>
+    <string name="e0243" id="243" flag="0">Simpan Kata Sandi</string>
+    <string name="e0244" id="244" flag="0">Masuk</string>
+    <string name="e0245" id="245" flag="0">Akun Baru</string>
+    <string name="e0246" id="246" flag="0">Saya menyatakan bahwa saya berusia 13 tahun atau lebih</string>
+    <string name="e0247" id="247" flag="0">Muat Cepat</string>
+    <string name="e0248" id="248" flag="0">Ulangi Misi</string>
+    <string name="e0249" id="249" flag="0">Kamu harus memasukkan nama pemain.</string>
+    <string name="e0250" id="250" flag="0">Sudah ada pemain dengan nama itu, pilih nama lain.</string>
+    <string name="e0251" id="251" flag="0">Diterbitkan bersama oleh</string>
+    <string name="e0252" id="252" flag="0">Opsi Game</string>
+    <string name="e0253" id="253" flag="0">Pesan terkirim ke tim</string>
+    <string name="e0254" id="254" flag="0">Pemain Baru</string>
+    <string name="e0255" id="255" flag="0">Daftar Putar Klan Dragon</string>
+    <string name="e0256" id="256" flag="0">Daftar Putar Klan Serpent</string>
+    <string name="e0257" id="257" flag="0">Daftar Putar Klan Wolf</string>
+    <string name="e0258" id="258" flag="0">Daftar Putar Klan Lotus</string>
+    <string name="e0259" id="259" flag="0">Semua Musik</string>
+    <string name="e0260" id="260" flag="0">Tambah</string>
+    <string name="e0261" id="261" flag="0">Hapus</string>
+    <string name="e0262" id="262" flag="0">Masukkan informasi pemain baru</string>
+    <string name="e0263" id="263" flag="0">Profil tersimpan</string>
+    <string name="e0264" id="264" flag="0">Tidak bisa menghapus profil</string>
+    <string name="e0265" id="265" flag="0">Pesan terkirim ke tim</string>
+    <string name="e0266" id="266" flag="0">Target Chat</string>
+    <string name="e0267" id="267" flag="0">Sekutu</string>
+    <string name="e0268" id="268" flag="0">Semua</string>
+    <string name="e0269" id="269" flag="0">Versi</string>
+    <string name="e0270" id="270" flag="0">Kamera Terkunci ke Unit   Batalkan dengan</string>
+    <string name="e0271" id="271" flag="0">Ya</string>
+    <string name="e0272" id="272" flag="0">Tidak</string>
+    <string name="e0273" id="273" flag="0">Coba Lagi</string>
+    <string name="e0274" id="274" flag="0">Terapkan</string>
+    <string name="e0275" id="275" flag="0">Pemain Maks:</string>
+    <string name="e0276" id="276" flag="0">Bawaan</string>
+    <string name="e0277" id="277" flag="0">Acak</string>
+    <string name="e0278" id="278" flag="0">Kamu tidak bisa bergabung ke sesi ini karena kamu menjalankan versi game yang berbeda</string>
+    <string name="e0279" id="279" flag="0">: Tombol ini sudah ditetapkan ke aksi lain.  Mau menghapus aksi lama?</string>
+    <string name="e0280" id="280" flag="0">Alamat IP Host</string>
+    <string name="e0281" id="281" flag="0">Tidak dapat membuat game</string>
+    <string name="e0282" id="282" flag="0">Tidak dapat bergabung ke game</string>
+    <string name="e0283" id="283" flag="0">Sangat Rendah</string>
+    <string name="e0284" id="284" flag="0">Sangat Tinggi</string>
+    <string name="e0285" id="285" flag="0">Perolehan Yin/Yang</string>
+    <string name="e0286" id="286" flag="0">Hancurkan Keep</string>
+    <string name="e0287" id="287" flag="0">Kelaparan</string>
+    <string name="e0288" id="288" flag="0">Peta bawaan</string>
+    <string name="e0289" id="289" flag="0">Aktifkan Suara Chat</string>
+    <string name="e0290" id="290" flag="0">Hancurkan benteng semua pemain lawan.</string>
+    <string name="e0291" id="291" flag="0">Hancurkan semua unit musuh hanya dengan sumber daya awalmu.</string>
+    <string name="e0292" id="292" flag="0">Minimal</string>
+    <string name="e0293" id="293" flag="0">Mencoba bergabung.</string>
+    <string name="e0294" id="294" flag="0">Mencoba terhubung ke host...</string>
+    <string name="e0295" id="295" flag="0">Host ditemukan, bergabung ke game...</string>
+    <string name="e0296" id="296" flag="0">Diterima, menghubungkan ke peer,</string>
+    <string name="e0297" id="297" flag="0">koneksi terbuka sejauh ini...</string>
+    <string name="e0298" id="298" flag="0">Menunggu OK dari host...</string>
+    <string name="e0299" id="299" flag="0">Tutorial</string>
+    <string name="e0300" id="300" flag="0">Pergerakan dan Ekonomi</string>
+    <string name="e0301" id="301" flag="0">Membangun Pasukanmu</string>
+    <string name="e0302" id="302" flag="0">Pertempuran: Serangan dan Pertahanan</string>
+    <string name="e0303" id="303" flag="0">Battle Gear dan Upgrade Lainnya</string>
+    <string name="e0304" id="304" flag="0">Atur Ulang</string>
+    <string name="e0305" id="305" flag="0">Main</string>
+    <string name="e0306" id="306" flag="0">Berhenti</string>
+    <string name="e0307" id="307" flag="0">Tidak bisa memuat game</string>
+    <string name="e0308" id="308" flag="0">Tidak dapat menyimpan game</string>
+    <string name="e0309" id="309" flag="0">Yakin ingin menghapus file ini?</string>
+    <string name="e0310" id="310" flag="0">Tidak ada koneksi jaringan terdeteksi.  Silakan periksa koneksimu.</string>
+    <string name="e0311" id="311" flag="0">Alamat IP Lokal</string>
+    <string name="e0312" id="312" flag="0">Simpan pengaturan ke profil</string>
+    <string name="e0313" id="313" flag="0">Tidak bisa terhubung ke jaringan GameSpy.</string>
+    <string name="e0314" id="314" flag="0">Tidak bisa bergabung ke game, koneksi ditolak.</string>
+    <string name="e0315" id="315" flag="0">Game lag.</string>
+    <string name="e0316" id="316" flag="0">Tidak ada game di alamat ini.</string>
+    <string name="e0317" id="317" flag="0">Game penuh.</string>
+    <string name="e0318" id="318" flag="0">Tidak dapat mengambil informasi sesi.</string>
+    <string name="e0319" id="319" flag="0">Tidak bisa terhubung.</string>
+    <string name="e0320" id="320" flag="0">Waktu habis menunggu pemain.</string>
+    <string name="e0321" id="321" flag="0">Waktu habis menunggu ID pemain.</string>
+    <string name="e0322" id="322" flag="0">Terhubung, menerima info game.</string>
+    <string name="e0323" id="323" flag="0">Daftar Putar</string>
+    <string name="e0324" id="324" flag="0">Pengaturan Game</string>
+    <string name="e0325" id="325" flag="0">DEMO</string>
+    <string name="e0326" id="326" flag="0">Fitur ini tidak tersedia di demo.</string>
+    <string name="e0327" id="327" flag="0">Status</string>
+    <string name="e0328" id="328" flag="0">Mengirim</string>
+    <string name="e0329" id="329" flag="0">Menerima</string>
+    <string name="e0330" id="330" flag="0">Nama File</string>
+    <string name="e0331" id="331" flag="0">KB Terkirim / Total</string>
+    <string name="e0332" id="332" flag="0">% Selesai</string>
+    <string name="e0333" id="333" flag="0">Batalkan Transfer</string>
+    <string name="e0334" id="334" flag="0">Transfer File</string>
+    <string name="e0335" id="335" flag="0">Yakin mau membatalkan transfer file ini?</string>
+    <string name="e0336" id="336" flag="0">Diminta</string>
+    <string name="e0337" id="337" flag="0">Mengambil daftar server game...</string>
+    <string name="e0338" id="338" flag="0">Unduh &lt;FILENAME&gt;?</string>
+    <string name="e0339" id="339" flag="0">Mengirim &lt;FILENAME&gt; ke &lt;PLAYERNAME&gt;</string>
+    <string name="e0340" id="340" flag="0">Patch baru tersedia, unduh?</string>
+    <string name="e0341" id="341" flag="0">Terima kasih telah memainkan versi demo Battle Realms.</string>
+    <string name="e0342" id="342" flag="0">Beli Battle Realms untuk merasakan kedalaman penuh gamenya:</string>
+    <string name="e0343" id="343" flag="0">- Kuasai keempat Klan, termasuk Klan Wolf yang terhormat dan Klan Lotus yang korup.</string>
+    <string name="e0344" id="344" flag="0">- Panggil Zen Master unik yang menguasai kekuatan luar biasa.</string>
+    <string name="e0345" id="345" flag="0">- Dapatkan Yin &amp; Yang untuk memperoleh senjata dan sihir baru yang dahsyat.</string>
+    <string name="e0346" id="346" flag="0">- Bermain single-player lewat Perjalanan Kenji atau mode skirmish di lebih dari 35 peta berbeda.</string>
+    <string name="e0347" id="347" flag="0">- Gelar pertempuran epik hingga 8 pemain lewat Internet atau LAN.</string>
+    <string name="e0348" id="348" flag="0">Tersedia Sekarang di Toko Software Terdekat</string>
+    <string name="e0349" id="349" flag="0">"Ini masa depan desain game strategi real-time." - Computer Gaming World</string>
+    <string name="e0350" id="350" flag="0">Pemenang, Game Strategi PC Terbaik - IGN.com</string>
+    <string name="e0351" id="351" flag="0">Kunjungi www.battlerealms.com untuk informasi lebih lanjut.</string>
+    <string name="e0352" id="352" flag="0">SM</string>
+    <string name="e0353" id="353" flag="0">JM</string>
+    <string name="e0354" id="354" flag="0">Penonton</string>
+    <string name="e0355" id="355" flag="0">Juri</string>
+    <string name="e0356" id="356" flag="0">Pengamat</string>
+    <string name="e0357" id="357" flag="0">Izinkan penonton</string>
+    <string name="e0358" id="358" flag="0">Izinkan juri</string>
+    <string name="e0359" id="359" flag="0">Host mengizinkan penonton</string>
+    <string name="e0360" id="360" flag="0">Host menonaktifkan penonton</string>
+    <string name="e0361" id="361" flag="0">Host telah mengizinkan juri</string>
+    <string name="e0362" id="362" flag="0">Host menonaktifkan juri</string>
+    <string name="e0363" id="363" flag="0">Host telah mengeluarkanmu dari game</string>
+    <string name="e0364" id="364" flag="0">tidak ditemukan.</string>
+    <string name="e0365" id="365" flag="0">Segarkan Daftar</string>
+    <string name="e0366" id="366" flag="0">Kirim</string>
+    <string name="e0367" id="367" flag="0">Bisik</string>
+    <string name="e0368" id="368" flag="0">Percakapan</string>
+    <string name="e0369" id="369" flag="0">Nama</string>
+    <string name="e0370" id="370" flag="0">Agresivitas</string>
+    <string name="e0371" id="371" flag="0">Kecerdikan</string>
+    <string name="e0372" id="372" flag="0">Eksplorasi</string>
+    <string name="e0373" id="373" flag="0">Pelecehan</string>
+    <string name="e0374" id="374" flag="0">Kecerdasan</string>
+    <string name="e0375" id="375" flag="0">Rentang Perhatian</string>
+    <string name="e0376" id="376" flag="0">Penggunaan Battle Gear</string>
+    <string name="e0377" id="377" flag="0">Memori</string>
+    <string name="e0378" id="378" flag="0">Penggunaan Kuda</string>
+    <string name="e0379" id="379" flag="0">Penggunaan Hero</string>
+    <string name="e0380" id="380" flag="0">Penggunaan Penyembuh</string>
+    <string name="e0381" id="381" flag="0">Kamu harus punya Winter of the Wolf terpasang untuk memuat game ini</string>
+    <string name="e0382" id="382" flag="0">Internet - Galaxy</string>
+    <string name="e0383" id="383" flag="0">Tidak dapat terhubung ke jaringan Galaxy</string>
+    <string name="e0384" id="384" flag="0">Mengotorisasi jaringan Galaxy...</string>
+    <string name="e0385" id="385" flag="0">Membuat lobi...</string>
+    <string name="e0386" id="386" flag="0">Bergabung ke lobby...</string>
+    <string name="e0387" id="387" flag="0">Internet - Steam</string>
+    <string name="e0388" id="388" flag="0">Tidak bisa terhubung ke jaringan Steam</string>
+    <string name="e0389" id="389" flag="0">Mengotorisasi jaringan Steam...</string>
+    <string name="e0390" id="390" flag="0">[HAL ZE BARU DI SINI]</string>
+    <string name="e0391" id="391" flag="0">Simpan Info Crash ke folder /Dumps</string>
+    <string name="e0392" id="392" flag="0">Pengaturan ini akan menyimpan informasi penting jika game crash. Penting untuk laporan dev.</string>
+    <string name="e0393" id="393" flag="0">Unit berjalan secara bawaan</string>
+    <string name="e0394" id="394" flag="0">Unit akan berjalan secara default. Klik dua kali atau tahan ALT untuk membuat mereka berlari.</string>
+    <string name="e0395" id="395" flag="0">Unit akan berlari secara default. Tahan ALT untuk membuat mereka berjalan.</string>
+    <string name="e0396" id="396" flag="0">Unit serang-bergerak secara bawaan</string>
+    <string name="e0397" id="397" flag="0">Unit secara bawaan bergerak menyerang. Tahan CTRL untuk membuat mereka bergerak paksa.</string>
+    <string name="e0398" id="398" flag="0">Unit bergerak paksa secara default. Tahan CTRL untuk membuat mereka attack-move.</string>
+    <string name="e0399" id="399" flag="0">Pengaturan ini akan mengganti/menghapus semua efek darah dan gore dalam game.</string>
+    <string name="e0400" id="400" flag="0">Mode lanjutan untuk pemain berpengalaman. Lanjutkan?</string>
+    <string name="e0401" id="401" flag="0">%GPU_NAME%</string>
+    <string name="e0402" id="402" flag="0">m</string>
+    <string name="e0403" id="403" flag="0">n</string>
+    <string name="e0404" id="404" flag="0">o</string>
+    <string name="e0405" id="405" flag="0">p</string>
+    <string name="e0406" id="406" flag="0">Jendela Tanpa Bingkai</string>
+    <string name="e0407" id="407" flag="0">Fitur ini mengharuskan game dijalankan dengan hak administrator, jika tidak, tidak akan berfungsi.</string>
+    <string name="e0408" id="408" flag="0">Mode Jendela</string>
+    <string name="e0409" id="409" flag="0">Restart game diperlukan agar perubahan berlaku.</string>
+    <string name="e0410" id="410" flag="0">Bahasa Teks</string>
+    <string name="e0411" id="411" flag="0">WIP - Segera Hadir...</string>
+    <string name="e0412" id="412" flag="0">English</string>
+    <string name="e0413" id="413" flag="0">Bahasa Jerman</string>
+    <string name="e0414" id="414" flag="0">Bahasa Prancis</string>
+    <string name="e0415" id="415" flag="0">Rusia</string>
+    <string name="e0416" id="416" flag="0">Bahasa Spanyol</string>
+    <string name="e0417" id="417" flag="0">Bahasa Polandia</string>
+    <string name="e0418" id="418" flag="0">Bahasa Italia</string>
+    <string name="e0419" id="419" flag="0">y</string>
+    <string name="e0420" id="420" flag="0">Bahasa Suara</string>
+    <string name="e0421" id="421" flag="0">y</string>
+    <string name="e0422" id="422" flag="0">Bahasa Vietnam</string>
+    <string name="e0423" id="423" flag="0">Bahasa Thai</string>
+    <string name="e0424" id="424" flag="0">Filipino</string>
+    <string name="e0425" id="425" flag="0">Bahasa Portugis</string>
+    <string name="e0426" id="426" flag="0">Bahasa Ceko</string>
+    <string name="e0427" id="427" flag="0">y</string>
+    <string name="e0428" id="428" flag="0">y</string>
+    <string name="e0429" id="429" flag="0">y</string>
+    <string name="e0430" id="430" flag="0">y</string>
+</resources>
