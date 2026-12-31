@@ -1,12 +1,12 @@
 [![English](https://flagcdn.com/w20/gb.png) English](../README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
 
-# Jazyky Battle Realms
+# Jazyky Battle Realms — Čeština
 
-Všechny viditelné texty Android portu, jeden soubor na jazyk: [`cs/strings.txt`](../cs/strings.txt) obsahuje launcher a panel, text hry i titulky dialogů pohromadě. Pokud tento jazyk zní v portu neobratně, opravuje se právě tento soubor. [`index.txt`](../index.txt) uvádí jazyky a jejich pokrytí.
+Všechny viditelné texty Android portu, jeden soubor na jazyk. Čeština je kompletní: [`cs/strings.txt`](../cs/strings.txt) obsahuje 917 textů launcheru a panelu, 4 206 textů hry a 2 117 řádků titulků dialogů, celkem 7 240 textů. Pokud čeština v portu zní neobratně, opravuje se právě tento soubor. [`index.txt`](../index.txt) uvádí jazyky a stav každého z nich.
 
-**[Otevřít český textový soubor](../cs/strings.txt)**
+**[Otevřít český textový soubor (Čeština)](../cs/strings.txt)**
 
-Nejsou tu žádné herní assety. Žádné audio, obrázky ani originální soubory hry v této složce — jen přeložený text. Angličtina je výchozí a zdrojem textu launcheru a panelu. Originální anglický text hry a titulků se tu nezveřejňuje; zůstává ve vaší kopii hry, indonéský pack je proto referencí struktury a štítků této oblasti, k překladu podle vlastní kopie.
+Nejsou tu žádné herní assety — žádné audio, obrázky ani originální soubory hry, jen přeložený text. Angličtina je výchozí jazyk a zdroj textu launcheru a panelu; anglický pack obsahuje 917 textů launcheru a panelu. Každý další jazykový pack je kompletní a obsahuje všech 7 240 textů.
 
 ## Pokrytí
 
@@ -14,23 +14,23 @@ Nejsou tu žádné herní assety. Žádné audio, obrázky ani originální soub
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
-Kompletní sada má 7 240 textů: 917 launcheru a panelu, 4 206 textů hry a 2 117 řádků titulků. „V tomto packu“ počítá přeložený text uložený tady. „Viditelné ve hře“ počítá vše, co hráč vidí: když pack ještě nemá vlastní text hry nebo titulků, port ukáže originální text ze souborů hry hráče — text existuje, jen to není překlad uložený v tomto packu.
+Čísla v tabulce uvádějí počet textů uložených v jednotlivých packách. Kompletní pack má 917 + 4 206 + 2 117 = 7 240 textů.
 
-| Jazyk | Launcher a panel | Text hry | Titulky | V tomto packu | Viditelné ve hře |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4 206 | 2 117 | 7 240 | 7 240 |
-| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4 206 · ze souborů hry | 2 117 | 3 034 | 7 240 |
-| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4 206 · ze souborů hry | 2 117 | 3 034 | 7 240 |
-| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4 206 · ze souborů hry | 2 117 | 3 034 | 7 240 |
-| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
-| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4 206 · ze souborů hry | 2 117 · ze souborů hry | 917 | 7 240 |
+| Jazyk | Launcher a panel | Text hry | Titulky | Celkem |
+| --- | ---: | ---: | ---: | ---: |
+| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4 206 | 2 117 | 7 240 |
 
 ## Jak opravit překlad
 
@@ -56,38 +56,37 @@ To je vše. Automatická kontrola běží na vašem pull requestu a ukáže pře
 
 ## Formát packu
 
-Tento pack (`cs/strings.txt`) začíná takto:
+Pack Čeština (`cs/strings.txt`) má tento formát:
 
 ```ini
 [language]
 code = cs
-name = Czech
+name = Čeština
 ui = complete
-game = fallback-stock
+game = complete
 subtitle = complete
 
 [ui]
 send_log_now = Odeslat log nyní
-[game]
-!untranslated fallback=stock-game
+[game:console_tooltips]
+e0053@53:0 = Spearmen způsobují větší poškození.
 [subtitle:Dragon_Dialogue/Arah]
 e0000@210:0 = Tak se naše cesty znovu kříží.
 ```
 
 - `[ui]` — launcher, panel a nastavení. Angličtina je zdroj; každý jazyk nese stejné štítky ve stejném pořadí.
-- `[game:<file>]` a `[subtitle:<folder>/<file>]` — text hry a titulky dialogů. Štítek nese záznam, který text nahrazuje (`e0001@1:0`); nikdy ho neměňte.
-- Jazyk bez vlastního textu hry nebo titulků to říká jasně značkou `!untranslated`. Port pak ukáže originální text ze souborů hry hráče. Přeložit tuto oblast znamená nahradit značku sekcemi z indonéského packu, přeloženými podle vlastní kopie, a označit ji `complete` v `[language]` a `index.txt`.
+- `[game:<file>]` a `[subtitle:<folder>/<file>]` — text hry a titulky dialogů. Štítek nese záznam, který text nahrazuje (`e0053@53:0`); nikdy ho neměňte.
+- Stav `complete` znamená, že je daná oblast v packu přeložená celá. Čeština má `complete` u launcheru a panelu, textu hry i titulků.
+- Stav `fallback-stock` znamená, že pack pro danou oblast neobsahuje vlastní překlad a port použije původní text hry. Značka `!untranslated fallback=stock-game` v sekci `[game]` nebo `[subtitle]` znamená totéž pro celou sekci. V českém packu se ani `fallback-stock`, ani `!untranslated` nepoužívá.
 
 Upravujte jen text za ` = `. Placeholdery jako `%s`, `%d` a `%1$s` nechte přesně tak. Escape: `\\` zpětné lomítko, `\n` nový řádek, `\t`, `\r` a `\s` mezera na okraji textu. Krátké štítky zůstávají krátké — tlačítko dvakrát delší než anglické se na obrazovku telefonu nevejde.
 
 ## Přidání jazyka
 
-Zkopírujte složku `en/` a kopii přejmenujte kódem svého jazyka (například `ja/` pro japonštinu). V kopii nastavte `code` a `name` v sekci `[language]` nahoře a přeložte text za každým `=` v `[ui]`. Značky `[game]` a `[subtitle]` mohou zůstat — port ukáže text ze souborů hry hráče, dokud někdo nepřeloží i tuto oblast. Přidejte řádek svého jazyka do `index.txt` a otevřete pull request, jeden jazyk na žádost. Nový jazyk launcheru potřebuje i položku menu, přidáme ji při sloučení překladu.
+Zkopírujte složku `en/` a kopii přejmenujte kódem svého jazyka (například `ja/` pro japonštinu). V kopii nastavte `code` a `name` v sekci `[language]` nahoře — `name` je název jazyka v jeho vlastním jazyce — a přeložte text za každým `=` v `[ui]`. Značky `[game]` a `[subtitle]` mohou zůstat, dokud není přeložený i text hry a titulky; jejich význam vysvětluje část Formát packu výše. K dokončení packu nahraďte značky sekcemi z kompletního packu, přeložte je a nastavte `ui`, `game` i `subtitle` na `complete` v `[language]` a v `index.txt`. Přidejte řádek svého jazyka do `index.txt` a otevřete pull request, jeden jazyk na žádost. Nový jazyk launcheru potřebuje i položku menu, přidáme ji při sloučení překladu.
 
 [`glossary.md`](../glossary.md) uvádí termíny, které musí zůstat, a [`tools/validate.py`](../tools/validate.py) je kontrola, kterou CI spouští na každém pull requestu.
 
 ## Přispěvatelé
 
-Překladatelé jsou uvedeni tady a v poznámkách k vydání.
-
-- Text hry a titulky indonésky, česky, filipínsky a portugalsky a text launcheru ve 13 jazycích: UnknuwProjects
+- UnknuwProjects

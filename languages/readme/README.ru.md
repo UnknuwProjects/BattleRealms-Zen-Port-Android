@@ -1,12 +1,12 @@
 [![English](https://flagcdn.com/w20/gb.png) English](../README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
 
-# Языки Battle Realms
+# Языки Battle Realms — Русский
 
-Все видимые тексты Android-порта, один файл на язык: [`ru/strings.txt`](../ru/strings.txt) содержит лаунчер и панель, текст игры и субтитры диалогов вместе. Если этот язык звучит в порте неуклюже, исправлять нужно именно этот файл. [`index.txt`](../index.txt) перечисляет языки и покрытие каждого.
+Все видимые тексты Android-порта, один файл на язык. Русский полный: [`ru/strings.txt`](../ru/strings.txt) содержит 917 текстов лаунчера и панели, 4 206 текстов игры и 2 117 строк субтитров диалогов, всего 7 240 текстов. Если русский звучит в порте неуклюже, исправлять нужно именно этот файл. [`index.txt`](../index.txt) перечисляет языки и состояние каждого.
 
-**[Открыть русский текстовый файл](../ru/strings.txt)**
+**[Открыть текстовый файл: Русский](../ru/strings.txt)**
 
-Здесь нет игровых ресурсов. Ни звука, ни картинок, ни оригинальных файлов игры в этой папке — только переведённый текст. Английский — язык по умолчанию и источник текста лаунчера и панели. Оригинальный английский текст игры и субтитров здесь не публикуется; он остаётся в вашей копии игры, поэтому индонезийский пак — референс структуры и меток этой области, переводить нужно по своей копии.
+Здесь нет игровых ресурсов — ни звука, ни картинок, ни оригинальных файлов игры, только переведённый текст. Английский — язык по умолчанию и источник текста лаунчера и панели; английский пак содержит 917 текстов лаунчера и панели. Каждый другой языковой пак полный и содержит все 7 240 текстов.
 
 ## Покрытие
 
@@ -14,23 +14,23 @@
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
-Полный набор — 7 240 текстов: 917 лаунчера и панели, 4 206 текстов игры и 2 117 строк субтитров. «В этом паке» считает переведённый текст, хранящийся здесь. «Видно в игре» считает всё, что видит игрок: если у пака ещё нет своего текста игры или субтитров, порт показывает оригинальный текст из файлов игры игрока — текст есть, просто это не перевод, хранящийся в этом паке.
+Числа в таблице показывают, сколько текстов хранится в каждом паке. Полный пак — это 917 + 4 206 + 2 117 = 7 240 текстов.
 
-| Язык | Лаунчер и панель | Текст игры | Субтитры | В этом паке | Видно в игре |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4 206 | 2 117 | 7 240 | 7 240 |
-| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4 206 · из файлов игры | 2 117 | 3 034 | 7 240 |
-| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4 206 · из файлов игры | 2 117 | 3 034 | 7 240 |
-| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4 206 · из файлов игры | 2 117 | 3 034 | 7 240 |
-| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
-| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4 206 · из файлов игры | 2 117 · из файлов игры | 917 | 7 240 |
+| Язык | Лаунчер и панель | Текст игры | Субтитры | Всего |
+| --- | ---: | ---: | ---: | ---: |
+| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4 206 | 2 117 | 7 240 |
 
 ## Как исправить перевод
 
@@ -56,38 +56,37 @@
 
 ## Формат пака
 
-Этот пак (`ru/strings.txt`) начинается так:
+Пак Русский (`ru/strings.txt`) имеет такой формат:
 
 ```ini
 [language]
 code = ru
-name = Russian
+name = Русский
 ui = complete
-game = fallback-stock
-subtitle = fallback-stock
+game = complete
+subtitle = complete
 
 [ui]
 send_log_now = Отправить лог сейчас
-[game]
-!untranslated fallback=stock-game
-[subtitle]
-!untranslated fallback=stock-game
+[game:console_tooltips]
+e0053@53:0 = Spearmen наносят больше урона.
+[subtitle:Dragon_Dialogue/Arah]
+e0000@210:0 = Итак, наши пути снова пересеклись.
 ```
 
 - `[ui]` — лаунчер, панель и настройки. Английский — источник; каждый язык несёт те же метки в том же порядке.
-- `[game:<file>]` и `[subtitle:<folder>/<file>]` — текст игры и субтитры диалогов. Метка несёт запись, которую заменяет текст (`e0001@1:0`); никогда не меняйте её.
-- Язык без своего текста игры или субтитров говорит об этом прямо маркером `!untranslated`. Порт тогда показывает оригинальный текст из файлов игры игрока. Перевести эту область — заменить маркер секциями из индонезийского пака, переведёнными по своей копии, и отметить её `complete` в `[language]` и `index.txt`.
+- `[game:<file>]` и `[subtitle:<folder>/<file>]` — текст игры и субтитры диалогов. Метка несёт запись, которую заменяет текст (`e0053@53:0`); никогда не меняйте её.
+- Состояние `complete` означает, что эта область переведена в паке полностью. У русского `complete` у лаунчера и панели, текста игры и субтитров.
+- Состояние `fallback-stock` означает, что пак не содержит собственного перевода этой области и порт использует оригинальный текст игры. Маркер `!untranslated fallback=stock-game` в секции `[game]` или `[subtitle]` означает то же самое для всей секции. Русский пак не использует ни `fallback-stock`, ни `!untranslated`.
 
 Правьте только текст после ` = `. Оставляйте плейсхолдеры вроде `%s`, `%d` и `%1$s` как есть. Экранирование: `\\` обратный слеш, `\n` новая строка, `\t`, `\r` и `\s` пробел на краю текста. Короткие метки остаются короткими — кнопка вдвое длиннее английской не влезет на экран телефона.
 
 ## Добавление языка
 
-Скопируйте папку `en/` и переименуйте копию кодом своего языка (например `ja/` для японского). В копии задайте `code` и `name` в секции `[language]` сверху и переведите текст после каждого `=` в `[ui]`. Маркеры `[game]` и `[subtitle]` могут остаться — порт показывает текст из файлов игры игрока, пока кто-нибудь не переведёт и эту область. Добавьте строку своего языка в `index.txt` и откройте pull request, один язык на запрос. Новому языку лаунчера нужен и пункт меню, мы добавим его при слиянии перевода.
+Скопируйте папку `en/` и переименуйте копию кодом своего языка (например `ja/` для японского). В копии задайте `code` и `name` в секции `[language]` сверху — `name` это название языка на нём самом — и переведите текст после каждого `=` в `[ui]`. Маркеры `[game]` и `[subtitle]` могут остаться, пока текст игры и субтитры тоже не переведены; их значение объясняет раздел Формат пака выше. Чтобы завершить пак, замените маркеры секциями из полного пака, переведите их и задайте `ui`, `game` и `subtitle` значение `complete` в `[language]` и `index.txt`. Добавьте строку своего языка в `index.txt` и откройте pull request, один язык на запрос. Новому языку лаунчера нужен и пункт меню, мы добавим его при слиянии перевода.
 
 [`glossary.md`](../glossary.md) перечисляет термины, которые должны остаться, а [`tools/validate.py`](../tools/validate.py) — проверка, которую CI запускает на каждом pull request.
 
 ## Участники
 
-Переводчики указаны здесь и в заметках релиза.
-
-- Текст игры и субтитры на индонезийском, чешском, филиппинском и португальском и текст лаунчера на 13 языках: UnknuwProjects
+- UnknuwProjects

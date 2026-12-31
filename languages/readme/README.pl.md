@@ -6,7 +6,7 @@ Wszystkie widoczne teksty portu na Androida, jeden plik na język: [`pl/strings.
 
 **[Otwórz polski plik tekstowy](../pl/strings.txt)**
 
-Nie ma tu zasobów gry. Żadnego audio, obrazów ani oryginalnych plików gry w tym folderze — tylko przetłumaczony tekst. Angielski jest domyślny i jest źródłem tekstu launchera i panelu. Oryginalny angielski tekst gry i napisów nie jest tu publikowany; zostaje w twojej kopii gry, więc indonezyjski pack jest odniesieniem dla struktury i etykiet tego obszaru, do tłumaczenia na podstawie własnej kopii.
+Nie ma tu zasobów gry. Żadnego audio, obrazów ani oryginalnych plików gry w tym folderze — tylko przetłumaczony tekst. Angielski jest domyślny i jest źródłem tekstu launchera i panelu. Oryginalny angielski tekst gry i napisów nie jest tu publikowany; zostaje w twojej kopii gry. Polski pack jest kompletny: zawiera tekst launchera i panelu, tekst gry i napisy dialogów.
 
 ## Pokrycie
 
@@ -14,23 +14,23 @@ Nie ma tu zasobów gry. Żadnego audio, obrazów ani oryginalnych plików gry w 
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
-Pełny zestaw ma 7 240 tekstów: 917 launchera i panelu, 4 206 tekstu gry i 2 117 linii napisów. „W tym packu” liczy przetłumaczony tekst zapisany tutaj. „Widoczne w grze” liczy wszystko, co widzi gracz: gdy pack nie ma jeszcze własnego tekstu gry lub napisów, port pokazuje oryginalny tekst z plików gry gracza — tekst istnieje, tylko nie jest tłumaczeniem zapisanym w tym packu.
+Pełny zestaw ma 7 240 tekstów: 917 launchera i panelu, 4 206 tekstu gry i 2 117 linii napisów. „W tym packu” liczy tekst zapisany tutaj, a „Widoczne w grze” wszystko, co widzi gracz. Wszystkie packi poza angielskim są kompletne i mają po 7 240 tekstów; angielski pack zawiera 917 tekstów launchera i panelu.
 
-| Język | Launcher i panel | Tekst gry | Napisy | W tym packu | Widoczne w grze |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4 206 | 2 117 | 7 240 | 7 240 |
-| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4 206 · z plików gry | 2 117 | 3 034 | 7 240 |
-| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4 206 · z plików gry | 2 117 | 3 034 | 7 240 |
-| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4 206 · z plików gry | 2 117 | 3 034 | 7 240 |
-| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
-| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4 206 · z plików gry | 2 117 · z plików gry | 917 | 7 240 |
+| Język | Launcher i panel | Tekst gry | Napisy | Widoczne w grze |
+| --- | ---: | ---: | ---: | ---: |
+| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4 206 | 2 117 | 7 240 |
 
 ## Jak poprawić tłumaczenie
 
@@ -61,33 +61,31 @@ Ten pack (`pl/strings.txt`) zaczyna się tak:
 ```ini
 [language]
 code = pl
-name = Polish
+name = Polski
 ui = complete
-game = fallback-stock
-subtitle = fallback-stock
+game = complete
+subtitle = complete
 
 [ui]
 send_log_now = Wyślij log teraz
-[game]
-!untranslated fallback=stock-game
-[subtitle]
-!untranslated fallback=stock-game
+[game:console_tooltips]
+e0053@53:0 = Włócznicy zadają większe obrażenia.
+[subtitle:Dragon_Dialogue/Arah]
+e0000@210:0 = Więc nasze drogi znów się krzyżują.
 ```
 
 - `[ui]` — launcher, panel i ustawienia. Angielski jest źródłem; każdy język ma te same etykiety w tej samej kolejności.
 - `[game:<file>]` i `[subtitle:<folder>/<file>]` — tekst gry i napisy dialogów. Etykieta niesie wpis, który tekst zastępuje (`e0001@1:0`); nigdy jej nie zmieniaj.
-- Język bez własnego tekstu gry lub napisów mówi to wprost znacznikiem `!untranslated`. Port pokazuje wtedy oryginalny tekst z plików gry gracza. Przetłumaczenie tego obszaru to zastąpienie znacznika sekcjami z indonezyjskiego packa, przetłumaczonymi na podstawie własnej kopii, i oznaczenie go `complete` w `[language]` i `index.txt`.
+- Status w `[language]`: `complete` oznacza, że obszar jest kompletny w packu. `fallback-stock` wraz ze znacznikiem `!untranslated fallback=stock-game` w `[game]` lub `[subtitle]` oznacza, że pack nie ma własnego tłumaczenia tego obszaru i port pokazuje oryginalny tekst z plików gry gracza. Polski pack ma status `complete` we wszystkich trzech obszarach: `ui`, `game` i `subtitle`.
 
 Edytuj tylko tekst po ` = `. Zostaw placeholdery jak `%s`, `%d` i `%1$s` bez zmian. Escape: `\\` to ukośnik wsteczny, `\n` nowa linia, `\t`, `\r` i `\s` spacja na brzegu tekstu. Krótkie etykiety zostają krótkie — przycisk dwa razy dłuższy od angielskiego nie zmieści się na ekranie telefonu.
 
 ## Dodawanie języka
 
-Skopiuj folder `en/` i zmień nazwę kopii na kod swojego języka (na przykład `ja/` dla japońskiego). W kopii ustaw `code` i `name` w sekcji `[language]` na górze, potem przetłumacz tekst po każdym `=` w `[ui]`. Znaczniki `[game]` i `[subtitle]` mogą zostać — port pokazuje tekst z plików gry gracza, aż ktoś przetłumaczy też ten obszar. Dodaj linię swojego języka do `index.txt` i otwórz pull request, jeden język na zgłoszenie. Nowy język launchera potrzebuje też pozycji menu, dodajemy ją przy łączeniu tłumaczenia.
+Skopiuj folder `en/` i zmień nazwę kopii na kod swojego języka (na przykład `ja/` dla japońskiego). W kopii ustaw `code` i `name` w sekcji `[language]` na górze, potem przetłumacz tekst po każdym `=` w `[ui]`. Dla tekstu gry i napisów możesz zacząć od `game = fallback-stock` i `subtitle = fallback-stock` w `[language]` oraz znacznika `!untranslated fallback=stock-game` w `[game]` i `[subtitle]`: oznacza to, że te obszary nie mają jeszcze własnego tłumaczenia w nowym packu i port pokazuje oryginalny tekst z plików gry gracza. Gdy obszar będzie gotowy, zastąp znacznik jego przetłumaczonymi sekcjami i oznacz go jako `complete`. Dodaj linię swojego języka do `index.txt` i otwórz pull request, jeden język na zgłoszenie. Nowy język launchera potrzebuje też pozycji menu, dodajemy ją przy łączeniu tłumaczenia.
 
 [`glossary.md`](../glossary.md) wymienia terminy, które muszą zostać bez zmian, a [`tools/validate.py`](../tools/validate.py) to sprawdzacz uruchamiany przez CI na każdym pull requeście.
 
 ## Współtwórcy
 
-Tłumacze są wymieniani tutaj i w notatkach wydania.
-
-- Tekst gry i napisy po indonezyjsku, czesku, filipińsku i portugalsku oraz tekst launchera w 13 językach: UnknuwProjects
+- UnknuwProjects

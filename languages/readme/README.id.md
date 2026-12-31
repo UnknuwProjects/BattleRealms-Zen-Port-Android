@@ -6,31 +6,31 @@ Semua teks port Android yang terlihat pemain, satu file per bahasa: [`id/strings
 
 **[Buka file teks Bahasa Indonesia](../id/strings.txt)**
 
-Tidak ada aset game di sini. Tidak ada audio, gambar, atau file game asli di folder ini — hanya teks terjemahan. English adalah bahasa bawaan dan sumber teks launcher dan panel. Teks game dan subtitle Inggris asli tidak diterbitkan di sini; teks itu tetap di copy game milikmu, jadi pack Indonesia adalah referensi struktur dan label area tersebut, untuk diterjemahkan terhadap copy game milikmu sendiri.
+Tidak ada aset game di sini. Tidak ada audio, gambar, atau file game asli di folder ini — hanya teks terjemahan. English adalah bahasa bawaan dan sumber teks launcher dan panel. Teks game dan subtitle Inggris asli tidak diterbitkan di sini. Pack Bahasa Indonesia lengkap: 917 teks launcher dan panel, 4.206 teks dalam game, dan 2.117 baris subtitle.
 
 ## Cakupan
 
 ![Languages](https://img.shields.io/badge/languages-13-blue)
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
-![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
+![Full pack](https://img.shields.io/badge/full_pack-7240_strings-green)
 
-Satu set lengkap berisi 7.240 teks: 917 teks launcher dan panel, 4.206 teks dalam game, dan 2.117 baris subtitle. “Di pack ini” menghitung teks terjemahan yang tersimpan di sini. “Tampil di game” menghitung semua yang dilihat pemain: bila pack belum punya teks game atau subtitle sendiri, port menampilkan teks asli dari file game milik pemain — teksnya ada, hanya bukan terjemahan yang tersimpan di pack ini.
+Satu set lengkap berisi 7.240 teks: 917 teks launcher dan panel, 4.206 teks dalam game, dan 2.117 baris subtitle. Semua 12 bahasa terjemahan berstatus lengkap, masing-masing pack berisi penuh 7.240 teks. English adalah bahasa sumber: 917 teks launcher dan panelnya tersimpan di sini, sedangkan teks game dan subtitle Inggris asli tidak diterbitkan di sini.
 
-| Bahasa | Launcher & panel | Teks game | Subtitle | Di pack ini | Tampil di game |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4.206 | 2.117 | 7.240 | 7.240 |
-| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4.206 · dari file game | 2.117 | 3.034 | 7.240 |
-| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4.206 · dari file game | 2.117 | 3.034 | 7.240 |
-| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4.206 · dari file game | 2.117 | 3.034 | 7.240 |
-| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
-| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4.206 · dari file game | 2.117 · dari file game | 917 | 7.240 |
+| Bahasa | Launcher & panel | Teks game | Subtitle | Total |
+| --- | ---: | ---: | ---: | ---: |
+| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Čeština](https://flagcdn.com/w20/cs.png) Čeština](README.cs.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Filipino](https://flagcdn.com/w20/fil.png) Filipino](README.fil.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Tiếng Việt](https://flagcdn.com/w20/vi.png) Tiếng Việt](README.vi.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4.206 | 2.117 | 7.240 |
 
 ## Cara memperbaiki terjemahan
 
@@ -61,7 +61,7 @@ Pack ini (`id/strings.txt`) diawali seperti ini:
 ```ini
 [language]
 code = id
-name = Indonesian
+name = Bahasa Indonesia
 ui = complete
 game = complete
 subtitle = complete
@@ -76,18 +76,16 @@ e0000@210:0 = Jadi, jalan kita bersilangan lagi.
 
 - `[ui]` — launcher, panel, dan pengaturan. English adalah sumbernya; semua bahasa membawa label yang sama dengan urutan yang sama.
 - `[game:<file>]` dan `[subtitle:<folder>/<file>]` — teks dalam game dan subtitle dialog. Labelnya membawa entri yang diganti teks itu (`e0001@1:0`); jangan diubah.
-- Bahasa yang belum punya teks game atau subtitle sendiri menyatakannya jelas dengan penanda `!untranslated`. Port lalu menampilkan teks asli dari file game milik pemain. Menerjemahkan area itu berarti mengganti penanda dengan section dari pack Indonesia, diterjemahkan terhadap copy game milikmu, lalu menandainya `complete` di `[language]` dan `index.txt`.
+- Nilai status di `[language]`: `complete` artinya area itu lengkap tersimpan di pack. `fallback-stock`, dengan penanda `!untranslated` di section-nya, artinya teks area itu tidak tersimpan di sini dan port menampilkan teks asli dari game pemain — begitu cara teks game dan subtitle English di sini, karena teks aslinya tidak diterbitkan. Semua bahasa terjemahan berstatus `complete` di ketiga area.
 
 Edit hanya teks sesudah ` = `. Pertahankan placeholder seperti `%s`, `%d`, dan `%1$s` apa adanya. Escape: `\\` untuk backslash, `\n` untuk baris baru, `\t`, `\r`, dan `\s` untuk spasi di tepi teks. Label pendek tetap pendek — tombol dua kali panjang English tidak muat di layar HP.
 
 ## Menambah bahasa
 
-Copy folder `en/` dan ganti nama copy-nya dengan kode bahasamu (misalnya `ja/` untuk Jepang). Di copy itu, isi `code` dan `name` di section `[language]` di atas, lalu terjemahkan teks sesudah tiap `=` di `[ui]`. Penanda `[game]` dan `[subtitle]` boleh tetap — port menampilkan teks dari file game milik pemain sampai ada yang menerjemahkan area itu juga. Tambah satu baris bahasamu ke `index.txt`, lalu buka pull request, satu bahasa per request. Bahasa launcher baru juga perlu entri menu, kami tambahkan saat terjemahannya digabung.
+Salin folder `en/` dan ganti nama salinannya dengan kode bahasamu (misalnya `ja/` untuk bahasa Jepang). Di salinan itu, isi `code` dan `name` di section `[language]` di atas, lalu terjemahkan teks sesudah tiap `=` di `[ui]`. Penanda `[game]` dan `[subtitle]` boleh tetap dulu — `!untranslated` di situ artinya area itu belum diterjemahkan dan port menampilkan teks asli dari game pemain. Untuk menerjemahkan area itu juga, ganti penanda dengan section `[game:<file>]` dan `[subtitle:<folder>/<file>]` memakai label yang sama seperti pack lengkap, lalu ubah status area itu menjadi `complete` (lengkap diterjemahkan) di `[language]` dan `index.txt`. Tambah satu baris bahasamu ke `index.txt`, lalu buka pull request, satu bahasa per request. Bahasa launcher baru juga perlu entri menu, kami tambahkan saat terjemahannya digabung.
 
 [`glossary.md`](../glossary.md) mendaftar istilah yang harus tetap, dan [`tools/validate.py`](../tools/validate.py) adalah pemeriksa yang dijalankan CI di tiap pull request.
 
 ## Kontributor
 
-Penerjemah dikreditkan di sini dan di catatan rilis.
-
-- Teks game dan subtitle Indonesia, Ceko, Filipino, dan Portugis, serta teks launcher 13 bahasa: UnknuwProjects
+- UnknuwProjects

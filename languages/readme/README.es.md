@@ -6,31 +6,31 @@ Todos los textos visibles del port de Android, un archivo por idioma: [`es/strin
 
 **[Abrir el archivo de texto en español](../es/strings.txt)**
 
-Aquí no hay recursos del juego. No hay audio, ni imágenes, ni archivos originales del juego en esta carpeta: solo texto traducido. El inglés es el idioma por defecto y la fuente del texto del launcher y el panel. El texto original en inglés del juego y los subtítulos no se publica aquí; queda en tu propia copia del juego, así que el pack indonesio es la referencia de estructura y etiquetas de esa zona, para traducir contra tu propia copia.
+Aquí no hay recursos del juego. No hay audio, ni imágenes, ni archivos originales del juego en esta carpeta: solo texto traducido. El inglés es el idioma por defecto y la fuente del texto del launcher y el panel. El texto original en inglés del juego y los subtítulos no se publica aquí. El pack en español está completo: 917 textos del launcher y el panel, 4.206 textos del juego y 2.117 líneas de subtítulos.
 
 ## Cobertura
 
 ![Languages](https://img.shields.io/badge/languages-13-blue)
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
-![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
+![Full pack](https://img.shields.io/badge/full_pack-7240_strings-green)
 
-Un conjunto completo tiene 7.240 textos: 917 del launcher y el panel, 4.206 del juego y 2.117 líneas de subtítulos. «En este pack» cuenta el texto traducido guardado aquí. «Visible en el juego» cuenta todo lo que ve el jugador: si un pack aún no tiene texto propio del juego o de subtítulos, el port muestra el texto original de los archivos del juego del propio jugador; el texto está, solo que no es una traducción guardada en este pack.
+Un conjunto completo tiene 7.240 textos: 917 del launcher y el panel, 4.206 del juego y 2.117 líneas de subtítulos. Los 12 idiomas traducidos están completos, con los 7.240 textos completos en cada pack. El inglés es el idioma fuente: sus 917 textos del launcher y el panel se guardan aquí, y el texto original en inglés del juego y los subtítulos no se publica aquí.
 
-| Idioma | Launcher y panel | Texto del juego | Subtítulos | En este pack | Visible en el juego |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4.206 | 2.117 | 7.240 | 7.240 |
-| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4.206 · desde los archivos del juego | 2.117 | 3.034 | 7.240 |
-| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4.206 · desde los archivos del juego | 2.117 | 3.034 | 7.240 |
-| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4.206 · desde los archivos del juego | 2.117 | 3.034 | 7.240 |
-| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
-| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4.206 · desde los archivos del juego | 2.117 · desde los archivos del juego | 917 | 7.240 |
+| Idioma | Launcher y panel | Texto del juego | Subtítulos | Total |
+| --- | ---: | ---: | ---: | ---: |
+| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Čeština](https://flagcdn.com/w20/cs.png) Čeština](README.cs.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Filipino](https://flagcdn.com/w20/fil.png) Filipino](README.fil.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Tiếng Việt](https://flagcdn.com/w20/vi.png) Tiếng Việt](README.vi.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4.206 | 2.117 | 7.240 |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4.206 | 2.117 | 7.240 |
 
 ## Cómo corregir una traducción
 
@@ -61,33 +61,31 @@ Este pack (`es/strings.txt`) empieza así:
 ```ini
 [language]
 code = es
-name = Spanish
+name = Español
 ui = complete
-game = fallback-stock
-subtitle = fallback-stock
+game = complete
+subtitle = complete
 
 [ui]
 send_log_now = Enviar registro ahora
-[game]
-!untranslated fallback=stock-game
-[subtitle]
-!untranslated fallback=stock-game
+[game:console_tooltips]
+e0002@2:0 = Arroz cultivado
+[subtitle:Dragon_Dialogue/Arah]
+e0000@210:0 = Así que nuestros caminos se cruzan de nuevo.
 ```
 
 - `[ui]`: launcher, panel y ajustes. El inglés es la fuente; cada idioma lleva las mismas etiquetas en el mismo orden.
 - `[game:<file>]` y `[subtitle:<folder>/<file>]`: texto del juego y subtítulos de diálogos. La etiqueta lleva la entrada que sustituye el texto (`e0001@1:0`); no la cambies.
-- Un idioma sin texto propio del juego o de subtítulos lo dice claramente con el marcador `!untranslated`. El port muestra entonces el texto original de los archivos del juego del jugador. Traducir esa zona es sustituir el marcador por las secciones del pack indonesio, traducidas contra tu propia copia, y marcarla `complete` en `[language]` e `index.txt`.
+- Valores de estado en `[language]`: `complete` significa que esa zona está incluida completa en el pack. `fallback-stock`, con el marcador `!untranslated` en la sección, significa que el texto de esa zona no se guarda aquí y el port muestra en su lugar el texto original del juego del jugador: así funciona aquí el texto en inglés del juego y los subtítulos, porque el original no se publica. Todos los idiomas traducidos están en `complete` en las tres zonas.
 
 Edita solo el texto después de ` = `. Mantén los marcadores como `%s`, `%d` y `%1$s` tal cual. Escapes: `\\` para una barra invertida, `\n` para un salto de línea, `\t`, `\r` y `\s` para un espacio en el borde del texto. Las etiquetas cortas deben seguir cortas: un botón con el doble de longitud que el inglés no cabe en la pantalla del móvil.
 
 ## Añadir un idioma
 
-Copia la carpeta `en/` y renombra la copia con el código de tu idioma (por ejemplo `ja/` para japonés). En la copia, pon `code` y `name` en la sección `[language]` de arriba y traduce el texto después de cada `=` en `[ui]`. Los marcadores `[game]` y `[subtitle]` pueden quedarse: el port muestra el texto de los archivos del juego del jugador hasta que alguien traduzca también esa zona. Añade una línea para tu idioma en `index.txt` y abre un pull request, un idioma por solicitud. Un idioma nuevo del launcher también necesita una entrada de menú, que añadimos al fusionar la traducción.
+Copia la carpeta `en/` y renombra la copia con el código de tu idioma (por ejemplo `ja/` para japonés). En la copia, pon `code` y `name` en la sección `[language]` de arriba y traduce el texto después de cada `=` en `[ui]`. Los marcadores `[game]` y `[subtitle]` pueden quedarse al principio: `!untranslated` ahí significa que esa zona aún no está traducida y el port muestra el texto original del juego del jugador. Para traducir también esa zona, sustituye los marcadores por las secciones `[game:<file>]` y `[subtitle:<folder>/<file>]`, con las mismas etiquetas que un pack completo, y pon esa zona en `complete` (traducción completa) en `[language]` e `index.txt`. Añade una línea para tu idioma en `index.txt` y abre un pull request, un idioma por solicitud. Un idioma nuevo del launcher también necesita una entrada de menú, que añadimos al fusionar la traducción.
 
 [`glossary.md`](../glossary.md) enumera los términos que deben quedarse como están, y [`tools/validate.py`](../tools/validate.py) es el comprobador que CI ejecuta en cada pull request.
 
 ## Contribuidores
 
-Los traductores reciben crédito aquí y en las notas de la versión.
-
-- Texto del juego y subtítulos en indonesio, checo, filipino y portugués, y texto del launcher en 13 idiomas: UnknuwProjects
+- UnknuwProjects
