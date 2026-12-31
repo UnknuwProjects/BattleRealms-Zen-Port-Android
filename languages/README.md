@@ -1,3 +1,5 @@
+[![English](https://flagcdn.com/w20/gb.png) English](en/) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](id/) · [![Español](https://flagcdn.com/w20/es.png) Español](es/) · [![Português](https://flagcdn.com/w20/pt.png) Português](pt/) · [![Français](https://flagcdn.com/w20/fr.png) Français](fr/) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](de/) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](it/) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](pl/) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](cs/) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](fil/) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](vi/) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](ru/) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](th/)
+
 # Battle Realms languages
 
 Every player-visible string of the Android port, one file per
@@ -13,6 +15,33 @@ original English game and subtitle text is not published here; it
 stays in your own copy of the game, so the Indonesian pack is the
 reference for the structure and labels of that area, to translate
 against your own game copy.
+
+## Coverage
+
+![Languages](https://img.shields.io/badge/languages-13-blue)
+![UI strings](https://img.shields.io/badge/UI_strings-917-green)
+![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
+
+A complete pack holds 7,240 strings: 917 launcher and panel
+strings, 4,206 in-game strings and 2,117 subtitle lines. Where a
+pack has no game or subtitle text of its own yet, the port shows
+the text from the player's own game copy instead.
+
+| Language | Launcher & panel | Game text | Subtitles | In this pack |
+| --- | ---: | ---: | ---: | ---: |
+| [![English](https://flagcdn.com/w20/gb.png) English](en/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](id/) | 917 · 100% | 4,206 · 100% | 2,117 · 100% | 7,240 · 100% |
+| [![Español](https://flagcdn.com/w20/es.png) Español](es/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](pt/) | 917 · 100% | game copy | 2,117 · 100% | 3,034 · 42% |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](fr/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](de/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](it/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](pl/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](cs/) | 917 · 100% | game copy | 2,117 · 100% | 3,034 · 42% |
+| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](fil/) | 917 · 100% | game copy | 2,117 · 100% | 3,034 · 42% |
+| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](vi/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](ru/) | 917 · 100% | game copy | game copy | 917 · 13% |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](th/) | 917 · 100% | game copy | game copy | 917 · 13% |
 
 ## How to fix a translation
 
