@@ -1,0 +1,1853 @@
+# Battle Realms language pack — English (en)
+# One file: launcher/panel, in-game text, subtitles.
+# Edit the text after " = ". Never rename a label.
+# Escapes: \\ \n \t \r, and \s for an edge space.
+
+[meta]
+code = en
+name = English
+ui = complete
+game = fallback-stock
+subtitle = fallback-stock
+
+[ui]
+# ▶ Play
+play = ▶ Play
+# Game Folder ✓
+game_folder = Game Folder ✓
+# Game Folder
+game_folder_b39562 = Game Folder
+# About
+about = About
+# Close
+close = Close
+# Cancel
+cancel = Cancel
+# Translate
+translate = Translate
+# Chat font size
+chat_font_size = Chat font size
+# Clan
+clan = Clan
+# Hide translation
+hide_translation = Hide translation
+# Translation
+translation = Translation
+# Translation failed, try again later
+translation_failed_try_again_later = Translation failed, try again later
+# Done
+done = Done
+# Drag a button to move it. Tap to select, then set its key, size, and transparency below.
+drag_a_button_to_move_it_tap_to_select_then_set = Drag a button to move it. Tap to select, then set its key, size, and transparency below.
+# Selected:
+selected = Selected:\s
+# (control group)
+control_group = \s(control group)
+# No buttons yet. Add a button or group first.
+no_buttons_yet_add_a_button_or_group_first = No buttons yet. Add a button or group first.
+# Size
+size = Size
+# Transparency
+transparency = Transparency
+# Pick Key
+pick_key = Pick Key
+# Duplicate
+duplicate = Duplicate
+# Delete
+delete = Delete
+# Reset Layout
+reset_layout = Reset Layout
+# + Button
+button = + Button
+# + Group
+group = + Group
+# Pick Key / Group
+pick_key_group = Pick Key / Group
+# Control groups (tap select, hold assign)
+control_groups_tap_select_hold_assign = Control groups (tap select, hold assign)
+# Keyboard keys
+keyboard_keys = Keyboard keys
+# Width
+width = Width
+# Height
+height = Height
+# Opacity
+opacity = Opacity
+# Corner radius
+corner_radius = Corner radius
+# Overall scale
+overall_scale = Overall scale
+# Button spacing
+button_spacing = Button spacing
+# gap
+gap = gap\s
+# Direction:
+direction = Direction:\s
+# Shown:
+shown = Shown:\s
+# Loop scroll:
+loop_scroll = Loop scroll:\s
+# Loop scroll
+loop_scroll_87007c = Loop scroll
+# Loop scroll: On
+loop_scroll_on = Loop scroll: On
+# Loop scroll: Off
+loop_scroll_off = Loop scroll: Off
+# + Keycap
+keycap = + Keycap
+# Delete Keycap
+delete_keycap = Delete Keycap
+# Letters A-Z
+letters_a_z = Letters A-Z
+# Numbers 0-9
+numbers_0_9 = Numbers 0-9
+# Special keys
+special_keys = Special keys
+# Control Group Strip
+control_group_strip = Control Group Strip
+# Pick which groups go in the strip. The game shows as many as chosen; swipe the strip for t
+pick_which_groups_go_in_the_strip_the_game_shows = Pick which groups go in the strip. The game shows as many as chosen; swipe the strip for the rest. Tap a group to select, hold to assign.
+# Groups in strip
+groups_in_strip = Groups in strip
+# Shown in game (swipe for the rest)
+shown_in_game_swipe_for_the_rest = Shown in game (swipe for the rest)
+# Strip direction
+strip_direction = Strip direction
+# Vertical
+vertical = Vertical
+# Horizontal
+horizontal = Horizontal
+# (group strip, showing
+group_strip_showing = \s(group strip, showing\s
+# , swipe for the rest)
+swipe_for_the_rest = , swipe for the rest)
+# Pick Key / Group / Mouse
+pick_key_group_mouse = Pick Key / Group / Mouse
+# Default game key functions
+default_game_key_functions = Default game key functions
+# These buttons follow the game's default bindings. To change a binding, set it in the game'
+these_buttons_follow_the_game_s_default_bindings = These buttons follow the game's default bindings. To change a binding, set it in the game's Game Controls, then pick the key from Other keys below.
+# Team ping: press C or L, then tap the location on the map/minimap. Press again, Esc, or an
+team_ping_press_c_or_l_then_tap_the_location_on = Team ping: press C or L, then tap the location on the map/minimap. Press again, Esc, or another key to cancel. Build keys differ per clan.
+# Unit
+unit = Unit
+# Ability
+ability = Ability
+# Team & ping
+team_ping = Team & ping
+# Building
+building = Building
+# Groups
+groups = Groups
+# Interface
+interface = Interface
+# Other keys
+other_keys = Other keys
+# Pick a game button
+pick_a_game_button = Pick a game button
+# Tap a button to add or remove it from the strip. Any combination. The game shows as many a
+tap_a_button_to_add_or_remove_it_from_the_strip = Tap a button to add or remove it from the strip. Any combination. The game shows as many as chosen; swipe the strip for the rest.
+# Ability of selected units
+ability_of_selected_units = Ability of selected units
+# Ability of unit %d
+ability_of_unit_d = Ability of unit %d
+# Force attack
+force_attack = Force attack
+# Stand ground
+stand_ground = Stand ground
+# Passive (no attack)
+passive_no_attack = Passive (no attack)
+# Dismount
+dismount = Dismount
+# Repair cursor
+repair_cursor = Repair cursor
+# Water/rice cursor
+water_rice_cursor = Water/rice cursor
+# Combat here (team ping)
+combat_here_team_ping = Combat here (team ping)
+# Look here (team ping)
+look_here_team_ping = Look here (team ping)
+# Combat alerts
+combat_alerts = Combat alerts
+# Building fire alerts
+building_fire_alerts = Building fire alerts
+# Idle peasants
+idle_peasants = Idle peasants
+# All idle peasants
+all_idle_peasants = All idle peasants
+# Peasant huts
+peasant_huts = Peasant huts
+# Last message location
+last_message_location = Last message location
+# All units on screen
+all_units_on_screen = All units on screen
+# All combat units
+all_combat_units = All combat units
+# Lock camera on unit
+lock_camera_on_unit = Lock camera on unit
+# Buy technique %d
+buy_technique_d = Buy technique %d
+# Cancel placement
+cancel_placement = Cancel placement
+# Cancel training
+cancel_training = Cancel training
+# Demolish building
+demolish_building = Demolish building
+# Peasant creation on/off
+peasant_creation_on_off = Peasant creation on/off
+# Build watchtower
+build_watchtower = Build watchtower
+# Build town square
+build_town_square = Build town square
+# Build well
+build_well = Build well
+# Build stables
+build_stables = Build stables
+# Build keep
+build_keep = Build keep
+# Select group %d
+select_group_d = Select group %d
+# Assign group %d
+assign_group_d = Assign group %d
+# Add to group %d
+add_to_group_d = Add to group %d
+# Clear group
+clear_group = Clear group
+# Group %d: tap select, hold assign
+group_d_tap_select_hold_assign = Group %d: tap select, hold assign
+# Options menu
+options_menu = Options menu
+# Chat
+chat = Chat
+# Chat options
+chat_options = Chat options
+# Tech tree
+tech_tree = Tech tree
+# Pause
+pause = Pause
+# Previous unit portrait
+previous_unit_portrait = Previous unit portrait
+# Next unit portrait
+next_unit_portrait = Next unit portrait
+# Modifier (hold)
+modifier_hold = Modifier (hold)
+# Mouse clicks (at cursor)
+mouse_clicks_at_cursor = Mouse clicks (at cursor)
+# Left Click
+left_click = Left Click
+# Right Click
+right_click = Right Click
+# Middle Click
+middle_click = Middle Click
+# (mouse click)
+mouse_click = \s(mouse click)
+# Cursor stays visible in game. Drag a finger to move it, tap for left click, and use Left/R
+cursor_stays_visible_in_game_drag_a_finger_to_mo = Cursor stays visible in game. Drag a finger to move it, tap for left click, and use Left/Right/Middle Click buttons from the custom layout at the cursor position.
+# Custom Shortcuts
+custom_shortcuts = Custom Shortcuts
+# Edit Shortcut Layout
+edit_shortcut_layout = Edit Shortcut Layout
+# Your own buttons on screen: add keys or control groups, drag them anywhere, set size and t
+your_own_buttons_on_screen_add_keys_or_control_g = Your own buttons on screen: add keys or control groups, drag them anywhere, set size and transparency. Layout is saved.
+# Folder ready:
+folder_ready = Folder ready:\s
+# Folder ready.
+folder_ready_e772b9 = Folder ready.
+# Game folder found:
+game_folder_found = Game folder found:\s
+# Use Found Folder
+use_found_folder = Use Found Folder
+# Pick your Battle Realms: Zen Edition 1.60.1 (DX9) folder.
+pick_your_battle_realms_zen_edition_1_60_1_dx9_f = Pick your Battle Realms: Zen Edition 1.60.1 (DX9) folder.
+# Pick Game Folder
+pick_game_folder = Pick Game Folder
+# Download from Steam
+download_from_steam = Download from Steam
+# Steam login
+steam_login = Steam login
+# Remember Steam account
+remember_steam_account = Remember Steam account
+# Continue with saved account
+continue_with_saved_account = Continue with saved account
+# Remove Steam account
+remove_steam_account = Remove Steam account
+# Steam account removed.
+steam_account_removed = Steam account removed.
+# Sign in with your own Steam account that owns Battle Realms: Zen Edition. Your password is
+sign_in_with_your_own_steam_account_that_owns_ba = Sign in with your own Steam account that owns Battle Realms: Zen Edition. Your password is never stored on disk or logged. Remember keeps only your username and an encrypted token.
+# Username
+username = Username
+# Password
+password = Password
+# Steam Guard code
+steam_guard_code = Steam Guard code
+# Scan with Steam Mobile
+scan_with_steam_mobile = Scan with Steam Mobile
+# Connecting to Steam…
+connecting_to_steam = Connecting to Steam…
+# Checking your library…
+checking_your_library = Checking your library…
+# Downloading from Steam…
+downloading_from_steam = Downloading from Steam…
+# This Steam account does not own Battle Realms: Zen Edition.
+this_steam_account_does_not_own_battle_realms_ze = This Steam account does not own Battle Realms: Zen Edition.
+# Steam download finished. Folder ready.
+steam_download_finished_folder_ready = Steam download finished. Folder ready.
+# Steam download failed:
+steam_download_failed = Steam download failed:\s
+# Downloaded game version is not 1.60.1 (DX9).
+downloaded_game_version_is_not_1_60_1_dx9 = Downloaded game version is not 1.60.1 (DX9).
+# No compatible 1.60.1 (DX9) version found on Steam. Please send the log via Help, Report Bu
+no_compatible_1_60_1_dx9_version_found_on_steam = No compatible 1.60.1 (DX9) version found on Steam. Please send the log via Help, Report Bug.
+# Graphics
+graphics = Graphics
+# Resolution, render scale, FPS, and display.
+resolution_render_scale_fps_and_display = Resolution, render scale, FPS, and display.
+# Open Graphics Settings
+open_graphics_settings = Open Graphics Settings
+# FPS Meter:
+fps_meter = FPS Meter:\s
+# On
+on = On
+# Direct launch
+direct_launch = Direct launch
+# Skip the launcher when the app opens.
+skip_the_launcher_when_the_app_opens = Skip the launcher when the app opens.
+# Off
+off = Off
+# Orientation:
+orientation = Orientation:\s
+# Orientation
+orientation_86e4e3 = Orientation
+# ● Applies now
+applies_now = \s\s● Applies now
+# ● Applies now
+applies_now_9d6ef5 = ● Applies now
+# ● Restart
+restart = ● Restart
+# Orientation covers the launcher and the game, live with no restart. Auto follows the devic
+orientation_covers_the_launcher_and_the_game_liv = Orientation covers the launcher and the game, live with no restart. Auto follows the device rotation.
+# Stop
+stop = Stop
+# Guard
+guard = Guard
+# Next idle peasant
+next_idle_peasant = Next idle peasant
+# Queue orders (Ctrl)
+queue_orders_ctrl = Queue orders (Ctrl)
+# Run (Shift)
+run_shift = Run (Shift)
+# Controls & Mouse
+controls_mouse = Controls & Mouse
+# Cheats are off during multiplayer. Your saved settings return after you leave.
+cheats_are_off_during_multiplayer_your_saved_set = Cheats are off during multiplayer. Your saved settings return after you leave.
+# Unlimited rice
+unlimited_rice = Unlimited rice
+# Unlimited water
+unlimited_water = Unlimited water
+# Maximum stock
+maximum_stock = Maximum stock
+# Maximum rice stock
+maximum_rice_stock = Maximum rice stock
+# Maximum water stock
+maximum_water_stock = Maximum water stock
+# Full Yin/Yang
+full_yin_yang = Full Yin/Yang
+# Full Yin
+full_yin = Full Yin
+# Full Yang
+full_yang = Full Yang
+# Unlimited Yin
+unlimited_yin = Unlimited Yin
+# Unlimited Yang
+unlimited_yang = Unlimited Yang
+# Fast building
+fast_building = Fast building
+# Fast training
+fast_training = Fast training
+# Fast upgrade
+fast_upgrade = Fast upgrade
+# Cheat: %s on
+cheat_s_on = Cheat: %s on
+# Cheat: %s off
+cheat_s_off = Cheat: %s off
+# Fast building max 100x, type again for normal 1x
+fast_building_max_100x_type_again_for_normal_1x = Fast building max 100x, type again for normal 1x
+# Fast training max 50x, type again for normal 1x
+fast_training_max_50x_type_again_for_normal_1x = Fast training max 50x, type again for normal 1x
+# Fast upgrade max 50x, type again for normal 1x
+fast_upgrade_max_50x_type_again_for_normal_1x = Fast upgrade max 50x, type again for normal 1x
+# Population growth speed
+population_growth_speed = Population growth speed
+# Building speed
+building_speed = Building speed
+# Training speed
+training_speed = Training speed
+# Upgrade speed
+upgrade_speed = Upgrade speed
+# Invincible units
+invincible_units = Invincible units
+# Invincible buildings
+invincible_buildings = Invincible buildings
+# Unlimited Watchtowers
+unlimited_watchtowers = Unlimited Watchtowers
+# One-hit kill
+one_hit_kill = One-hit kill
+# Destroy buildings in one hit
+destroy_buildings_in_one_hit = Destroy buildings in one hit
+# Full stables and den
+full_stables_and_den = Full stables and den
+# Always-full stamina
+always_full_stamina = Always-full stamina
+# Unlimited ability
+unlimited_ability = Unlimited ability
+# Reveal the whole map (no fog)
+reveal_the_whole_map_no_fog = Reveal the whole map (no fog)
+# Maximum population
+maximum_population = Maximum population
+# Left stock refills to its storage cap during a match.
+left_stock_refills_to_its_storage_cap_during_a_m = Left stock refills to its storage cap during a match.
+# Storage-cap sliders go up to 100,000; 0 = off and the original cap returns. Cheats apply t
+storage_cap_sliders_go_up_to_100_000_0_off_and_t = Storage-cap sliders go up to 100,000; 0 = off and the original cap returns. Cheats apply to the local player only, never the AI. Speeds at 1x are normal.
+# Import and manage Battle Realms mods.
+import_and_manage_battle_realms_mods = Import and manage Battle Realms mods.
+# Manage Mods
+manage_mods = Manage Mods
+# Update
+update = Update
+# Current version:
+current_version = Current version:\s
+# Check Update
+check_update = Check Update
+# Diagnostics Report
+diagnostics_report = Diagnostics Report
+# Diagnostics
+diagnostics = Diagnostics
+# Port by UnknuwProjects.
+port_by_unknuwprojects = Port by UnknuwProjects.
+# About & Credits
+about_credits = About & Credits
+# Support This Port
+support_this_port = Support This Port
+# Donate
+donate = Donate
+# Choose a donation method.
+choose_a_donation_method = Choose a donation method.
+# GitHub — UnknuwProjects
+github_unknuwprojects = GitHub — UnknuwProjects
+# Saweria — Support
+saweria_support = Saweria — Support
+# Sociabuzz — Support
+sociabuzz_support = Sociabuzz — Support
+# Ko-fi — Support
+ko_fi_support = Ko-fi — Support
+# Trakteer — Support
+trakteer_support = Trakteer — Support
+# QRIS (Indonesia) — Support
+qris_indonesia_support = QRIS (Indonesia) — Support
+# Scan this QR code with your payment app to support.
+scan_this_qr_code_with_your_payment_app_to_suppo = Scan this QR code with your payment app to support.
+# Donation blocked
+donation_blocked = Donation blocked
+# This copy was not signed with the official UnknuwProjects key, so donation links and the Q
+this_copy_was_not_signed_with_the_official_unknu = This copy was not signed with the official UnknuwProjects key, so donation links and the QRIS code are hidden for your safety. Download the official release from GitHub.
+# The QRIS code in this copy has been changed, so it is hidden for your safety. Download the
+the_qris_code_in_this_copy_has_been_changed_so_i = The QRIS code in this copy has been changed, so it is hidden for your safety. Download the official release from GitHub.
+# Ready for battle — game folder detected.
+ready_for_battle_game_folder_detected = Ready for battle — game folder detected.
+# Pick the game folder first.
+pick_the_game_folder_first = Pick the game folder first.
+# Play
+play_5d12bd = Play
+# Settings
+settings = Settings
+# Port by UnknuwProjects
+port_by_unknuwprojects_75956b = Port by UnknuwProjects
+# Language
+language = Language
+# Battle
+battle = Battle
+# System
+system = System
+# Small
+small = Small
+# Medium
+medium = Medium
+# Large
+large = Large
+# Display mode
+display_mode = Display mode
+# Stretch
+stretch = Stretch
+# Widescreen
+widescreen = Widescreen
+# Widescreen (full screen, camera follows the screen)
+widescreen_full_screen_camera_follows_the_screen = Widescreen (full screen, camera follows the screen)
+# Fit
+fit = Fit
+# Render resolution
+render_resolution = Render resolution
+# FPS meter
+fps_meter_a690f5 = FPS meter
+# FPS graph
+fps_graph = FPS graph
+# FPS limit
+fps_limit = FPS limit
+# Render scale
+render_scale = Render scale
+# Graphics driver
+graphics_driver = Graphics driver
+# Applies now = takes effect immediately. Restart = applies on next game start.
+applies_now_takes_effect_immediately_restart_app = Applies now = takes effect immediately. Restart = applies on next game start.
+# Two-finger map rotation
+two_finger_map_rotation = Two-finger map rotation
+# One-tap run
+one_tap_run = One-tap run
+# One-tap run on: the first touch order runs straight away. Off: first tap walks, double tap
+one_tap_run_on_the_first_touch_order_runs_straig = One-tap run on: the first touch order runs straight away. Off: first tap walks, double tap at the same spot runs.
+# View drag sensitivity
+view_drag_sensitivity = View drag sensitivity
+# Target mode sensitivity
+target_mode_sensitivity = Target mode sensitivity
+# Two-finger view drag sensitivity
+two_finger_view_drag_sensitivity = Two-finger view drag sensitivity
+# Reset hardware input
+reset_hardware_input = Reset hardware input
+# Reset
+reset = Reset
+# Pause / resume
+pause_resume = Pause / resume
+# Quick save
+quick_save = Quick save
+# Quick load
+quick_load = Quick load
+# In-game menu
+in_game_menu = In-game menu
+# Quick orders without opening the game menu. Quick save overwrites the quick-save slot.
+quick_orders_without_opening_the_game_menu_quick = Quick orders without opening the game menu. Quick save overwrites the quick-save slot.
+# System & Diagnostics
+system_diagnostics = System & Diagnostics
+# Diagnostics report
+diagnostics_report_9969e9 = Diagnostics report
+# Open
+open = Open
+# Display settings (launcher)
+display_settings_launcher = Display settings (launcher)
+# Unlimited
+unlimited = Unlimited
+# VSync (match the display)
+vsync_match_the_display = VSync (match the display)
+# Fit (original proportions, safe from the notch)
+fit_original_proportions_safe_from_the_notch = Fit (original proportions, safe from the notch)
+# Stretch to fill (the notch can cover part of the image)
+stretch_to_fill_the_notch_can_cover_part_of_the = Stretch to fill (the notch can cover part of the image)
+# Display mode:
+display_mode_ecda3b = Display mode:\s
+# Stretch to fill
+stretch_to_fill = Stretch to fill
+# Render resolution:
+render_resolution_7b17a0 = Render resolution:\s
+# FPS limit:
+fps_limit_b89c0d = FPS limit:\s
+# FPS meter:
+fps_meter_de25d6 = FPS meter:\s
+# Lock FPS meter:
+lock_fps_meter = Lock FPS meter:\s
+# FPS meter style
+fps_meter_style = FPS meter style
+# FPS Meter Style:
+fps_meter_style_dca798 = FPS Meter Style:\s
+# Reset FPS meter
+reset_fps_meter = Reset FPS meter
+# Compact
+compact = Compact
+# Full
+full = Full
+# Temperature
+temperature = Temperature
+# Ping (multiplayer)
+ping_multiplayer = Ping (multiplayer)
+# Match time
+match_time = Match time
+# Match mode
+match_mode = Match mode
+# Multiplayer
+multiplayer = Multiplayer
+# Skirmish
+skirmish = Skirmish
+# Story
+story = Story
+# Lock FPS meter
+lock_fps_meter_a709cd = Lock FPS meter
+# Watermark position
+watermark_position = Watermark position
+# Cheat: %s
+cheat_s = Cheat: %s
+# Cheat off: %s
+cheat_off_s = Cheat off: %s
+# Cheat: %s +%s (%s)
+cheat_s_s_s = Cheat: %s +%s (%s)
+# Cheat locked in multiplayer
+cheat_locked_in_multiplayer = Cheat locked in multiplayer
+# Rice
+rice = Rice
+# Water
+water = Water
+# Yin
+yin = Yin
+# Yang
+yang = Yang
+# Chat cheats
+chat_cheats = Chat cheats
+# Type a code in in-game chat and press Enter. Offline only; cheats are locked in multiplaye
+type_a_code_in_in_game_chat_and_press_enter_offl = Type a code in in-game chat and press Enter. Offline only; cheats are locked in multiplayer. Rice/water, population, and Yin/Yang codes last for this session and do not change the panel; the other toggles stay in sync with it.
+# Gradual — increases each time you type it
+gradual_increases_each_time_you_type_it = Gradual — increases each time you type it
+# Toggle — type again to turn it off
+toggle_type_again_to_turn_it_off = Toggle — type again to turn it off
+# Rice stock +2,000, may exceed the cap (cap unchanged)
+rice_stock_2_000_may_exceed_the_cap_cap_unchange = Rice stock +2,000, may exceed the cap (cap unchanged)
+# Water stock +2,000, may exceed the cap (cap unchanged)
+water_stock_2_000_may_exceed_the_cap_cap_unchang = Water stock +2,000, may exceed the cap (cap unchanged)
+# Yin +1 (max 10)
+yin_1_max_10 = Yin +1 (max 10)
+# Yang +1 (max 10)
+yang_1_max_10 = Yang +1 (max 10)
+# Population max +50 (max 500)
+population_max_50_max_500 = Population max +50 (max 500)
+# Chat cheats off / reset
+chat_cheats_off_reset = Chat cheats off / reset
+# Unlimited Yin (never spent)
+unlimited_yin_never_spent = Unlimited Yin (never spent)
+# Unlimited Yang (never spent)
+unlimited_yang_never_spent = Unlimited Yang (never spent)
+# Watermark in the FPS HUD
+watermark_in_the_fps_hud = Watermark in the FPS HUD
+# Bottom left
+bottom_left = Bottom left
+# Bottom center
+bottom_center = Bottom center
+# Bottom right
+bottom_right = Bottom right
+# The watermark follows the FPS meter. Inside the FPS HUD it sits in the bar; otherwise it s
+the_watermark_follows_the_fps_meter_inside_the_f = The watermark follows the FPS meter. Inside the FPS HUD it sits in the bar; otherwise it stays at the bottom and does not catch touches.
+# Locked (touch-through)
+locked_touch_through = Locked (touch-through)
+# Unlocked (draggable)
+unlocked_draggable = Unlocked (draggable)
+# Test mouse and keyboard
+test_mouse_and_keyboard = Test mouse and keyboard
+# Share performance diagnostics
+share_performance_diagnostics = Share performance diagnostics
+# Graphics driver:
+graphics_driver_8ac14e = Graphics driver:\s
+# Mods and custom maps
+mods_and_custom_maps = Mods and custom maps
+# Graphics driver (next game start)
+graphics_driver_next_game_start = Graphics driver (next game start)
+# Auto (follow the device)
+auto_follow_the_device = Auto (follow the device)
+# Landscape
+landscape = Landscape
+# Portrait
+portrait = Portrait
+# Render resolution (next game start)
+render_resolution_next_game_start = Render resolution (next game start)
+# 100% - Native
+100_native = 100% - Native
+# 75% - Balanced
+75_balanced = 75% - Balanced
+# 60% - Lower GPU load
+60_lower_gpu_load = 60% - Lower GPU load
+# on this device)
+on_this_device = \son this device)
+# Game Data Source
+game_data_source = Game Data Source
+# Local Folder Error
+local_folder_error = Local Folder Error
+# Loading Battle Realms…
+loading_battle_realms = Loading Battle Realms…
+# Continue Playing
+continue_playing = Continue Playing
+# Apply
+apply = Apply
+# Apply & Restart
+apply_restart = Apply & Restart
+# Select All
+select_all = Select All
+# Unmodified game
+unmodified_game = Unmodified game
+# No game started in this process
+no_game_started_in_this_process = No game started in this process
+# Choose active pack
+choose_active_pack = Choose active pack
+# Remove an installed pack
+remove_an_installed_pack = Remove an installed pack
+# Find mods on ModDB
+find_mods_on_moddb = Find mods on ModDB
+# Find mods on Nexus Mods
+find_mods_on_nexus_mods = Find mods on Nexus Mods
+# Find mods on Steam Workshop
+find_mods_on_steam_workshop = Find mods on Steam Workshop
+# No web browser is installed.
+no_web_browser_is_installed = No web browser is installed.
+# No system file picker is available.
+no_system_file_picker_is_available = No system file picker is available.
+# Next game start:
+next_game_start = Next game start:\s
+# No packs to remove.
+no_packs_to_remove = No packs to remove.
+# Remove which pack?
+remove_which_pack = Remove which pack?
+# Pack for next game start
+pack_for_next_game_start = Pack for next game start
+# Remove
+remove = Remove
+# Pack removed.
+pack_removed = Pack removed.
+# Quit the game and relaunch to use this selection.
+quit_the_game_and_relaunch_to_use_this_selection = Quit the game and relaunch to use this selection.
+# Storage Access Needed
+storage_access_needed = Storage Access Needed
+# Grant Permission
+grant_permission = Grant Permission
+# Grant Storage Permission
+grant_storage_permission = Grant Storage Permission
+# Folders cannot be listed here. Grant storage permission, then come back — the list refresh
+folders_cannot_be_listed_here_grant_storage_perm = Folders cannot be listed here. Grant storage permission, then come back — the list refreshes automatically.
+# (Up one level)
+up_one_level = (Up one level)
+# (No subfolders here)
+no_subfolders_here = (No subfolders here)
+# Internal Storage
+internal_storage = Internal Storage
+# Use This Folder
+use_this_folder = Use This Folder
+# Incompatible Game Folder
+incompatible_game_folder = Incompatible Game Folder
+# Browse Again
+browse_again = Browse Again
+# The cursor appears only with a real mouse or keyboard. Mouse: click to select, drag for a 
+the_cursor_appears_only_with_a_real_mouse_or_key = The cursor appears only with a real mouse or keyboard. Mouse: click to select, drag for a selection box, right-click to order or cancel an ability, double-order to run, and use the screen edge to scroll. Touch: tap to select, double-tap a unit to select the same type on screen, double-tap a ground order to run, and hold for orders. Sensitivity 100% is the original speed; two-finger sensitivity affects panning only.
+# Drag the Panel in floating mode; swipe horizontally to change shortcut pages.
+drag_the_panel_in_floating_mode_swipe_horizontal = Drag the Panel in floating mode; swipe horizontally to change shortcut pages.
+# Logs live in the game folder: logs/battlerealms.log (50 MB per file, then a new file). Sha
+logs_live_in_the_game_folder_logs_battlerealms_l = Logs live in the game folder: logs/battlerealms.log (50 MB per file, then a new file). Share it if the game stops.
+# The full log is saved automatically to Download/Battle Realms Zen Edition Logs/battlerealm
+the_full_log_is_saved_automatically_to_download = The full log is saved automatically to Download/Battle Realms Zen Edition Logs/battlerealms.log. Share Log File sends only the last 10 MB.
+# Update Available (
+update_available = Update Available (
+# Update Now
+update_now = Update Now
+# What's new
+what_s_new = What's new
+# Full Changelog
+full_changelog = Full Changelog
+# Later
+later = Later
+# A new version of Battle Realms is ready to install
+a_new_version_of_battle_realms_is_ready_to_insta = A new version of Battle Realms is ready to install
+# To browse and load a local Battle Realms: Zen Edition 1.60.1 (DX9) folder from your phone 
+to_browse_and_load_a_local_battle_realms_zen_edi = To browse and load a local Battle Realms: Zen Edition 1.60.1 (DX9) folder from your phone storage (e.g. Download / SHAREit), allow All Files Access on the next screen.
+# Folder does not exist.
+folder_does_not_exist = Folder does not exist.
+# Cannot read folder (grant storage permission first).
+cannot_read_folder_grant_storage_permission_firs = Cannot read folder (grant storage permission first).
+# Missing Battle Realms.xlsx in this folder.
+missing_battle_realms_xlsx_in_this_folder = Missing Battle Realms.xlsx in this folder.
+# Import a compatible Zen Edition 1.60.1 data ZIP from ModDB or Nexus Mods, or a map from a 
+import_a_compatible_zen_edition_1_60_1_data_zip = Import a compatible Zen Edition 1.60.1 data ZIP from ModDB or Nexus Mods, or a map from a Steam Workshop item (.bre/.sam, gameplay .xlsx, or data ZIP). Pick a primary pack and an extra map pack for the next game start; maps win when paths clash. Windows installers, DLLs, and Steam subscriptions are not loaded.
+# Language:
+language_7fb50b = Language:\s
+# Home
+home = Home
+# Tools
+tools = Tools
+# Help
+help = Help
+# ▶ Start Game
+start_game = ▶ Start Game
+# Launcher orientation:
+launcher_orientation = Launcher orientation:\s
+# Launcher orientation
+launcher_orientation_1908f7 = Launcher orientation
+# Game orientation:
+game_orientation = Game orientation:\s
+# Game orientation
+game_orientation_168d5c = Game orientation
+# Auto only applies to the launcher. The game stays Landscape unless Portrait is picked for 
+auto_only_applies_to_the_launcher_the_game_stays = Auto only applies to the launcher. The game stays Landscape unless Portrait is picked for the game itself.
+# Status: looks right (game folder detected).
+status_looks_right_game_folder_detected = Status: looks right (game folder detected).
+# Game Found
+game_found = Game Found
+# Browse for Another Local Folder
+browse_for_another_local_folder = Browse for Another Local Folder
+# Use Data in App Storage
+use_data_in_app_storage = Use Data in App Storage
+# Pick Folder
+pick_folder = Pick Folder
+# Share / Copy
+share_copy = Share / Copy
+# Display settings
+display_settings = Display settings
+# Import Mod
+import_mod = Import Mod
+# Mouse and keyboard test
+mouse_and_keyboard_test = Mouse and keyboard test
+# Preparing game files…
+preparing_game_files = Preparing game files…
+# First launch may take a moment
+first_launch_may_take_a_moment = First launch may take a moment
+# Updating to
+updating_to = Updating to\s
+# Connecting to update server…
+connecting_to_update_server = Connecting to update server…
+# Your game data and saves will remain intact.
+your_game_data_and_saves_will_remain_intact = Your game data and saves will remain intact.
+# Install Update
+install_update = Install Update
+# Remove this pack from the app?
+remove_this_pack_from_the_app = Remove this pack from the app?
+# Removing pack…
+removing_pack = Removing pack…
+# Importing and checking files…
+importing_and_checking_files = Importing and checking files…
+# Imported. Use Choose active pack to enable it.
+imported_use_choose_active_pack_to_enable_it = Imported. Use Choose active pack to enable it.
+# Update Failed
+update_failed = Update Failed
+# You can retry or continue playing your current version.
+you_can_retry_or_continue_playing_your_current_v = You can retry or continue playing your current version.
+# Retry Update
+retry_update = Retry Update
+# Allow App Updates
+allow_app_updates = Allow App Updates
+# Enable "Install unknown apps" for Battle Realms, then press Back.
+enable_install_unknown_apps_for_battle_realms_th = Enable "Install unknown apps" for Battle Realms, then press Back.
+# Android requires this one-time permission to install launcher updates.
+android_requires_this_one_time_permission_to_ins = Android requires this one-time permission to install launcher updates.
+# Ready to Install
+ready_to_install = Ready to Install\s
+# Confirm the Android update prompt to finish.
+confirm_the_android_update_prompt_to_finish = Confirm the Android update prompt to finish.
+# Your game data and saves will not be deleted.
+your_game_data_and_saves_will_not_be_deleted = Your game data and saves will not be deleted.
+# Could not launch installer:
+could_not_launch_installer = Could not launch installer:\s
+# Share Diagnostics
+share_diagnostics = Share Diagnostics
+# Downloading launcher update…
+downloading_launcher_update = Downloading launcher update…
+# Connecting…
+connecting = Connecting…
+# Display
+display = Display
+# Performance
+performance = Performance
+# FPS Meter
+fps_meter_85395d = FPS Meter
+# Unlock the FPS meter, drag it in game to where you want it, then lock it again so touches 
+unlock_the_fps_meter_drag_it_in_game_to_where_yo = Unlock the FPS meter, drag it in game to where you want it, then lock it again so touches pass through to the game. The position is saved.
+# Graphics Settings
+graphics_settings = Graphics Settings
+# Status: pick the game folder first.
+status_pick_the_game_folder_first = Status: pick the game folder first.
+# Report a Bug
+report_a_bug = Report a Bug
+# Share Log File
+share_log_file = Share Log File
+# Send Log Now
+send_log_now = Send Log Now
+# Auto-send Log: Off
+auto_send_log_off = Auto-send Log: Off
+# Auto-send Log: On
+auto_send_log_on = Auto-send Log: On
+# Describe the bug or suggestion (optional)
+describe_the_bug_or_suggestion_optional = Describe the bug or suggestion (optional)
+# Sending log…
+sending_log = Sending log…
+# Log sent. Thank you!
+log_sent_thank_you = Log sent. Thank you!
+# Failed to send the log. Check your connection and try again, or share the log file below.
+failed_to_send_the_log_check_your_connection_and = Failed to send the log. Check your connection and try again, or share the log file below.
+# Auto-send Log is off by default. When on, the log is sent automatically after a crash when
+auto_send_log_is_off_by_default_when_on_the_log = Auto-send Log is off by default. When on, the log is sent automatically after a crash when the app opens again. No account or login needed.
+# Discord — Attach the Log
+discord_attach_the_log = Discord — Attach the Log
+# Saved to Download/
+saved_to_download = Saved to Download/
+# Saved to Download/Battle Realms Zen Edition Logs/
+saved_to_download_battle_realms_zen_edition_logs = Saved to Download/Battle Realms Zen Edition Logs/
+# Could not save to Download — the log file can still be shared.
+could_not_save_to_download_the_log_file_can_stil = Could not save to Download — the log file can still be shared.
+# Could not save to Download/Battle Realms Zen Edition Logs — the log file can still be shar
+could_not_save_to_download_battle_realms_zen_edi = Could not save to Download/Battle Realms Zen Edition Logs — the log file can still be shared.
+# Storage permission is unavailable, so the log copy could not be saved to Download/Battle R
+storage_permission_is_unavailable_so_the_log_cop = Storage permission is unavailable, so the log copy could not be saved to Download/Battle Realms Zen Edition Logs — the log file can still be shared.
+# Storage permission is unavailable, so the log copy could not be saved to Download — the lo
+storage_permission_is_unavailable_so_the_log_cop_3da65f = Storage permission is unavailable, so the log copy could not be saved to Download — the log file can still be shared.
+# Preparing log…
+preparing_log = Preparing log…
+# Could not create the log file:
+could_not_create_the_log_file = Could not create the log file:\s
+# No app available to share the log file.
+no_app_available_to_share_the_log_file = No app available to share the log file.
+# 1. Tap Share Log File — a sanitized log file is created and saved to Download/BattleRealms
+1_tap_share_log_file_a_sanitized_log_file_is_cre = 1. Tap Share Log File — a sanitized log file is created and saved to Download/BattleRealms-recomp-<date>.log.\n2. Choose the destination app (Discord, Google Form, …), then send it manually from there — nothing is sent automatically.\n3. Briefly say where it happened and what you saw, plus your phone model and the app version.\n4. A copy of the log is also saved in Download, so you can attach it later.\n\nPersonal paths and sensitive data are stripped from the log file.
+# 1. The full sanitized log is saved automatically to Download/Battle Realms Zen Edition Log
+1_the_full_sanitized_log_is_saved_automatically = 1. The full sanitized log is saved automatically to Download/Battle Realms Zen Edition Logs/battlerealms.log (rotated files keep their names).\n2. Tap Share Log File to send only the latest 10 MB; the report file is saved as BattleRealms-recomp-<date>.log in the same folder.\n3. Choose the destination app (Discord, Google Form, …), then send it manually from there — nothing is sent automatically.\n4. Briefly say where it happened and what you saw, plus your phone model and the app version.\n\nPersonal paths and sensitive data are stripped from the log file.
+# The Battle Realms report form is being prepared. For now share the log file via Discord or
+the_battle_realms_report_form_is_being_prepared = The Battle Realms report form is being prepared. For now share the log file via Discord or GitHub Issues.
+# Log: none yet (play first, then come back here).
+log_none_yet_play_first_then_come_back_here = Log: none yet (play first, then come back here).
+# Log found:
+log_found = Log found:\s
+# file(s),
+file_s = \sfile(s),\s
+# — sharing the latest
+sharing_the_latest = \s— sharing the latest\s
+# Game stopped — Report
+game_stopped_report = Game stopped — Report
+# Game froze — Report
+game_froze_report = Game froze — Report
+# Back to Game (keep waiting)
+back_to_game_keep_waiting = Back to Game (keep waiting)
+# Back to Launcher
+back_to_launcher = Back to Launcher
+# Technical detail
+technical_detail = Technical detail
+# The game froze: no new frame for
+the_game_froze_no_new_frame_for = The game froze: no new frame for\s
+# seconds. The log file helps a lot to find the cause — share it with the buttons below, or 
+seconds_the_log_file_helps_a_lot_to_find_the_cau = \sseconds. The log file helps a lot to find the cause — share it with the buttons below, or go back and wait.
+# The game stopped: an unmapped code address was hit (
+the_game_stopped_an_unmapped_code_address_was_hi = The game stopped: an unmapped code address was hit (
+# ). This is a port bug, not your fault. Share the log file below so that address can be map
+this_is_a_port_bug_not_your_fault_share_the_log = ). This is a port bug, not your fault. Share the log file below so that address can be mapped.
+# The game exited with error code
+the_game_exited_with_error_code = The game exited with error code\s
+# Share the log file below so it can be traced.
+share_the_log_file_below_so_it_can_be_traced = Share the log file below so it can be traced.
+# The game stopped:
+the_game_stopped = The game stopped:\s
+# The game stopped abnormally. Share the log file below so the cause can be traced.
+the_game_stopped_abnormally_share_the_log_file_b = The game stopped abnormally. Share the log file below so the cause can be traced.
+# Found a bug? Share the log file so it can be fixed.
+found_a_bug_share_the_log_file_so_it_can_be_fixe = Found a bug? Share the log file so it can be fixed.
+# Choose primary pack
+choose_primary_pack = Choose primary pack
+# Choose additional map pack
+choose_additional_map_pack = Choose additional map pack
+# No additional maps
+no_additional_maps = No additional maps
+# No primary pack
+no_primary_pack = No primary pack
+# Additional map pack
+additional_map_pack = Additional map pack
+# Primary pack for next game start
+primary_pack_for_next_game_start = Primary pack for next game start
+# Imported. Choose it as a primary or additional map pack to enable it.
+imported_choose_it_as_a_primary_or_additional_ma = Imported. Choose it as a primary or additional map pack to enable it.
+# 3D camera (zoom/tilt)
+3d_camera_zoom_tilt = 3D camera (zoom/tilt)
+# Camera
+camera = Camera
+# Mixed
+mixed = Mixed
+# Touch trackpad
+touch_trackpad = Touch trackpad
+# Trackpad sensitivity
+trackpad_sensitivity = Trackpad sensitivity
+# Trackpad view sensitivity
+trackpad_view_sensitivity = Trackpad view sensitivity
+# Trackpad edge scroll sensitivity
+trackpad_edge_scroll_sensitivity = Trackpad edge scroll sensitivity
+# Physical mouse cursor speed
+physical_mouse_cursor_speed = Physical mouse cursor speed
+# With a USB or Bluetooth mouse, the cursor is locked to the game during play, so the screen
+with_a_usb_or_bluetooth_mouse_the_cursor_is_lock = With a USB or Bluetooth mouse, the cursor is locked to the game during play, so the screen edges scroll the camera without opening Android's bars. Touching the screen, opening the panel, or opening the soft keyboard releases it. 100% is the original speed.
+# Edge scroll: just leaving the trackpad pointer at the screen edge scrolls the view by itse
+edge_scroll_just_leaving_the_trackpad_pointer_at = Edge scroll: just leaving the trackpad pointer at the screen edge scrolls the view by itself, no press needed; a wider edge zone starts sooner; 100% is the original zone. Over the HUD only the very edge strip scrolls, so the bottom building row stays selectable.
+# Touch trackpad: drag one finger to move the clan cursor; it does not jump to your finger. 
+touch_trackpad_drag_one_finger_to_move_the_clan = Touch trackpad: drag one finger to move the clan cursor; it does not jump to your finger. Tap to click at the cursor or select/order in the world. Double-tap to run, or on a unit to select the same type. Two-finger tap clears the selection (cancelling placement first). Hold and drag for a selection box; drag two fingers to pan, pinch, or use Mixed. When placing a building, hold and slide to position it, add a second finger to rotate, and release either finger to build. A third finger cancels placement. Off uses normal touch.
+# 3D: zooming in tilts the camera. Normal: pinch zoom stays flat. Mixed: pinch zoom stays fl
+3d_zooming_in_tilts_the_camera_normal_pinch_zoom = 3D: zooming in tilts the camera. Normal: pinch zoom stays flat. Mixed: pinch zoom stays flat; swipe two fingers up to tilt into 3D and down to return to normal.
+# 3D: zooming in tilts the camera. Normal: pinch zoom stays flat. Mixed: pinch zoom stays fl
+3d_zooming_in_tilts_the_camera_normal_pinch_zoom_19fbf2 = 3D: zooming in tilts the camera. Normal: pinch zoom stays flat. Mixed: pinch zoom stays flat; swipe two fingers up to tilt into 3D and down to return to normal. In target mode, two fingers still pan and a two-finger tap cancels.
+# Reset camera angle: back to the default angle (40° tilt, 0° rotation). Use it if the view 
+reset_camera_angle_back_to_the_default_angle_40 = Reset camera angle: back to the default angle (40° tilt, 0° rotation). Use it if the view stays tilted or rotated. Reset hardware input: releases stuck mouse and keyboard buttons. Use it if a click or key feels held down.
+# Reset camera angle
+reset_camera_angle = Reset camera angle
+# LAN player name
+lan_player_name = LAN player name
+# LAN player name:
+lan_player_name_79f346 = LAN player name:\s
+# Default
+default = Default
+# Tap to join the global public lobby (up to 250 players). Without internet, local LAN is us
+tap_to_join_the_global_public_lobby_up_to_250_pl = Tap to join the global public lobby (up to 250 players). Without internet, local LAN is used. Your nickname is used in global chat and the lobby and can be changed again after 7 days.
+# Tap to join the global public lobby (up to 250 players). Without internet, local LAN is us
+tap_to_join_the_global_public_lobby_up_to_250_pl_e78c86 = Tap to join the global public lobby (up to 250 players). Without internet, local LAN is used. In game, open the LAN menu as usual.
+# Off (LAN only)
+off_lan_only = Off (LAN only)
+# On (Offline — LAN fallback)
+on_offline_lan_fallback = On (Offline — LAN fallback)
+# Online PvP: ON — connecting to public lobby…
+online_pvp_on_connecting_to_public_lobby = Online PvP: ON — connecting to public lobby…
+# Online PvP: OFF (LAN only)
+online_pvp_off_lan_only = Online PvP: OFF (LAN only)
+# No internet — using local LAN (will auto-connect when online)
+no_internet_using_local_lan_will_auto_connect_wh = No internet — using local LAN (will auto-connect when online)
+# Enter LAN player name
+enter_lan_player_name = Enter LAN player name
+# The name is applied the next time Battle Realms starts.
+the_name_is_applied_the_next_time_battle_realms = The name is applied the next time Battle Realms starts.
+# Save
+save = Save
+# Enter a non-empty name without control characters, # or ;
+enter_a_non_empty_name_without_control_character = Enter a non-empty name without control characters, # or ;
+# Player name saved for next launch
+player_name_saved_for_next_launch = Player name saved for next launch
+# The selected gameplay workbook may be incompatible with Zen Edition 1.60.1. Disable the pr
+the_selected_gameplay_workbook_may_be_incompatib = The selected gameplay workbook may be incompatible with Zen Edition 1.60.1. Disable the primary mod pack and relaunch, or import an updated workbook.
+# + Strip
+strip = + Strip
+# Auto only applies to the launcher. The game is always Landscape.
+auto_only_applies_to_the_launcher_the_game_is_al = Auto only applies to the launcher. The game is always Landscape.
+# Drag Panel
+drag_panel = Drag Panel
+# Empty strip
+empty_strip = Empty strip
+# Game
+game = Game
+# Left
+left = Left
+# Middle
+middle = Middle
+# OFF
+off_ad5048 = OFF
+# ON
+on_387d7a = ON
+# Right
+right = Right
+# Strip: Pick Contents
+strip_pick_contents = Strip: Pick Contents
+# buttons
+buttons = buttons
+# Keycap: Attack
+keycap_attack = Keycap: Attack
+# Keycap: Guard
+keycap_guard = Keycap: Guard
+# Keycap: Stop
+keycap_stop = Keycap: Stop
+# Keycap: Stand
+keycap_stand = Keycap: Stand
+# Keycap: Passive
+keycap_passive = Keycap: Passive
+# Keycap: Dismount
+keycap_dismount = Keycap: Dismount
+# Keycap: Repair
+keycap_repair = Keycap: Repair
+# Keycap: Water
+keycap_water = Keycap: Water
+# Keycap: Ability
+keycap_ability = Keycap: Ability
+# Keycap: Ability %d
+keycap_ability_d = Keycap: Ability %d
+# Keycap: Combat
+keycap_combat = Keycap: Combat
+# Keycap: Look
+keycap_look = Keycap: Look
+# Keycap: Alert
+keycap_alert = Keycap: Alert
+# Keycap: Fire
+keycap_fire = Keycap: Fire
+# Keycap: Peasant
+keycap_peasant = Keycap: Peasant
+# Keycap: Peasants
+keycap_peasants = Keycap: Peasants
+# Keycap: Huts
+keycap_huts = Keycap: Huts
+# Keycap: Message
+keycap_message = Keycap: Message
+# Keycap: All units
+keycap_all_units = Keycap: All units
+# Keycap: Camera
+keycap_camera = Keycap: Camera
+# Keycap: Technique %d
+keycap_technique_d = Keycap: Technique %d
+# Keycap: Cancel
+keycap_cancel = Keycap: Cancel
+# Keycap: Demolish
+keycap_demolish = Keycap: Demolish
+# Keycap: Create
+keycap_create = Keycap: Create
+# Keycap: Watchtower
+keycap_watchtower = Keycap: Watchtower
+# Keycap: Town
+keycap_town = Keycap: Town
+# Keycap: Well
+keycap_well = Keycap: Well
+# Keycap: Stables
+keycap_stables = Keycap: Stables
+# Keycap: Keep
+keycap_keep = Keycap: Keep
+# Keycap: Group %d
+keycap_group_d = Keycap: Group %d
+# Keycap: Assign %d
+keycap_assign_d = Keycap: Assign %d
+# Keycap: Add %d
+keycap_add_d = Keycap: Add %d
+# Keycap: Clear
+keycap_clear = Keycap: Clear
+# Keycap: Menu
+keycap_menu = Keycap: Menu
+# Keycap: Chat
+keycap_chat = Keycap: Chat
+# Keycap: Options
+keycap_options = Keycap: Options
+# Keycap: Tech tree
+keycap_tech_tree = Keycap: Tech tree
+# Keycap: Pause
+keycap_pause = Keycap: Pause
+# Keycap: Save
+keycap_save = Keycap: Save
+# Keycap: Load
+keycap_load = Keycap: Load
+# Keycap: Portrait
+keycap_portrait = Keycap: Portrait
+# Keycap: Hold
+keycap_hold = Keycap: Hold
+# Function labels: Shown
+function_labels_shown = Function labels: Shown
+# Function labels: Hidden
+function_labels_hidden = Function labels: Hidden
+# Function labels
+function_labels = Function labels
+# Shown
+shown_a70f2e = Shown
+# Hidden
+hidden = Hidden
+# Layout Presets
+layout_presets = Layout Presets
+# Layout preset:
+layout_preset = Layout preset:\s
+# + New Preset
+new_preset = + New Preset
+# New Preset
+new_preset_7242ad = New Preset
+# Preset name
+preset_name = Preset name
+# Rename
+rename = Rename
+# Rename Preset
+rename_preset = Rename Preset
+# The active preset saves automatically as you edit. Editing Default creates your own preset
+the_active_preset_saves_automatically_as_you_edi = The active preset saves automatically as you edit. Editing Default creates your own preset, so Default always stays as it was. Reset Layout returns the current preset to the default arrangement.
+# Delete preset "%s"? Its layout will be lost.
+delete_preset_s_its_layout_will_be_lost = Delete preset "%s"? Its layout will be lost.
+# Delete Preset
+delete_preset = Delete Preset
+# Preset limit reached (16). Delete a preset first.
+preset_limit_reached_16_delete_a_preset_first = Preset limit reached (16). Delete a preset first.
+# Save the current layout as a new preset:
+save_the_current_layout_as_a_new_preset = Save the current layout as a new preset:
+# New name for this preset:
+new_name_for_this_preset = New name for this preset:
+# Enter a preset name.
+enter_a_preset_name = Enter a preset name.
+# 85% - Quality/Balanced
+85_quality_balanced = 85% - Quality/Balanced
+# Battery saver (60 FPS, 75%)
+battery_saver_60_fps_75 = Battery saver (60 FPS, 75%)
+# Army color palette
+army_color_palette = Army color palette
+# Royal & Vivid
+royal_vivid = Royal & Vivid
+# Classic (Stock 11)
+classic_stock_11 = Classic (Stock 11)
+# Pinch to zoom
+pinch_to_zoom = Pinch to zoom
+# Quick retreat to keep
+quick_retreat_to_keep = Quick retreat to keep
+# Keycap: Retreat
+keycap_retreat = Keycap: Retreat
+# Unit lifebars on/off
+unit_lifebars_on_off = Unit lifebars on/off
+# Keycap: Lifebars
+keycap_lifebars = Keycap: Lifebars
+# Bottom panel on/off
+bottom_panel_on_off = Bottom panel on/off
+# Keycap: Panel
+keycap_panel = Keycap: Panel
+# Online PvP: please update to the latest APK
+online_pvp_please_update_to_the_latest_apk = Online PvP: please update to the latest APK
+# Peer is on a different app version
+peer_is_on_a_different_app_version = Peer is on a different app version
+# Reset settings
+reset_settings = Reset settings
+# Reset cheats
+reset_cheats = Reset cheats
+# All panel and chat cheats are turned off and back to default (speeds 1x, max stock 0). Sav
+all_panel_and_chat_cheats_are_turned_off_and_bac = All panel and chat cheats are turned off and back to default (speeds 1x, max stock 0). Saved cheat settings are reset too.
+# Panel/launcher graphics and control settings return to default. Shortcut layout, FPS meter
+panel_launcher_graphics_and_control_settings_ret = Panel/launcher graphics and control settings return to default. Shortcut layout, FPS meter position, cheats, language, game folder, player name, and mods are kept.
+# Reset settings returns graphics and controls to default; the shortcut layout is kept. Rese
+reset_settings_returns_graphics_and_controls_to = Reset settings returns graphics and controls to default; the shortcut layout is kept. Reset cheats turns every panel and chat cheat off.
+# Enable cheats
+enable_cheats = Enable cheats
+# Disable cheats
+disable_cheats = Disable cheats
+# Enable
+enable = Enable
+# Disable
+disable = Disable
+# yes I agree and accept the consequences
+yes_i_agree_and_accept_the_consequences = yes I agree and accept the consequences
+# Cheats can remove much of the challenge and make the game feel stale sooner. The Cheat men
+cheats_can_remove_much_of_the_challenge_and_make = Cheats can remove much of the challenge and make the game feel stale sooner. The Cheat menu and chat cheats stay hidden until you agree below. This applies only to the current session; closing the app turns all cheats off again.\n\nType this sentence exactly:
+# Type the sentence here
+type_the_sentence_here = Type the sentence here
+# The sentence doesn't match yet. Check it and try again.
+the_sentence_doesn_t_match_yet_check_it_and_try = The sentence doesn't match yet. Check it and try again.
+# Cheats stay hidden until you turn them on here. They stay on for this session only; closin
+cheats_stay_hidden_until_you_turn_them_on_here_t = Cheats stay hidden until you turn them on here. They stay on for this session only; closing the app turns them all off and asks again next time.
+# Turn cheats off? All cheats will stop working and the Cheat menu will be hidden again.
+turn_cheats_off_all_cheats_will_stop_working_and = Turn cheats off? All cheats will stop working and the Cheat menu will be hidden again.
+# Copy sentence
+copy_sentence = Copy sentence
+# Copied
+copied = Copied
+# Your clan still stands without cheats. Impressive.
+your_clan_still_stands_without_cheats_impressive = Your clan still stands without cheats. Impressive.
+# Yin and Yang are balanced. Let's not disturb them yet.
+yin_and_yang_are_balanced_let_s_not_disturb_them = Yin and Yang are balanced. Let's not disturb them yet.
+# Hey, that button is not a temple bell.
+hey_that_button_is_not_a_temple_bell = Hey, that button is not a temple bell.
+# Even the peasants show more patience than that finger.
+even_the_peasants_show_more_patience_than_that_f = Even the peasants show more patience than that finger.
+# I know what you're looking for...
+i_know_what_you_re_looking_for = I know what you're looking for...
+# Last warning, seeker of shortcuts.
+last_warning_seeker_of_shortcuts = Last warning, seeker of shortcuts.
+# Fine, I give up. Read the warning before the cheats open.
+fine_i_give_up_read_the_warning_before_the_cheat = Fine, I give up. Read the warning before the cheats open.
+# Variant B is for testing: updates are off.
+variant_b_is_for_testing_updates_are_off = Variant B is for testing: updates are off.
+# Back
+back = Back
+# Move or click inside this area, turn the wheel, or press a mapped physical key. This test 
+move_or_click_inside_this_area_turn_the_wheel_or = Move or click inside this area, turn the wheel, or press a mapped physical key. This test reports Android input; verify game actions in a match.
+# Online PvP relay busy — using local LAN
+online_pvp_relay_busy_using_local_lan = Online PvP relay busy — using local LAN
+# Missing Battle_Realms_F.exe. Choose Zen Edition 1.60.1 (DX9); the GOG classic Battle Realm
+missing_battle_realms_f_exe_choose_zen_edition_1 = Missing Battle_Realms_F.exe. Choose Zen Edition 1.60.1 (DX9); the GOG classic Battle Realms + Winter of the Wolf is a different release.
+# Missing required game folder: %s/
+missing_required_game_folder_s = Missing required game folder: %s/
+# Incompatible Battle_Realms_F.exe! Found: %,d bytes Required: %,d bytes (Battle Realms: Zen
+incompatible_battle_realms_f_exe_found_d_bytes_r = Incompatible Battle_Realms_F.exe!\n\nFound: %,d bytes\nRequired: %,d bytes (Battle Realms: Zen Edition 1.60.1, 32-bit x86 DirectX 9).\n\nNewer Steam builds (such as Build 25568087 / DirectX 11) have a different executable layout and cannot be loaded by this recompilation.
+# Incompatible Battle_Realms_F.exe (checksum mismatch)! Found CRC32: %08x Required CRC32: %0
+incompatible_battle_realms_f_exe_checksum_mismat = Incompatible Battle_Realms_F.exe (checksum mismatch)!\n\nFound CRC32: %08x\nRequired CRC32: %08x (Battle Realms: Zen Edition 1.60.1, 32-bit x86 DirectX 9).\n\nMake sure the executable is an unmodified 1.60.1 DX9 copy.
+# Invalid map name.
+invalid_map_name = Invalid map name.
+# Could not release the temporary ZIP.
+could_not_release_the_temporary_zip = Could not release the temporary ZIP.
+# Choose a data ZIP, a .bre/.sam map, or a gameplay .xlsx. Unpack RAR/7z files first.
+choose_a_data_zip_a_bre_sam_map_or_a_gameplay_xl = Choose a data ZIP, a .bre/.sam map, or a gameplay .xlsx. Unpack RAR/7z files first.
+# The selected file is not an OpenXML game workbook.
+the_selected_file_is_not_an_openxml_game_workboo = The selected file is not an OpenXML game workbook.
+# Could not publish the imported pack.
+could_not_publish_the_imported_pack = Could not publish the imported pack.
+# Too many files in this mod.
+too_many_files_in_this_mod = Too many files in this mod.
+# Empty or oversized mod entry: %s
+empty_or_oversized_mod_entry_s = Empty or oversized mod entry: %s
+# Incomplete mod entry: %s
+incomplete_mod_entry_s = Incomplete mod entry: %s
+# No compatible Zen 1.60.1 game data or maps in this ZIP.
+no_compatible_zen_1_60_1_game_data_or_maps_in_th = No compatible Zen 1.60.1 game data or maps in this ZIP.
+# Classic Battle Realms database mods are not Zen 1.60.1 workbooks.
+classic_battle_realms_database_mods_are_not_zen = Classic Battle Realms database mods are not Zen 1.60.1 workbooks.
+# This pack includes executable code (%s). Choose a data-only pack.
+this_pack_includes_executable_code_s_choose_a_da = This pack includes executable code (%s). Choose a data-only pack.
+# Unsupported path in mod.
+unsupported_path_in_mod = Unsupported path in mod.
+# Invalid path in mod.
+invalid_path_in_mod = Invalid path in mod.
+# Invalid character in mod path.
+invalid_character_in_mod_path = Invalid character in mod path.
+# Duplicate game path: %s
+duplicate_game_path_s = Duplicate game path: %s
+# Mod exceeds its file or pack size limit.
+mod_exceeds_its_file_or_pack_size_limit = Mod exceeds its file or pack size limit.
+# Empty mod file: %s
+empty_mod_file_s = Empty mod file: %s
+# Cannot create %s
+cannot_create_s = Cannot create %s
+# Cannot list %s
+cannot_list_s = Cannot list %s
+# Cannot remove %s
+cannot_remove_s = Cannot remove %s
+# This game session is using that pack. Deselect it, quit and relaunch first.
+this_game_session_is_using_that_pack_deselect_it = This game session is using that pack. Deselect it, quit and relaunch first.
+# Could not remove the selected pack.
+could_not_remove_the_selected_pack = Could not remove the selected pack.
+# Cannot read the selected document.
+cannot_read_the_selected_document = Cannot read the selected document.
+# Saved in the game folder: logs/
+saved_in_the_game_folder_logs = Saved in the game folder: logs/
+# Storage permission is unavailable, so the log copy could not be saved to the logs folder i
+storage_permission_is_unavailable_so_the_log_cop_7f6527 = Storage permission is unavailable, so the log copy could not be saved to the logs folder in the game folder — the log file can still be shared.
+# Could not save to the logs folder in the game folder — the log file can still be shared.
+could_not_save_to_the_logs_folder_in_the_game_fo = Could not save to the logs folder in the game folder — the log file can still be shared.
+# Support the Original Developer
+support_the_original_developer = Support the Original Developer
+# This port is free and does not include the game. Battle Realms belongs to its original dev
+this_port_is_free_and_does_not_include_the_game = This port is free and does not include the game. Battle Realms belongs to its original developer; please buy the original on Steam to support them.
+# Continue
+continue = Continue
+# Buy on Steam
+buy_on_steam = Buy on Steam
+# Support on GoFundMe
+support_on_gofundme = Support on GoFundMe
+# Recompilation base
+recompilation_base = Recompilation base
+# Battle Realms was created by Ed Del Castillo and Liquid Entertainment. Buy the original on
+battle_realms_was_created_by_ed_del_castillo_and = Battle Realms was created by Ed Del Castillo and Liquid Entertainment. Buy the original on Steam or support them on GoFundMe.
+# DON'T TRUST APKVISION
+don_t_trust_apkvision = DON'T TRUST\nAPKVISION
+# This port is free from UnknuwProjects. Download the app only from our official GitHub Rele
+this_port_is_free_from_unknuwprojects_download_t = This port is free from UnknuwProjects. Download the app only from our official GitHub Release or official Facebook Page.\n\nDo not trust APKVision, reupload sites, or YouTubers full of ads — copies from elsewhere may carry repacks or malware and are not supported.
+# Press and hold for 5 seconds to continue
+press_and_hold_for_5_seconds_to_continue = Press and hold for 5 seconds to continue
+# Tap to continue
+tap_to_continue = Tap to continue
+# GitHub Release
+github_release = GitHub Release
+# GPU Driver
+gpu_driver = GPU Driver
+# GPU not detected.
+gpu_not_detected = GPU not detected.
+# GPU:
+gpu = GPU:\s
+# Active driver: phone's own.
+active_driver_phone_s_own = Active driver: phone's own.
+# Active driver:
+active_driver = Active driver:\s
+# No open-source driver for this GPU; the phone's own driver is used.
+no_open_source_driver_for_this_gpu_the_phone_s_o = No open-source driver for this GPU; the phone's own driver is used.
+# Download
+download = Download
+# Installed
+installed = Installed
+# Open-source drivers (Turnip/MaliSX2). Download one, then tap Apply & Restart next to Insta
+open_source_drivers_turnip_malisx2_download_one = Open-source drivers (Turnip/MaliSX2). Download one, then tap Apply & Restart next to Installed. If it fails, the phone's own driver is used again.
+# Turn off (use phone's driver)
+turn_off_use_phone_s_driver = Turn off (use phone's driver)
+# Use this driver
+use_this_driver = Use this driver
+# Check for updates
+check_for_updates = Check for updates
+# Applies after reopening the app.
+applies_after_reopening_the_app = Applies after reopening the app.
+# Checking for updates…
+checking_for_updates = Checking for updates…
+# Already the newest (
+already_the_newest = Already the newest (
+# New version
+new_version = New version\s
+# is available. Installed
+is_available_installed = \sis available. Installed\s
+# Downloading driver…
+downloading_driver = Downloading driver…
+# Driver installed:
+driver_installed = Driver installed:\s
+# . Applies after reopening the app.
+applies_after_reopening_the_app_b9a42b = . Applies after reopening the app.
+# Already installed (
+already_installed = Already installed (
+# Driver download failed:
+driver_download_failed = Driver download failed:\s
+# Global Chat
+global_chat = Global Chat
+# Profile photo
+profile_photo = Profile photo
+# Custom photo
+custom_photo = Custom photo
+# Clan avatar saved
+clan_avatar_saved = Clan avatar saved
+# Photo from gallery
+photo_from_gallery = Photo from gallery
+# Remove photo, use clan icon
+remove_photo_use_clan_icon = Remove photo, use clan icon
+# Photo removed, clan icon is back
+photo_removed_clan_icon_is_back = Photo removed, clan icon is back
+# Pick a clan icon, or use your own photo. Without a photo, the clan icon shows in chat, fri
+pick_a_clan_icon_or_use_your_own_photo_without_a = Pick a clan icon, or use your own photo. Without a photo, the clan icon shows in chat, friends, and the online list.
+# Crop photo
+crop_photo = Crop photo
+# Drag the photo, pinch to zoom. What is inside the circle becomes your profile photo.
+drag_the_photo_pinch_to_zoom_what_is_inside_the = Drag the photo, pinch to zoom. What is inside the circle becomes your profile photo.
+# Use this photo
+use_this_photo = Use this photo
+# Photo could not be read
+photo_could_not_be_read = Photo could not be read
+# Photo could not be saved
+photo_could_not_be_saved = Photo could not be saved
+# Profile photo saved
+profile_photo_saved = Profile photo saved
+# Report profile photo
+report_profile_photo = Report profile photo
+# Profile photo reported. It is removed when 5 different players report it.
+profile_photo_reported_it_is_removed_when_5_diff = Profile photo reported. It is removed when 5 different players report it.
+# Your profile photo was removed after reports from other players. Your clan icon is back.
+your_profile_photo_was_removed_after_reports_fro = Your profile photo was removed after reports from other players. Your clan icon is back.
+# That profile photo has been removed by the server.
+that_profile_photo_has_been_removed_by_the_serve = That profile photo has been removed by the server.
+# Online status
+online_status = Online status
+# Do not disturb
+do_not_disturb = Do not disturb
+# is on do not disturb
+is_on_do_not_disturb = \sis on do not disturb
+# That player is on do not disturb
+that_player_is_on_do_not_disturb = That player is on do not disturb
+# Profile
+profile = Profile
+# Edit bio
+edit_bio = Edit bio
+# Bio saved
+bio_saved = Bio saved
+# No bio yet
+no_bio_yet = No bio yet
+# No bio yet. Tap Edit bio to write a short bio.
+no_bio_yet_tap_edit_bio_to_write_a_short_bio = No bio yet. Tap Edit bio to write a short bio.
+# Short bio (max 60 characters)
+short_bio_max_60_characters = Short bio (max 60 characters)
+# Your bio shows on your profile card when other players tap your avatar.
+your_bio_shows_on_your_profile_card_when_other_p = Your bio shows on your profile card when other players tap your avatar.
+# Chat with friend
+chat_with_friend = Chat with friend
+# Online: visible and can be invited. Do not disturb: visible, but invites and popups are he
+online_visible_and_can_be_invited_do_not_disturb = Online: visible and can be invited. Do not disturb: visible, but invites and popups are held back. Hidden: you look offline to other players; chat messages you send still show your nickname.
+# Do not disturb: you stay visible, but invites and popups are not shown. Hidden: you appear
+do_not_disturb_you_stay_visible_but_invites_and = Do not disturb: you stay visible, but invites and popups are not shown. Hidden: you appear offline to other players. Tap a player's avatar in chat to view their profile.
+# Slide half-screen
+slide_half_screen = Slide half-screen
+# Chat bubble
+chat_bubble = Chat bubble
+# Hide chat bubble
+hide_chat_bubble = Hide chat bubble
+# Chat bubble hidden. Turn it back on in the System panel.
+chat_bubble_hidden_turn_it_back_on_in_the_system = Chat bubble hidden. Turn it back on in the System panel.
+# Drag the chat bubble to the ✕ at the bottom center to hide it; turn it back on here. Tap t
+drag_the_chat_bubble_to_the_at_the_bottom_center = Drag the chat bubble to the ✕ at the bottom center to hide it; turn it back on here. Tap the bubble to open Global Chat.
+# Global chat:
+global_chat_fad6cb = Global chat:\s
+# Too fast, wait a moment
+too_fast_wait_a_moment = Too fast, wait a moment
+# Nickname is not valid for chat
+nickname_is_not_valid_for_chat = Nickname is not valid for chat
+# No gallery app
+no_gallery_app = No gallery app
+# Global chat needs a nickname (2-24 letters/numbers, no spaces).
+global_chat_needs_a_nickname_2_24_letters_number = Global chat needs a nickname (2-24 letters/numbers, no spaces).
+# Nickname
+nickname = Nickname
+# Save & Join
+save_join = Save & Join
+# Server SEA • connected
+server_sea_connected = Server SEA • connected
+# connected
+connected = connected
+# The Server SEA panel number counts everyone connected, including players who have not open
+the_server_sea_panel_number_counts_everyone_conn = The Server SEA panel number counts everyone connected, including players who have not opened chat or use Hidden mode.
+# Server SEA • connecting…
+server_sea_connecting = Server SEA • connecting…
+# Replying to @
+replying_to = Replying to @
+# (tap to cancel)
+tap_to_cancel = \s(tap to cancel)
+# Write a message… @ to mention
+write_a_message_to_mention = Write a message… @ to mention
+# Send
+send = Send
+# [image]
+image = [image]
+# Reply
+reply = Reply
+# Report
+report = Report
+# Block @
+block = Block @
+# Reported, thank you
+reported_thank_you = Reported, thank you
+# Chat is not connected yet
+chat_is_not_connected_yet = Chat is not connected yet
+# Invite sent to @
+invite_sent_to = Invite sent to @
+# Invite to play
+invite_to_play = Invite to play
+# Invite @
+invite = Invite @
+# to play over Server SEA?
+to_play_over_server_sea = \sto play over Server SEA?
+# Invite
+invite_b13660 = Invite
+# is in a match
+is_in_a_match = \sis in a match
+# In match
+in_match = In match
+# Just started
+just_started = Just started
+# min
+min = \smin
+# Players online — tap a name to invite
+players_online_tap_a_name_to_invite = Players online — tap a name to invite
+# No other players online yet
+no_other_players_online_yet = No other players online yet
+# Match invite
+match_invite = Match invite
+# invites you to play over Server SEA.
+invites_you_to_play_over_server_sea = \sinvites you to play over Server SEA.
+# Accept
+accept = Accept
+# Decline
+decline = Decline
+# Invite accepted
+invite_accepted = Invite accepted
+# Room code:
+room_code = Room code:\s
+# Server SEA is on. Open Multiplayer, create a room named with that code, then wait for your
+server_sea_is_on_open_multiplayer_create_a_room = Server SEA is on. Open Multiplayer, create a room named with that code, then wait for your friend to join.
+# Server SEA is on. Open Multiplayer and join the room named with that code.
+server_sea_is_on_open_multiplayer_and_join_the_r = Server SEA is on. Open Multiplayer and join the room named with that code.
+# declined the invite
+declined_the_invite = \sdeclined the invite
+# Match invite expired
+match_invite_expired = Match invite expired
+# That player is in a match
+that_player_is_in_a_match = That player is in a match
+# That nickname is used by more than one online player
+that_nickname_is_used_by_more_than_one_online_pl = That nickname is used by more than one online player
+# An invite to that player is still pending
+an_invite_to_that_player_is_still_pending = An invite to that player is still pending
+# That player is not online
+that_player_is_not_online = That player is not online
+# Change nickname
+change_nickname = Change nickname
+# Nickname (2-24, no spaces)
+nickname_2_24_no_spaces = Nickname (2-24, no spaces)
+# Can change again in
+can_change_again_in = Can change again in\s
+# day(s)
+day_s = \sday(s)
+# Nickname saved
+nickname_saved = Nickname saved
+# Confirm nickname
+confirm_nickname = Confirm nickname
+# Old nickname:
+old_nickname = Old nickname:\s
+# This was my old nickname
+this_was_my_old_nickname = This was my old nickname
+# Old messages from @%s will show your current nickname @%s.
+old_messages_from_s_will_show_your_current_nickn = Old messages from @%s will show your current nickname @%s.
+# New nickname:
+new_nickname = New nickname:\s
+# Check the spelling. After this, you can change it again in 7 days.
+check_the_spelling_after_this_you_can_change_it = Check the spelling. After this, you can change it again in 7 days.
+# Yes, save
+yes_save = Yes, save
+# Your nickname is used in global chat and the lobby. After changing it, you can change it a
+your_nickname_is_used_in_global_chat_and_the_lob = Your nickname is used in global chat and the lobby. After changing it, you can change it again in 7 days. The lobby name applies on next game start.
+# Nickname:
+nickname_1b58aa = Nickname:\s
+# [voice note]
+voice_note = [voice note]
+# Microphone permission is needed for voice notes
+microphone_permission_is_needed_for_voice_notes = Microphone permission is needed for voice notes
+# Voice note recording failed
+voice_note_recording_failed = Voice note recording failed
+# Old voice notes are not kept in history
+old_voice_notes_are_not_kept_in_history = Old voice notes are not kept in history
+# Global
+global = Global
+# Friends
+friends = Friends
+# Friend nickname
+friend_nickname = Friend nickname
+# Add friend
+add_friend = Add friend
+# Offline
+offline = Offline
+# Write a message to your friend…
+write_a_message_to_your_friend = Write a message to your friend…
+# Friend requests
+friend_requests = Friend requests
+# Remove friend
+remove_friend = Remove friend
+# Remove @
+remove_e414d4 = Remove @
+# from your friends?
+from_your_friends = \sfrom your friends?
+# No friends yet. Add players from Global chat or by nickname above.
+no_friends_yet_add_players_from_global_chat_or_b = No friends yet. Add players from Global chat or by nickname above.
+# Sent requests
+sent_requests = Sent requests
+# waiting
+waiting = waiting
+# Players online
+players_online = Players online
+# Friend chat
+friend_chat = Friend chat
+# Friend request sent to @
+friend_request_sent_to = Friend request sent to @
+# You are now friends with @
+you_are_now_friends_with = You are now friends with @
+# declined the friend request
+declined_the_friend_request = \sdeclined the friend request
+# That player is already your friend
+that_player_is_already_your_friend = That player is already your friend
+# Friend request already sent, waiting
+friend_request_already_sent_waiting = Friend request already sent, waiting
+# You are not friends yet
+you_are_not_friends_yet = You are not friends yet
+# Player not found. Check the nickname.
+player_not_found_check_the_nickname = Player not found. Check the nickname.
+# That is your own nickname
+that_is_your_own_nickname = That is your own nickname
+# Your friend list is full
+your_friend_list_is_full = Your friend list is full
+# Friend message:
+friend_message = Friend message:\s
+# Friend request
+friend_request = Friend request
+# Send a friend request to @
+send_a_friend_request_to = Send a friend request to @
+# wants to be your friend.
+wants_to_be_your_friend = \swants to be your friend.
+# Starting positions: pick a slot, then tap a point
+starting_positions_pick_a_slot_then_tap_a_point = Starting positions: pick a slot, then tap a point
+# Only the host changes starting positions.
+only_the_host_changes_starting_positions = Only the host changes starting positions.
+# Ally/AI
+ally_ai = Ally/AI
+# Starting positions from host received
+starting_positions_from_host_received = Starting positions from host received
+# A player in the room is on an old version: starting positions were not synced. Everyone mu
+a_player_in_the_room_is_on_an_old_version_starti = A player in the room is on an old version: starting positions were not synced. Everyone must update.
+# Starting positions rejected by server:
+starting_positions_rejected_by_server = Starting positions rejected by server:\s
+# Map not recognized: starting points unavailable
+map_not_recognized_starting_points_unavailable = Map not recognized: starting points unavailable
+# Balance 1.61
+balance_1_61 = Balance 1.61
+# Watch AI vs AI
+watch_ai_vs_ai = Watch AI vs AI
+# Spawn synced ✓
+spawn_synced = Spawn synced ✓
+# Spawn not synced:
+spawn_not_synced = Spawn not synced:\s
+# Waiting for host positions…
+waiting_for_host_positions = Waiting for host positions…
+# Map differs from host
+map_differs_from_host = Map differs from host
+# Starting positions not synced yet:
+starting_positions_not_synced_yet = Starting positions not synced yet:\s
+# . Do not start yet; wait for sync or use the same game/map files.
+do_not_start_yet_wait_for_sync_or_use_the_same_g = . Do not start yet; wait for sync or use the same game/map files.
+# Random spawn
+random_spawn = Random spawn
+# ● Following host • locked
+following_host_locked = ● Following host • locked
+# Waiting for host
+waiting_for_host = Waiting for host
+# Waiting for guests…
+waiting_for_guests = Waiting for guests…
+# Random spawn follows the host in this room and cannot be changed here.
+random_spawn_follows_the_host_in_this_room_and_c = Random spawn follows the host in this room and cannot be changed here.
+# ● Next Skirmish / room
+next_skirmish_room = ● Next Skirmish / room
+# Starting dots are hidden and starting positions are shuffled when the match starts. Teamma
+starting_dots_are_hidden_and_starting_positions = Starting dots are hidden and starting positions are shuffled when the match starts. Teammates stay near each other. In multiplayer, the host's setting applies to the whole room.
+# Map size
+map_size = Map size
+# Map position
+map_position = Map position
+# Map
+map = Map
+# Stats icon
+stats_icon = Stats icon
+# Reset map and Stats icon
+reset_map_and_stats_icon = Reset map and Stats icon
+# Top right
+top_right = Top right
+# Top left
+top_left = Top left
+# Menu
+menu = Menu
+# AI status
+ai_status = AI status
+# AI Stats
+ai_stats = AI Stats
+# Pause menu
+pause_menu = Pause menu
+# Training complete
+training_complete = Training complete
+# New building
+new_building = New building
+# Technique learned
+technique_learned = Technique learned
+# Hero summoned
+hero_summoned = Hero summoned
+# Peasant generated
+peasant_generated = Peasant generated
+# Team
+team = Team
+# Kills
+kills = Kills
+# Units Lost
+units_lost = Units Lost
+# Buildings Destroyed
+buildings_destroyed = Buildings Destroyed
+# Buildings Lost
+buildings_lost = Buildings Lost
+# Rice Collected
+rice_collected = Rice Collected
+# Water Collected
+water_collected = Water Collected
+# Yin/Yang Acquired
+yin_yang_acquired = Yin/Yang Acquired
+# Peasants Generated
+peasants_generated = Peasants Generated
+# Units Trained
+units_trained = Units Trained
+# Techniques Learned
+techniques_learned = Techniques Learned
+# Battle Gear Acquired
+battle_gear_acquired = Battle Gear Acquired
+# Horses Collected
+horses_collected = Horses Collected
+# Hero Kills
+hero_kills = Hero Kills
+# Heroes Summoned
+heroes_summoned = Heroes Summoned
+# Units
+units = Units
+# Buildings
+buildings = Buildings
+# Tap Stats to see live AI stats and open the pause menu. Drag it to move it. On the map, ta
+tap_stats_to_see_live_ai_stats_and_open_the_paus = Tap Stats to see live AI stats and open the pause menu. Drag it to move it. On the map, tap or drag to move the camera, drag the top bar to move the map, and pinch to resize it. The — button hides the map; drag the MAP button to move it and double-tap it to show the map again.
+# Random
+random = Random
+# Easy
+easy = Easy
+# Hard
+hard = Hard
+# Turn this on before Skirmish, then pick the AI for slot 1 like the other slots. Fog is rev
+turn_this_on_before_skirmish_then_pick_the_ai_fo = Turn this on before Skirmish, then pick the AI for slot 1 like the other slots. Fog is revealed automatically. The Insane and Very Hard rice/water bonus is off while watching. The bottom HUD and shortcuts are hidden while watching. The camera, map, chat, FPS meter, and Stats stay available.
+# Balance 1.61 details
+balance_1_61_details = Balance 1.61 details
+# Apply the official v1.61 unit balance changes on top of your game or primary mod workbook.
+apply_the_official_v1_61_unit_balance_changes_on = Apply the official v1.61 unit balance changes on top of your game or primary mod workbook. Applies when the game starts. LAN/online: every player must use the same Balance 1.61 setting (and the same mods), or the match can desync.
+# Restart required
+restart_required = Restart required
+# Balance 1.61 could not be applied to this workbook; the unmodified workbook will be used.
+balance_1_61_could_not_be_applied_to_this_workbo = Balance 1.61 could not be applied to this workbook; the unmodified workbook will be used.
+# ● Active · single player
+active_single_player = ● Active · single player
+# ● Off this session · multiplayer uses default stats
+off_this_session_multiplayer_uses_default_stats = ● Off this session · multiplayer uses default stats
+# ● No changes yet
+no_changes_yet = ● No changes yet
+# Adjustment off for multiplayer
+adjustment_off_for_multiplayer = Adjustment off for multiplayer
+# Default stats are active for multiplayer. Your Adjustment profile will be active again aft
+default_stats_are_active_for_multiplayer_your_ad = Default stats are active for multiplayer. Your Adjustment profile will be active again after you close and reopen the app.
+# ● Next Skirmish
+next_skirmish = ● Next Skirmish
+# ● Next app launch
+next_app_launch = ● Next app launch
+# A wider edge zone starts scrolling sooner when the trackpad pointer reaches the screen edg
+a_wider_edge_zone_starts_scrolling_sooner_when_t = A wider edge zone starts scrolling sooner when the trackpad pointer reaches the screen edge. 100% is the original zone.
+# Adjustment
+adjustment = Adjustment
+# Open Adjustment
+open_adjustment = Open Adjustment
+# Single player
+single_player = Single player
+# Adjust unit and building stats (range, damage, HP, speed, and cost) in percent. Single pla
+adjust_unit_and_building_stats_range_damage_hp_s = Adjust unit and building stats (range, damage, HP, speed, and cost) in percent. Single player only: multiplayer automatically uses the default stats. Applies when the game starts.
+# Tune unit and building stats in percent, up to x10. 100% is the original value. Extreme va
+tune_unit_and_building_stats_in_percent_up_to_x1 = Tune unit and building stats in percent, up to x10. 100% is the original value. Extreme values are single player only. Changes save automatically. Applies when the game starts.
+# Search units or buildings
+search_units_or_buildings = Search units or buildings
+# All
+all = All
+# Hero
+hero = Hero
+# Range
+range = Range
+# Damage
+damage = Damage
+# Health (HP)
+health_hp = Health (HP)
+# Speed
+speed = Speed
+# Cost
+cost = Cost
+# Reset unit
+reset_unit = Reset unit
+# Reset all
+reset_all = Reset all
+# Save profile
+save_profile = Save profile
+# Profiles
+profiles = Profiles
+# Profile name
+profile_name = Profile name
+# Enter a profile name.
+enter_a_profile_name = Enter a profile name.
+# Profile saved: %s
+profile_saved_s = Profile saved: %s
+# Profile updated: %s
+profile_updated_s = Profile updated: %s
+# Same name overwrites the old profile. Tap an existing profile to overwrite it.
+same_name_overwrites_the_old_profile_tap_an_exis = Same name overwrites the old profile. Tap an existing profile to overwrite it.
+# Profile loaded: %s
+profile_loaded_s = Profile loaded: %s
+# Delete profile "%s"?
+delete_profile_s = Delete profile "%s"?
+# No saved profiles yet.
+no_saved_profiles_yet = No saved profiles yet.
+# Tap a profile to load it.
+tap_a_profile_to_load_it = Tap a profile to load it.
+# Reset all adjustments to 100%?
+reset_all_adjustments_to_100 = Reset all adjustments to 100%?
+# All adjustments reset.
+all_adjustments_reset = All adjustments reset.
+# Extreme value: single player only. Sight and AI range are capped so the map stays sane.
+extreme_value_single_player_only_sight_and_ai_ra = Extreme value: single player only. Sight and AI range are capped so the map stays sane.
+# Select a unit or building to adjust it.
+select_a_unit_or_building_to_adjust_it = Select a unit or building to adjust it.
+# No units match your search.
+no_units_match_your_search = No units match your search.
+# %d changed • saved automatically
+d_changed_saved_automatically = %d changed • saved automatically
+# Nothing changed yet • 100% is default
+nothing_changed_yet_100_is_default = Nothing changed yet • 100% is default
+# Melee
+melee = Melee
+# Ranged
+ranged = Ranged
+# Land
+land = Land
+# ● Active
+active = ● Active
+
+[game]
+!untranslated fallback=stock-game
+
+[subtitle]
+!untranslated fallback=stock-game
