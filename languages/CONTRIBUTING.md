@@ -1,8 +1,9 @@
 # Contributing a translation
 
-1. Fork the repository and edit one language pack:
-   `languages/<code>/strings.txt`.
-2. Run the checker before you push:
+1. Edit one language pack: `languages/<code>/strings.txt`. The
+   pencil icon on GitHub is enough — change only the text after
+   the `=` sign, never the label before it.
+2. If you work from a local clone, run the checker before you push:
 
    ```sh
    python3 languages/tools/validate.py
@@ -11,7 +12,8 @@
    It verifies that every pack parses, that labels match the source
    in the same order, that placeholders such as `%s` and `%d` survive
    translation, and that untranslated areas carry their fallback
-   marker.
+   marker. Editing on GitHub instead? The same checker runs
+   automatically on your pull request.
 3. Open a pull request naming the language and the area you touched,
    for example `id: fix panel wording` or `cs subtitle: Kenji lines`.
 
