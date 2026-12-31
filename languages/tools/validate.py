@@ -46,7 +46,7 @@ def read_pack(path, errors):
                 errors.append(f"{path}:{n}: bad escape \\{m.group(1)}")
         if text != text.strip():
             errors.append(f"{path}:{n}: edge space must be written \\s")
-        if current in ("meta", "language"):
+        if current == "language":
             meta[label] = text
         else:
             sections[current].append((label, text))
