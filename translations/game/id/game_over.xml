@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="0" flag="0">XXX</string>
-    <string name="e0001" id="1" flag="0">Game Over</string>
-    <string name="e0002" id="2" flag="0">OK</string>
-</resources>

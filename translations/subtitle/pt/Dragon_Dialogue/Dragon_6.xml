@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="210" flag="0">Estivemos esperando por você, Senhor Oja.</string>
-    <string name="e0001" id="220" flag="0">Assim como servimos ao pai, serviremos ao filho.</string>
-    <string name="e0002" id="230" flag="0">O dragão aponta o caminho.</string>
-    <string name="e0003" id="240" flag="0">Um Guerreiro Dragon deve aprender as habilidades tanto de um lanceiro quanto de um arqueiro.</string>
-    <string name="e0004" id="250" flag="0">Envie seus lanceiros ao campo de arquearia.</string>
-    <string name="e0005" id="260" flag="0">Envie seus arqueiros ao dojo.</string>
-</resources>

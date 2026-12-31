@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="210" flag="0">Naghihintay kami sa iyo, Panginoong Oja.</string>
-    <string name="e0001" id="220" flag="0">Kung paano namin pinaglingkuran ang ama, gayon din namin paglilingkuran ang anak.</string>
-    <string name="e0002" id="230" flag="0">Itinuturo ng dragon ang daan.</string>
-    <string name="e0003" id="240" flag="0">Ang isang Dragon Warrior ay dapat matutunan ang kakayahan ng spearman at ng mamamana.</string>
-    <string name="e0004" id="250" flag="0">Ipadala ang iyong mga spearman sa archery range.</string>
-    <string name="e0005" id="260" flag="0">Ipadala ang iyong mga mamamana sa dojo.</string>
-</resources>

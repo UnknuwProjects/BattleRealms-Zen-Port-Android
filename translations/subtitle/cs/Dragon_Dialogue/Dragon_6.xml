@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="210" flag="0">Čekali jsme na vás, pane Ojo.</string>
-    <string name="e0001" id="220" flag="0">Jak jsme sloužili otci, tak budeme sloužit synovi.</string>
-    <string name="e0002" id="230" flag="0">Drak ukazuje cestu.</string>
-    <string name="e0003" id="240" flag="0">Dragon Warrior se musí naučit dovednostem kopiníka i lučištníka.</string>
-    <string name="e0004" id="250" flag="0">Pošli své kopiníky na střelnici.</string>
-    <string name="e0005" id="260" flag="0">Pošli své lučištníky do dojo.</string>
-</resources>

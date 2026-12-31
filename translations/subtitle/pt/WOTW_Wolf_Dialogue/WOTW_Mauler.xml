@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="5000" flag="0">Não há como repelirmos um exército!</string>
-    <string name="e0001" id="5005" flag="0">Mas como ele vai nos encontrar?</string>
-    <string name="e0002" id="5010" flag="0">(vivas selvagens)</string>
-    <string name="e0003" id="92000" flag="0">Que frio…</string>
-</resources>

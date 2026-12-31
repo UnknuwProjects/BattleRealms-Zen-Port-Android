@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="210" flag="0">(gritos suaves)</string>
-    <string name="e0001" id="220" flag="0">Ahh!  Está queimando!</string>
-    <string name="e0002" id="230" flag="0">Ah, obrigado!</string>
-    <string name="e0003" id="240" flag="0">Mas para onde foi toda a floresta?</string>
-    <string name="e0004" id="250" flag="0">Dormi tempo demais!</string>
-    <string name="e0005" id="260" flag="0">Malditos mineradores - eles vão pagar pelo descuido!</string>
-</resources>

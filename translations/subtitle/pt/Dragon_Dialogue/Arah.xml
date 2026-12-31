@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="210" flag="0">Então, nossos caminhos se cruzam de novo.</string>
-    <string name="e0001" id="220" flag="0">Parece que devo minha vida a você.</string>
-    <string name="e0002" id="230" flag="0">Não.  Eu sempre pago minhas dívidas.</string>
-    <string name="e0003" id="240" flag="0">Mais uma vez, estou em dívida com você.</string>
-    <string name="e0004" id="250" flag="0">Você sabe como isso funciona.</string>
-    <string name="e0005" id="260" flag="0">Até eu pagar o que devo, você nunca se livrará de mim.</string>
-</resources>

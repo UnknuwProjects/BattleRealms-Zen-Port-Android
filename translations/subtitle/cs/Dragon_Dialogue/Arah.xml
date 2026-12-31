@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="e0000" id="210" flag="0">Tak se naše cesty znovu kříží.</string>
-    <string name="e0001" id="220" flag="0">Zdá se, že ti dlužím život.</string>
-    <string name="e0002" id="230" flag="0">Ne.  Vždycky platím své dluhy.</string>
-    <string name="e0003" id="240" flag="0">Znovu jsem tvým dlužníkem.</string>
-    <string name="e0004" id="250" flag="0">Víš, jak to funguje.</string>
-    <string name="e0005" id="260" flag="0">Dokud nesplatím, co dlužím, nikdy se mě nezbavíš.</string>
-</resources>
