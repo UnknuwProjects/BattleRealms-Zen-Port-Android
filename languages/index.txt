@@ -1,0 +1,14 @@
+# code  name        ui        game            subtitle
+en    English     complete  fallback-stock  fallback-stock
+id    Indonesian  complete  complete        complete
+de    German      complete  fallback-stock  fallback-stock
+fr    French      complete  fallback-stock  fallback-stock
+ru    Russian     complete  fallback-stock  fallback-stock
+es    Spanish     complete  fallback-stock  fallback-stock
+pl    Polish      complete  fallback-stock  fallback-stock
+it    Italian     complete  fallback-stock  fallback-stock
+vi    Vietnamese  complete  fallback-stock  fallback-stock
+th    Thai        complete  fallback-stock  fallback-stock
+fil   Filipino    complete  fallback-stock  complete
+pt    Portuguese  complete  fallback-stock  complete
+cs    Czech       complete  fallback-stock  complete
