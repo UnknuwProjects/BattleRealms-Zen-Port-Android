@@ -11,33 +11,33 @@ Android 포트의 모든 표시 텍스트를 언어마다 파일 하나로 담�
 ## 포함 범위
 
 ![Languages](https://img.shields.io/badge/languages-20-blue)
-![UI strings](https://img.shields.io/badge/UI_strings-917-green)
+![UI strings](https://img.shields.io/badge/UI_strings-920-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
 | 언어 | 런처와 패널 | 게임 텍스트 | 자막 | 합계 |
 | --- | ---: | ---: | ---: | ---: |
-| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![日本語](https://flagcdn.com/w20/jp.png) 日本語](README.ja.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![한국어](https://flagcdn.com/w20/kr.png) 한국어](README.ko.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![中文](https://flagcdn.com/w20/cn.png) 中文](README.zh.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![العربية](https://flagcdn.com/w20/sa.png) العربية](README.ar.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](README.hi.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](README.tr.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Українська](https://flagcdn.com/w20/ua.png) Українська](README.uk.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![日本語](https://flagcdn.com/w20/jp.png) 日本語](README.ja.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![한국어](https://flagcdn.com/w20/kr.png) 한국어](README.ko.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![中文](https://flagcdn.com/w20/cn.png) 中文](README.zh.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![العربية](https://flagcdn.com/w20/sa.png) العربية](README.ar.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](README.hi.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](README.tr.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Українська](https://flagcdn.com/w20/ua.png) Українська](README.uk.md) | 920 | 4,206 | 2,117 | 7,243 |
 
-완전한 팩 하나는 텍스트 7,240개로 이루어집니다. 런처와 패널 917개, 게임 4,206개, 자막 2,117줄입니다. "이 팩에 포함"은 여기에 저장된 텍스트를 세고, "합계"는 플레이어가 보는 모든 것을 셉니다. 영어를 제외한 모든 팩은 완전하며 각각 텍스트 7,240개를 담고 있습니다. 영어 팩에는 런처와 패널 텍스트 917개가 들어 있습니다.
+완전한 팩 하나는 텍스트 7,243개로 이루어집니다. 런처와 패널 920개, 게임 4,206개, 자막 2,117줄입니다. "이 팩에 포함"은 여기에 저장된 텍스트를 세고, "합계"는 플레이어가 보는 모든 것을 셉니다. 영어를 제외한 모든 팩은 완전하며 각각 텍스트 7,243개를 담고 있습니다. 영어 팩에는 런처와 패널 텍스트 920개가 들어 있습니다.
 
 ## 번역 고치기
 

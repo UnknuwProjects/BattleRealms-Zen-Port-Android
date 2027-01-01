@@ -6,38 +6,38 @@ Semua teks port Android yang terlihat pemain, satu file per bahasa: [`id/strings
 
 **[Buka file teks Bahasa Indonesia](../id/strings.txt)**
 
-Tidak ada aset game di sini. Tidak ada audio, gambar, atau file game asli di folder ini — hanya teks terjemahan. English adalah bahasa bawaan dan sumber teks launcher dan panel. Teks game dan subtitle Inggris asli tidak diterbitkan di sini. Pack Bahasa Indonesia lengkap: 917 teks launcher dan panel, 4.206 teks dalam game, dan 2.117 baris subtitle.
+Tidak ada aset game di sini. Tidak ada audio, gambar, atau file game asli di folder ini — hanya teks terjemahan. English adalah bahasa bawaan dan sumber teks launcher dan panel. Teks game dan subtitle Inggris asli tidak diterbitkan di sini. Pack Bahasa Indonesia lengkap: 920 teks launcher dan panel, 4.206 teks dalam game, dan 2.117 baris subtitle.
 
 ## Cakupan
 
 ![Languages](https://img.shields.io/badge/languages-20-blue)
-![UI strings](https://img.shields.io/badge/UI_strings-917-green)
+![UI strings](https://img.shields.io/badge/UI_strings-920-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7240_strings-green)
 
-Satu set lengkap berisi 7.240 teks: 917 teks launcher dan panel, 4.206 teks dalam game, dan 2.117 baris subtitle. Semua 19 bahasa terjemahan berstatus lengkap, masing-masing pack berisi penuh 7.240 teks. English adalah bahasa sumber: 917 teks launcher dan panelnya tersimpan di sini, sedangkan teks game dan subtitle Inggris asli tidak diterbitkan di sini.
+Satu set lengkap berisi 7.243 teks: 920 teks launcher dan panel, 4.206 teks dalam game, dan 2.117 baris subtitle. Semua 19 bahasa terjemahan berstatus lengkap, masing-masing pack berisi penuh 7.243 teks. English adalah bahasa sumber: 920 teks launcher dan panelnya tersimpan di sini, sedangkan teks game dan subtitle Inggris asli tidak diterbitkan di sini.
 
 | Bahasa | Launcher & panel | Teks game | Subtitle | Total |
 | --- | ---: | ---: | ---: | ---: |
-| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Čeština](https://flagcdn.com/w20/cs.png) Čeština](README.cs.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Filipino](https://flagcdn.com/w20/fil.png) Filipino](README.fil.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Tiếng Việt](https://flagcdn.com/w20/vi.png) Tiếng Việt](README.vi.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4.206 | 2.117 | 7.240 |
-| [![日本語](https://flagcdn.com/w20/jp.png) 日本語](README.ja.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![한국어](https://flagcdn.com/w20/kr.png) 한국어](README.ko.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![中文](https://flagcdn.com/w20/cn.png) 中文](README.zh.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![العربية](https://flagcdn.com/w20/sa.png) العربية](README.ar.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](README.hi.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](README.tr.md) | 917 | 4,206 | 2,117 | 7,240 |
-| [![Українська](https://flagcdn.com/w20/ua.png) Українська](README.uk.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![English](https://flagcdn.com/w20/gb.png) English](../README.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Čeština](https://flagcdn.com/w20/cs.png) Čeština](README.cs.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Filipino](https://flagcdn.com/w20/fil.png) Filipino](README.fil.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Tiếng Việt](https://flagcdn.com/w20/vi.png) Tiếng Việt](README.vi.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 920 | 4.206 | 2.117 | 7.243 |
+| [![日本語](https://flagcdn.com/w20/jp.png) 日本語](README.ja.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![한국어](https://flagcdn.com/w20/kr.png) 한국어](README.ko.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![中文](https://flagcdn.com/w20/cn.png) 中文](README.zh.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![العربية](https://flagcdn.com/w20/sa.png) العربية](README.ar.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](README.hi.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](README.tr.md) | 920 | 4,206 | 2,117 | 7,243 |
+| [![Українська](https://flagcdn.com/w20/ua.png) Українська](README.uk.md) | 920 | 4,206 | 2,117 | 7,243 |
 
 ## Cara memperbaiki terjemahan
 
