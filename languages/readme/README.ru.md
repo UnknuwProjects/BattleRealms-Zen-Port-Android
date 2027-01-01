@@ -1,4 +1,4 @@
-[![English](https://flagcdn.com/w20/gb.png) English](../README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](../README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) · [![日本語](https://flagcdn.com/w20/jp.png) 日本語](README.ja.md) · [![한국어](https://flagcdn.com/w20/kr.png) 한국어](README.ko.md) · [![中文](https://flagcdn.com/w20/cn.png) 中文](README.zh.md) · [![العربية](https://flagcdn.com/w20/sa.png) العربية](README.ar.md) · [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](README.hi.md) · [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](README.tr.md) · [![Українська](https://flagcdn.com/w20/ua.png) Українська](README.uk.md)
 
 # Языки Battle Realms — Русский
 
@@ -10,7 +10,7 @@
 
 ## Покрытие
 
-![Languages](https://img.shields.io/badge/languages-13-blue)
+![Languages](https://img.shields.io/badge/languages-20-blue)
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7%2C240_strings-green)
 
@@ -31,6 +31,13 @@
 | [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](README.vi.md) | 917 | 4 206 | 2 117 | 7 240 |
 | [![Русский](https://flagcdn.com/w20/ru.png) Русский](README.ru.md) | 917 | 4 206 | 2 117 | 7 240 |
 | [![ไทย](https://flagcdn.com/w20/th.png) ไทย](README.th.md) | 917 | 4 206 | 2 117 | 7 240 |
+| [![日本語](https://flagcdn.com/w20/jp.png) 日本語](README.ja.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![한국어](https://flagcdn.com/w20/kr.png) 한국어](README.ko.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![中文](https://flagcdn.com/w20/cn.png) 中文](README.zh.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![العربية](https://flagcdn.com/w20/sa.png) العربية](README.ar.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](README.hi.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](README.tr.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![Українська](https://flagcdn.com/w20/ua.png) Українська](README.uk.md) | 917 | 4,206 | 2,117 | 7,240 |
 
 ## Как исправить перевод
 
