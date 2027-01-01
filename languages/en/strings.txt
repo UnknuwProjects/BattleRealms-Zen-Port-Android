@@ -449,8 +449,14 @@ qris_indonesia_support = QRIS (Indonesia) — Support
 scan_this_qr_code_with_your_payment_app_to_suppo = Scan this QR code with your payment app to support.
 # Donation blocked
 donation_blocked = Donation blocked
+# Not the official copy
+not_the_official_copy = Not the official copy
+# This copy was not signed with the official UnknuwProjects key, so the game does not run fr
+this_copy_was_not_signed_with_the_official_unknu = This copy was not signed with the official UnknuwProjects key, so the game does not run from here. Download the official release from GitHub.
+# Open official GitHub
+open_official_github = Open official GitHub
 # This copy was not signed with the official UnknuwProjects key, so donation links and the Q
-this_copy_was_not_signed_with_the_official_unknu = This copy was not signed with the official UnknuwProjects key, so donation links and the QRIS code are hidden for your safety. Download the official release from GitHub.
+this_copy_was_not_signed_with_the_official_unknu_d8c415 = This copy was not signed with the official UnknuwProjects key, so donation links and the QRIS code are hidden for your safety. Download the official release from GitHub.
 # The QRIS code in this copy has been changed, so it is hidden for your safety. Download the
 the_qris_code_in_this_copy_has_been_changed_so_i = The QRIS code in this copy has been changed, so it is hidden for your safety. Download the official release from GitHub.
 # Ready for battle — game folder detected.
