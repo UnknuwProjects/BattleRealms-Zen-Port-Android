@@ -12,3 +12,4 @@ th    Thai        complete  complete  complete
 fil   Filipino    complete  complete  complete
 pt    Portuguese  complete  complete  complete
 cs    Czech       complete  complete  complete
+ja    Japanese    complete  complete        complete
