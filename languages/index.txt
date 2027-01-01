@@ -17,3 +17,4 @@ ko    Korean      complete  complete        complete
 zh    Chinese     complete  complete        complete
 ar    Arabic      complete  complete        complete
 hi    Hindi       complete  complete        complete
+tr    Turkish     complete  complete        complete
