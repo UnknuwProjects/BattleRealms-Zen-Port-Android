@@ -14,3 +14,4 @@ pt    Portuguese  complete  complete  complete
 cs    Czech       complete  complete  complete
 ja    Japanese    complete  complete        complete
 ko    Korean      complete  complete        complete
+zh    Chinese     complete  complete        complete
