@@ -1,4 +1,4 @@
-[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](readme/README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](readme/README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](readme/README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](readme/README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](readme/README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](readme/README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](readme/README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](readme/README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](readme/README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](readme/README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](readme/README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](readme/README.th.md)
+[![English](https://flagcdn.com/w20/gb.png) English](README.md) · [![Bahasa Indonesia](https://flagcdn.com/w20/id.png) Bahasa Indonesia](readme/README.id.md) · [![Español](https://flagcdn.com/w20/es.png) Español](readme/README.es.md) · [![Português](https://flagcdn.com/w20/pt.png) Português](readme/README.pt.md) · [![Français](https://flagcdn.com/w20/fr.png) Français](readme/README.fr.md) · [![Deutsch](https://flagcdn.com/w20/de.png) Deutsch](readme/README.de.md) · [![Italiano](https://flagcdn.com/w20/it.png) Italiano](readme/README.it.md) · [![Polski](https://flagcdn.com/w20/pl.png) Polski](readme/README.pl.md) · [![Čeština](https://flagcdn.com/w20/cz.png) Čeština](readme/README.cs.md) · [![Filipino](https://flagcdn.com/w20/ph.png) Filipino](readme/README.fil.md) · [![Tiếng Việt](https://flagcdn.com/w20/vn.png) Tiếng Việt](readme/README.vi.md) · [![Русский](https://flagcdn.com/w20/ru.png) Русский](readme/README.ru.md) · [![ไทย](https://flagcdn.com/w20/th.png) ไทย](readme/README.th.md) · [![日本語](https://flagcdn.com/w20/jp.png) 日本語](readme/README.ja.md) · [![한국어](https://flagcdn.com/w20/kr.png) 한국어](readme/README.ko.md) · [![中文](https://flagcdn.com/w20/cn.png) 中文](readme/README.zh.md) · [![العربية](https://flagcdn.com/w20/sa.png) العربية](readme/README.ar.md) · [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](readme/README.hi.md) · [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](readme/README.tr.md) · [![Українська](https://flagcdn.com/w20/ua.png) Українська](readme/README.uk.md)
 
 # Battle Realms languages
 
@@ -10,11 +10,11 @@ Nothing here is a game asset. There is no audio, no image and no original game f
 
 ## Coverage
 
-![Languages](https://img.shields.io/badge/languages-13-blue)
+![Languages](https://img.shields.io/badge/languages-20-blue)
 ![UI strings](https://img.shields.io/badge/UI_strings-917-green)
 ![Full pack](https://img.shields.io/badge/full_pack-7240_strings-green)
 
-A complete set holds 7,240 strings: 917 launcher and panel strings, 4,206 in-game strings and 2,117 subtitle lines. All 12 translated languages are complete, with the full 7,240 strings in each pack. English is the source language: its 917 launcher and panel strings are stored here, and its original game and subtitle text is not published here.
+A complete set holds 7,240 strings: 917 launcher and panel strings, 4,206 in-game strings and 2,117 subtitle lines. All 19 translated languages are complete, with the full 7,240 strings in each pack. English is the source language: its 917 launcher and panel strings are stored here, and its original game and subtitle text is not published here.
 
 | Language | Launcher & panel | Game text | Subtitles | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -31,6 +31,13 @@ A complete set holds 7,240 strings: 917 launcher and panel strings, 4,206 in-gam
 | [![Tiếng Việt](https://flagcdn.com/w20/vi.png) Tiếng Việt](readme/README.vi.md) | 917 | 4,206 | 2,117 | 7,240 |
 | [![Русский](https://flagcdn.com/w20/ru.png) Русский](readme/README.ru.md) | 917 | 4,206 | 2,117 | 7,240 |
 | [![ไทย](https://flagcdn.com/w20/th.png) ไทย](readme/README.th.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![日本語](https://flagcdn.com/w20/jp.png) 日本語](readme/README.ja.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![한국어](https://flagcdn.com/w20/kr.png) 한국어](readme/README.ko.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![中文](https://flagcdn.com/w20/cn.png) 中文](readme/README.zh.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![العربية](https://flagcdn.com/w20/sa.png) العربية](readme/README.ar.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![हिन्दी](https://flagcdn.com/w20/in.png) हिन्दी](readme/README.hi.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![Türkçe](https://flagcdn.com/w20/tr.png) Türkçe](readme/README.tr.md) | 917 | 4,206 | 2,117 | 7,240 |
+| [![Українська](https://flagcdn.com/w20/ua.png) Українська](readme/README.uk.md) | 917 | 4,206 | 2,117 | 7,240 |
 
 ## How to fix a translation
 
