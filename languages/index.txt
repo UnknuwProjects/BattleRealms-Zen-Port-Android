@@ -18,3 +18,4 @@ zh    Chinese     complete  complete        complete
 ar    Arabic      complete  complete        complete
 hi    Hindi       complete  complete        complete
 tr    Turkish     complete  complete        complete
+uk    Ukrainian   complete  complete        complete
